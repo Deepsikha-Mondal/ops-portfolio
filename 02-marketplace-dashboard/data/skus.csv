@@ -1,0 +1,2001 @@
+sku,category,price,live_at_start,block_reason,fixed_date,status_at_end,units_per_day,stock_on_hand,days_of_cover
+DEMO-00001,Home & Kitchen,29.48,1,,,Live,0.33,1,3.0
+DEMO-00002,Health,14.08,1,,,Live,1.12,31,27.7
+DEMO-00003,Sports,54.7,0,Missing attribute,2025-09-16,Live,0.82,3,3.7
+DEMO-00004,Home & Kitchen,40.6,1,,,Live,1.45,19,13.1
+DEMO-00005,Beauty,49.85,0,Image rejected,2025-09-22,Live,1.59,29,18.2
+DEMO-00006,Pet Supplies,11.2,1,,,Live,0.74,8,10.8
+DEMO-00007,Beauty,45.24,0,Image rejected,2025-09-19,Live,1.01,4,4.0
+DEMO-00008,Beauty,16.24,0,Missing attribute,2025-09-24,Live,0.7,2,2.9
+DEMO-00009,Pet Supplies,39.77,1,,,Live,0.4,1,2.5
+DEMO-00010,Sports,19.21,0,Wrong category,2025-09-17,Live,0.67,4,6.0
+DEMO-00011,Health,47.67,1,,,Live,0.44,20,45.5
+DEMO-00012,Pet Supplies,44.52,0,Broken variation,2025-09-12,Live,1.99,55,27.6
+DEMO-00013,Sports,11.94,1,,,Live,0.57,3,5.3
+DEMO-00014,Pet Supplies,17.32,1,,,Live,0.93,69,74.2
+DEMO-00015,Pet Supplies,64.61,1,,,Live,0.83,2,2.4
+DEMO-00016,Home & Kitchen,51.46,0,Missing attribute,2025-09-16,Live,3.48,34,9.8
+DEMO-00017,Beauty,59.86,1,,,Live,1.33,102,76.7
+DEMO-00018,Health,20.2,0,Image rejected,2025-09-17,Live,1.62,17,10.5
+DEMO-00019,Beauty,13.51,0,Compliance document,2025-09-23,Live,0.42,32,76.2
+DEMO-00020,Sports,56.06,1,,,Live,1.05,33,31.4
+DEMO-00021,Pet Supplies,50.63,0,Wrong category,2025-09-12,Live,0.4,22,55.0
+DEMO-00022,Pet Supplies,45.81,1,,,Live,0.98,52,53.1
+DEMO-00023,Health,10.57,0,Missing attribute,2025-09-11,Live,2.77,203,73.3
+DEMO-00024,Pet Supplies,55.71,1,,,Live,1.11,17,15.3
+DEMO-00025,Sports,16.32,1,,,Live,3.17,135,42.6
+DEMO-00026,Home & Kitchen,52.46,1,,,Live,1.22,88,72.1
+DEMO-00027,Beauty,47.21,1,,,Live,0.36,1,2.8
+DEMO-00028,Health,47.79,0,Wrong category,2025-09-21,Live,0.51,24,47.1
+DEMO-00029,Health,32.99,0,Image rejected,2025-09-23,Live,0.67,17,25.4
+DEMO-00030,Beauty,17.01,1,,,Live,0.84,59,70.2
+DEMO-00031,Beauty,10.09,0,Missing attribute,2025-09-18,Live,0.87,11,12.6
+DEMO-00032,Beauty,31.73,0,Missing attribute,2025-09-16,Live,1.75,18,10.3
+DEMO-00033,Beauty,64.68,0,Image rejected,2025-09-19,Live,0.7,2,2.9
+DEMO-00034,Sports,51.53,0,Broken variation,2025-09-11,Live,0.78,15,19.2
+DEMO-00035,Beauty,11.07,1,,,Live,1.11,23,20.7
+DEMO-00036,Pet Supplies,14.95,1,,,Live,1.51,66,43.7
+DEMO-00037,Health,9.8,0,Image rejected,2025-09-15,Live,1.45,33,22.8
+DEMO-00038,Pet Supplies,9.2,0,Image rejected,2025-09-14,Live,1.41,10,7.1
+DEMO-00039,Sports,52.47,0,Compliance document,2025-09-20,Live,0.55,27,49.1
+DEMO-00040,Home & Kitchen,25.78,1,,,Live,1.72,56,32.6
+DEMO-00041,Health,11.45,0,Price error,2025-09-21,Live,1.87,38,20.3
+DEMO-00042,Sports,53.69,0,Broken variation,2025-09-23,Live,1.14,72,63.2
+DEMO-00043,Home & Kitchen,50.9,0,Broken variation,2025-09-20,Live,1.16,14,12.1
+DEMO-00044,Pet Supplies,36.66,0,Broken variation,2025-09-15,Live,0.39,2,5.1
+DEMO-00045,Sports,40.79,0,Broken variation,2025-09-19,Live,0.63,42,66.7
+DEMO-00046,Health,46.84,1,,,Live,0.54,24,44.4
+DEMO-00047,Sports,20.16,1,,,Live,1.15,40,34.8
+DEMO-00048,Sports,23.66,0,Missing attribute,2025-09-20,Live,2.18,73,33.5
+DEMO-00049,Pet Supplies,47.17,0,Broken variation,2025-09-17,Live,2.33,14,6.0
+DEMO-00050,Beauty,23.18,0,Image rejected,2025-09-18,Live,0.8,8,10.0
+DEMO-00051,Pet Supplies,51.32,1,,,Live,0.4,1,2.5
+DEMO-00052,Pet Supplies,58.52,0,Missing attribute,2025-09-23,Live,0.99,82,82.8
+DEMO-00053,Pet Supplies,32.23,0,Price error,2025-09-18,Live,0.84,29,34.5
+DEMO-00054,Health,25.85,1,,,Live,0.36,18,50.0
+DEMO-00055,Sports,14.1,0,Missing attribute,2025-09-17,Live,0.65,2,3.1
+DEMO-00056,Pet Supplies,30.44,1,,,Live,0.56,2,3.6
+DEMO-00057,Health,14.19,0,Missing attribute,2025-09-20,Live,1.78,195,109.6
+DEMO-00058,Pet Supplies,63.22,0,Broken variation,2025-09-14,Live,0.51,56,109.8
+DEMO-00059,Health,52.85,0,Price error,,Suppressed,3.28,126,38.4
+DEMO-00060,Home & Kitchen,9.08,1,,,Live,5.33,120,22.5
+DEMO-00061,Health,44.08,1,,,Live,1.21,64,52.9
+DEMO-00062,Health,39.63,0,Wrong category,2025-09-16,Live,0.28,2,7.1
+DEMO-00063,Pet Supplies,58.55,1,,,Live,0.82,2,2.4
+DEMO-00064,Beauty,50.39,0,Missing attribute,2025-09-17,Live,1.67,41,24.6
+DEMO-00065,Health,59.2,0,Compliance document,2025-09-19,Live,1.72,77,44.8
+DEMO-00066,Beauty,50.03,0,Missing attribute,2025-09-18,Live,1.51,56,37.1
+DEMO-00067,Home & Kitchen,24.67,0,Missing attribute,2025-09-14,Live,0.88,6,6.8
+DEMO-00068,Pet Supplies,19.81,0,Missing attribute,2025-09-14,Live,0.4,7,17.5
+DEMO-00069,Beauty,60.76,0,Missing attribute,2025-09-15,Live,0.85,27,31.8
+DEMO-00070,Home & Kitchen,10.36,1,,,Live,2.13,207,97.2
+DEMO-00071,Beauty,60.16,1,,,Live,0.55,46,83.6
+DEMO-00072,Beauty,52.89,0,Image rejected,2025-09-12,Live,0.64,51,79.7
+DEMO-00073,Home & Kitchen,23.83,0,Image rejected,2025-09-14,Live,1.18,43,36.4
+DEMO-00074,Health,22.11,1,,,Live,0.42,32,76.2
+DEMO-00075,Beauty,50.33,0,Broken variation,2025-09-19,Live,1.97,76,38.6
+DEMO-00076,Sports,19.54,1,,,Live,0.74,5,6.8
+DEMO-00077,Home & Kitchen,45.59,1,,,Live,0.74,27,36.5
+DEMO-00078,Health,34.15,0,Image rejected,2025-09-22,Live,4.62,83,18.0
+DEMO-00079,Home & Kitchen,29.65,1,,,Live,0.34,13,38.2
+DEMO-00080,Health,54.63,1,,,Live,0.69,35,50.7
+DEMO-00081,Sports,17.65,0,Missing attribute,2025-09-24,Live,1.07,90,84.1
+DEMO-00082,Beauty,45.09,0,Image rejected,2025-09-15,Live,2.43,11,4.5
+DEMO-00083,Home & Kitchen,11.89,0,Price error,2025-09-22,Live,1.28,91,71.1
+DEMO-00084,Beauty,50.29,1,,,Live,2.03,98,48.3
+DEMO-00085,Home & Kitchen,30.49,1,,,Live,0.89,10,11.2
+DEMO-00086,Sports,47.54,0,Wrong category,2025-09-22,Live,0.63,35,55.6
+DEMO-00087,Beauty,15.89,0,Wrong category,2025-09-22,Live,1.2,42,35.0
+DEMO-00088,Beauty,15.59,1,,,Live,0.31,30,96.8
+DEMO-00089,Home & Kitchen,43.66,0,Broken variation,2025-09-16,Live,1.56,37,23.7
+DEMO-00090,Home & Kitchen,11.28,0,Wrong category,2025-09-23,Live,1.01,30,29.7
+DEMO-00091,Home & Kitchen,51.12,1,,,Live,2.31,139,60.2
+DEMO-00092,Health,47.42,0,Wrong category,2025-09-23,Live,2.12,238,112.3
+DEMO-00093,Pet Supplies,20.67,0,Wrong category,2025-09-20,Live,2.7,48,17.8
+DEMO-00094,Pet Supplies,18.03,1,,,Live,1.12,3,2.7
+DEMO-00095,Sports,41.48,0,Price error,2025-09-19,Live,1.43,125,87.4
+DEMO-00096,Beauty,54.91,0,Compliance document,2025-09-20,Live,1.02,78,76.5
+DEMO-00097,Home & Kitchen,21.41,1,,,Live,1.5,30,20.0
+DEMO-00098,Health,36.35,1,,,Live,1.43,31,21.7
+DEMO-00099,Health,32.14,0,Missing attribute,,Suppressed,1.24,51,41.1
+DEMO-00100,Health,9.79,1,,,Live,0.55,48,87.3
+DEMO-00101,Sports,50.08,0,Image rejected,2025-09-12,Live,3.54,153,43.2
+DEMO-00102,Home & Kitchen,9.69,1,,,Live,1.18,8,6.8
+DEMO-00103,Home & Kitchen,64.67,0,Missing attribute,2025-09-15,Live,1.74,23,13.2
+DEMO-00104,Beauty,48.85,0,Image rejected,2025-09-16,Live,1.35,101,74.8
+DEMO-00105,Beauty,25.55,1,,,Live,1.24,139,112.1
+DEMO-00106,Pet Supplies,27.4,0,Missing attribute,2025-09-14,Live,0.72,10,13.9
+DEMO-00107,Sports,35.29,1,,,Live,4.16,321,77.2
+DEMO-00108,Health,17.1,0,Wrong category,2025-09-17,Live,0.44,1,2.3
+DEMO-00109,Health,47.79,1,,,Live,0.89,2,2.2
+DEMO-00110,Home & Kitchen,55.2,0,Broken variation,2025-09-14,Live,0.61,1,1.6
+DEMO-00111,Home & Kitchen,49.08,0,Missing attribute,2025-09-16,Live,1.01,22,21.8
+DEMO-00112,Pet Supplies,48.46,0,Compliance document,2025-09-17,Live,0.92,62,67.4
+DEMO-00113,Pet Supplies,42.18,0,Wrong category,2025-09-16,Live,1.08,116,107.4
+DEMO-00114,Home & Kitchen,44.16,0,Image rejected,2025-09-18,Live,2.07,128,61.8
+DEMO-00115,Sports,45.19,0,Image rejected,2025-09-16,Live,0.61,28,45.9
+DEMO-00116,Sports,50.55,1,,,Live,0.86,75,87.2
+DEMO-00117,Beauty,34.87,1,,,Live,0.8,30,37.5
+DEMO-00118,Health,23.49,0,Missing attribute,2025-09-20,Live,0.71,5,7.0
+DEMO-00119,Home & Kitchen,24.73,0,Missing attribute,2025-09-22,Live,0.79,11,13.9
+DEMO-00120,Pet Supplies,56.38,0,Missing attribute,2025-09-18,Live,4.56,235,51.5
+DEMO-00121,Home & Kitchen,59.11,0,Wrong category,2025-09-22,Live,0.5,9,18.0
+DEMO-00122,Pet Supplies,36.03,1,,,Live,0.73,5,6.8
+DEMO-00123,Health,59.09,1,,,Live,2.7,203,75.2
+DEMO-00124,Health,38.08,1,,,Live,0.75,52,69.3
+DEMO-00125,Home & Kitchen,44.8,1,,,Live,1.34,79,59.0
+DEMO-00126,Beauty,41.49,0,Image rejected,2025-09-24,Live,0.98,36,36.7
+DEMO-00127,Pet Supplies,34.88,1,,,Live,0.75,43,57.3
+DEMO-00128,Health,54.62,1,,,Live,1.72,107,62.2
+DEMO-00129,Pet Supplies,64.78,1,,,Live,3.59,384,107.0
+DEMO-00130,Beauty,29.05,0,Wrong category,2025-09-20,Live,1.67,170,101.8
+DEMO-00131,Health,38.72,0,Image rejected,2025-09-21,Live,0.35,7,20.0
+DEMO-00132,Beauty,23.0,1,,,Live,1.48,16,10.8
+DEMO-00133,Health,20.68,1,,,Live,0.63,55,87.3
+DEMO-00134,Health,38.72,0,Broken variation,2025-09-23,Live,1.3,19,14.6
+DEMO-00135,Pet Supplies,22.81,0,Price error,2025-09-21,Live,1.1,41,37.3
+DEMO-00136,Pet Supplies,47.97,1,,,Live,1.73,18,10.4
+DEMO-00137,Beauty,54.28,0,Image rejected,2025-09-16,Live,0.69,2,2.9
+DEMO-00138,Pet Supplies,44.02,1,,,Live,1.02,6,5.9
+DEMO-00139,Sports,52.15,1,,,Live,2.19,76,34.7
+DEMO-00140,Beauty,25.4,1,,,Live,0.97,31,32.0
+DEMO-00141,Home & Kitchen,52.92,0,Image rejected,2025-09-14,Live,0.81,46,56.8
+DEMO-00142,Home & Kitchen,19.64,1,,,Live,1.17,16,13.7
+DEMO-00143,Home & Kitchen,20.9,0,Broken variation,2025-09-20,Live,1.83,100,54.6
+DEMO-00144,Health,53.05,0,Wrong category,2025-09-20,Live,4.68,103,22.0
+DEMO-00145,Pet Supplies,41.22,0,Missing attribute,2025-09-18,Live,1.2,5,4.2
+DEMO-00146,Pet Supplies,20.89,0,Missing attribute,2025-09-13,Live,1.05,3,2.9
+DEMO-00147,Home & Kitchen,16.22,1,,,Live,1.42,96,67.6
+DEMO-00148,Home & Kitchen,29.49,1,,,Live,1.56,107,68.6
+DEMO-00149,Home & Kitchen,12.39,0,Missing attribute,2025-09-20,Live,7.04,31,4.4
+DEMO-00150,Sports,49.75,0,Broken variation,2025-09-16,Live,3.09,51,16.5
+DEMO-00151,Sports,27.7,0,Compliance document,2025-09-17,Live,0.98,37,37.8
+DEMO-00152,Beauty,57.7,1,,,Live,1.68,180,107.1
+DEMO-00153,Pet Supplies,42.7,0,Missing attribute,,Suppressed,2.89,24,8.3
+DEMO-00154,Sports,47.34,0,Missing attribute,2025-09-14,Live,1.24,131,105.6
+DEMO-00155,Pet Supplies,35.06,0,Missing attribute,2025-09-21,Live,2.17,71,32.7
+DEMO-00156,Sports,13.91,1,,,Live,0.34,28,82.4
+DEMO-00157,Beauty,29.32,0,Missing attribute,2025-09-19,Live,0.7,7,10.0
+DEMO-00158,Sports,36.23,0,Image rejected,2025-09-13,Live,1.13,3,2.7
+DEMO-00159,Health,30.18,0,Wrong category,2025-09-15,Live,2.33,8,3.4
+DEMO-00160,Home & Kitchen,57.33,1,,,Live,0.46,26,56.5
+DEMO-00161,Health,29.77,0,Broken variation,2025-09-16,Live,3.08,26,8.4
+DEMO-00162,Home & Kitchen,59.55,1,,,Live,1.52,34,22.4
+DEMO-00163,Home & Kitchen,35.36,0,Missing attribute,2025-09-19,Live,1.5,65,43.3
+DEMO-00164,Health,60.95,0,Missing attribute,2025-09-14,Live,2.68,28,10.4
+DEMO-00165,Pet Supplies,56.17,1,,,Live,1.9,72,37.9
+DEMO-00166,Health,23.92,0,Missing attribute,2025-09-20,Live,1.96,16,8.2
+DEMO-00167,Home & Kitchen,23.44,0,Missing attribute,2025-09-16,Live,1.43,51,35.7
+DEMO-00168,Beauty,17.08,1,,,Live,0.56,3,5.4
+DEMO-00169,Health,24.5,0,Image rejected,2025-09-15,Live,0.74,3,4.1
+DEMO-00170,Health,42.64,1,,,Live,2.62,26,9.9
+DEMO-00171,Home & Kitchen,38.03,0,Broken variation,2025-09-14,Live,1.79,182,101.7
+DEMO-00172,Pet Supplies,59.97,1,,,Live,0.53,11,20.8
+DEMO-00173,Pet Supplies,63.25,0,Missing attribute,2025-09-16,Live,0.75,2,2.7
+DEMO-00174,Beauty,52.63,1,,,Live,0.88,96,109.1
+DEMO-00175,Health,18.4,0,Price error,2025-09-14,Live,0.62,2,3.2
+DEMO-00176,Health,23.64,1,,,Live,4.9,14,2.9
+DEMO-00177,Sports,51.64,0,Image rejected,2025-09-17,Live,0.65,19,29.2
+DEMO-00178,Sports,34.88,1,,,Live,1.18,8,6.8
+DEMO-00179,Beauty,49.07,0,Missing attribute,2025-09-18,Live,0.47,11,23.4
+DEMO-00180,Pet Supplies,46.13,0,Compliance document,2025-09-16,Live,0.29,4,13.8
+DEMO-00181,Sports,46.47,1,,,Live,0.62,10,16.1
+DEMO-00182,Home & Kitchen,10.92,1,,,Live,0.94,30,31.9
+DEMO-00183,Beauty,45.26,0,Broken variation,2025-09-18,Live,0.22,3,13.6
+DEMO-00184,Health,33.64,1,,,Live,1.13,35,31.0
+DEMO-00185,Pet Supplies,20.27,0,Price error,2025-09-16,Live,0.69,43,62.3
+DEMO-00186,Pet Supplies,9.67,0,Image rejected,2025-09-21,Live,0.56,21,37.5
+DEMO-00187,Sports,57.79,0,Missing attribute,2025-09-20,Live,0.38,3,7.9
+DEMO-00188,Health,32.34,0,Image rejected,,Suppressed,0.84,3,3.6
+DEMO-00189,Home & Kitchen,9.24,0,Missing attribute,2025-09-15,Live,1.69,78,46.2
+DEMO-00190,Sports,40.1,0,Image rejected,2025-09-18,Live,0.92,15,16.3
+DEMO-00191,Beauty,27.14,0,Wrong category,2025-09-19,Live,1.37,6,4.4
+DEMO-00192,Sports,64.91,0,Price error,2025-09-21,Live,1.06,84,79.2
+DEMO-00193,Sports,60.99,0,Broken variation,2025-09-16,Live,1.14,20,17.5
+DEMO-00194,Sports,59.35,1,,,Live,0.58,16,27.6
+DEMO-00195,Beauty,54.95,0,Broken variation,2025-09-15,Live,0.84,62,73.8
+DEMO-00196,Home & Kitchen,28.78,0,Image rejected,2025-09-15,Live,0.7,43,61.4
+DEMO-00197,Health,36.88,0,Missing attribute,2025-09-19,Live,2.98,128,43.0
+DEMO-00198,Home & Kitchen,14.61,0,Broken variation,2025-09-18,Live,0.64,57,89.1
+DEMO-00199,Home & Kitchen,45.41,1,,,Live,1.29,55,42.6
+DEMO-00200,Sports,51.79,0,Missing attribute,2025-09-22,Live,1.29,14,10.9
+DEMO-00201,Sports,56.86,1,,,Live,0.55,3,5.5
+DEMO-00202,Home & Kitchen,22.6,1,,,Live,0.61,23,37.7
+DEMO-00203,Home & Kitchen,63.41,0,Missing attribute,2025-09-16,Live,0.76,12,15.8
+DEMO-00204,Beauty,31.58,1,,,Live,1.2,66,55.0
+DEMO-00205,Beauty,22.28,1,,,Live,0.87,7,8.0
+DEMO-00206,Health,14.19,1,,,Live,1.49,11,7.4
+DEMO-00207,Health,17.92,1,,,Live,1.75,51,29.1
+DEMO-00208,Sports,20.9,0,Missing attribute,2025-09-19,Live,1.31,11,8.4
+DEMO-00209,Home & Kitchen,47.9,0,Image rejected,2025-09-16,Live,1.71,21,12.3
+DEMO-00210,Health,61.46,0,Missing attribute,2025-09-17,Live,2.39,176,73.6
+DEMO-00211,Pet Supplies,10.41,1,,,Live,0.5,27,54.0
+DEMO-00212,Home & Kitchen,31.66,0,Compliance document,2025-09-22,Live,0.55,5,9.1
+DEMO-00213,Sports,23.26,0,Broken variation,2025-09-14,Live,3.73,34,9.1
+DEMO-00214,Home & Kitchen,53.32,0,Missing attribute,2025-09-11,Live,1.27,12,9.4
+DEMO-00215,Sports,14.04,1,,,Live,0.67,50,74.6
+DEMO-00216,Sports,56.41,0,Price error,2025-09-16,Live,1.04,51,49.0
+DEMO-00217,Beauty,32.05,0,Missing attribute,2025-09-22,Live,0.72,2,2.8
+DEMO-00218,Pet Supplies,22.32,1,,,Live,0.85,50,58.8
+DEMO-00219,Beauty,16.47,1,,,Live,1.14,62,54.4
+DEMO-00220,Pet Supplies,55.55,0,Missing attribute,2025-09-20,Live,1.42,51,35.9
+DEMO-00221,Beauty,26.02,1,,,Live,0.74,4,5.4
+DEMO-00222,Health,40.22,1,,,Live,0.53,21,39.6
+DEMO-00223,Beauty,63.89,1,,,Live,0.17,3,17.6
+DEMO-00224,Beauty,45.57,0,Image rejected,2025-09-17,Live,4.56,292,64.0
+DEMO-00225,Sports,56.36,1,,,Live,0.95,13,13.7
+DEMO-00226,Beauty,55.92,0,Wrong category,2025-09-22,Live,1.96,27,13.8
+DEMO-00227,Health,64.76,1,,,Live,0.55,16,29.1
+DEMO-00228,Sports,56.9,0,Missing attribute,2025-09-14,Live,1.07,13,12.1
+DEMO-00229,Health,30.21,0,Missing attribute,2025-09-20,Live,0.89,64,71.9
+DEMO-00230,Home & Kitchen,39.39,1,,,Live,3.4,125,36.8
+DEMO-00231,Sports,32.58,0,Image rejected,2025-09-20,Live,1.65,86,52.1
+DEMO-00232,Sports,61.82,0,Missing attribute,2025-09-22,Live,1.45,60,41.4
+DEMO-00233,Beauty,48.71,0,Image rejected,2025-09-14,Live,3.51,32,9.1
+DEMO-00234,Sports,59.92,1,,,Live,0.99,45,45.5
+DEMO-00235,Health,63.21,0,Broken variation,2025-09-15,Live,1.14,63,55.3
+DEMO-00236,Home & Kitchen,31.64,1,,,Live,1.07,22,20.6
+DEMO-00237,Pet Supplies,59.88,1,,,Live,3.04,13,4.3
+DEMO-00238,Home & Kitchen,55.24,1,,,Live,0.84,68,81.0
+DEMO-00239,Home & Kitchen,54.73,1,,,Live,0.62,12,19.4
+DEMO-00240,Beauty,19.38,0,Missing attribute,2025-09-20,Live,0.78,17,21.8
+DEMO-00241,Home & Kitchen,53.83,0,Broken variation,2025-09-15,Live,0.88,39,44.3
+DEMO-00242,Pet Supplies,31.03,1,,,Live,1.58,60,38.0
+DEMO-00243,Beauty,26.6,0,Missing attribute,2025-09-22,Live,0.81,35,43.2
+DEMO-00244,Sports,11.54,1,,,Live,1.08,9,8.3
+DEMO-00245,Beauty,28.98,1,,,Live,1.47,19,12.9
+DEMO-00246,Health,57.88,0,Missing attribute,2025-09-22,Live,1.22,95,77.9
+DEMO-00247,Beauty,46.62,0,Missing attribute,2025-09-20,Live,0.74,19,25.7
+DEMO-00248,Beauty,61.05,0,Image rejected,2025-09-24,Live,1.56,48,30.8
+DEMO-00249,Beauty,41.51,0,Broken variation,2025-09-15,Live,0.59,2,3.4
+DEMO-00250,Health,44.08,0,Wrong category,2025-09-22,Live,2.14,39,18.2
+DEMO-00251,Home & Kitchen,20.02,1,,,Live,0.62,13,21.0
+DEMO-00252,Home & Kitchen,20.88,0,Broken variation,2025-09-17,Live,1.58,84,53.2
+DEMO-00253,Beauty,18.77,1,,,Live,2.59,82,31.7
+DEMO-00254,Beauty,17.77,0,Missing attribute,2025-09-24,Live,1.45,46,31.7
+DEMO-00255,Beauty,32.7,1,,,Live,0.53,35,66.0
+DEMO-00256,Beauty,45.49,0,Image rejected,2025-09-21,Live,0.4,25,62.5
+DEMO-00257,Beauty,17.43,0,Image rejected,2025-09-19,Live,1.19,124,104.2
+DEMO-00258,Health,57.77,0,Compliance document,2025-09-17,Live,0.53,25,47.2
+DEMO-00259,Home & Kitchen,15.04,0,Image rejected,2025-09-17,Live,2.43,19,7.8
+DEMO-00260,Pet Supplies,31.96,0,Broken variation,,Suppressed,0.46,1,2.2
+DEMO-00261,Beauty,25.71,0,Broken variation,2025-09-18,Live,0.74,63,85.1
+DEMO-00262,Health,18.05,0,Image rejected,2025-09-13,Live,0.75,27,36.0
+DEMO-00263,Pet Supplies,57.38,0,Image rejected,2025-09-21,Live,0.52,45,86.5
+DEMO-00264,Pet Supplies,47.24,0,Missing attribute,2025-09-23,Live,0.23,1,4.3
+DEMO-00265,Health,37.27,1,,,Live,0.24,10,41.7
+DEMO-00266,Beauty,12.62,1,,,Live,1.01,2,2.0
+DEMO-00267,Health,44.46,1,,,Live,1.14,11,9.6
+DEMO-00268,Beauty,24.06,0,Image rejected,2025-09-24,Live,0.77,37,48.1
+DEMO-00269,Pet Supplies,64.01,0,Missing attribute,2025-09-22,Live,0.4,7,17.5
+DEMO-00270,Health,55.23,0,Image rejected,2025-09-17,Live,2.2,112,50.9
+DEMO-00271,Sports,9.05,0,Broken variation,2025-09-13,Live,1.65,88,53.3
+DEMO-00272,Sports,23.92,0,Image rejected,2025-09-21,Live,1.77,78,44.1
+DEMO-00273,Health,64.97,0,Missing attribute,2025-09-23,Live,2.14,94,43.9
+DEMO-00274,Beauty,22.36,1,,,Live,1.8,16,8.9
+DEMO-00275,Home & Kitchen,27.03,1,,,Live,2.26,171,75.7
+DEMO-00276,Home & Kitchen,24.4,0,Image rejected,2025-09-18,Live,1.67,29,17.4
+DEMO-00277,Health,51.49,1,,,Live,1.03,60,58.3
+DEMO-00278,Sports,29.76,1,,,Live,1.56,76,48.7
+DEMO-00279,Beauty,12.23,1,,,Live,0.96,6,6.2
+DEMO-00280,Beauty,55.71,1,,,Live,1.59,24,15.1
+DEMO-00281,Beauty,43.6,1,,,Live,3.52,24,6.8
+DEMO-00282,Pet Supplies,45.3,0,Image rejected,,Suppressed,0.63,14,22.2
+DEMO-00283,Home & Kitchen,13.48,0,Image rejected,2025-09-22,Live,1.66,81,48.8
+DEMO-00284,Home & Kitchen,46.54,0,Image rejected,2025-09-17,Live,0.46,4,8.7
+DEMO-00285,Home & Kitchen,14.7,0,Missing attribute,2025-09-17,Live,0.61,2,3.3
+DEMO-00286,Health,48.82,1,,,Live,2.22,10,4.5
+DEMO-00287,Health,26.95,0,Broken variation,,Suppressed,0.87,31,35.6
+DEMO-00288,Beauty,46.18,1,,,Live,1.22,4,3.3
+DEMO-00289,Beauty,22.92,1,,,Live,0.37,16,43.2
+DEMO-00290,Pet Supplies,60.49,0,Image rejected,2025-09-19,Live,1.48,120,81.1
+DEMO-00291,Home & Kitchen,24.32,0,Missing attribute,,Suppressed,1.18,63,53.4
+DEMO-00292,Home & Kitchen,11.74,0,Broken variation,2025-09-21,Live,0.64,2,3.1
+DEMO-00293,Beauty,53.91,0,Broken variation,,Suppressed,1.6,39,24.4
+DEMO-00294,Home & Kitchen,60.74,0,Wrong category,2025-09-20,Live,1.72,40,23.3
+DEMO-00295,Sports,53.64,1,,,Live,0.53,40,75.5
+DEMO-00296,Health,44.88,0,Missing attribute,2025-09-19,Live,1.43,5,3.5
+DEMO-00297,Health,33.07,1,,,Live,1.17,27,23.1
+DEMO-00298,Home & Kitchen,20.23,0,Wrong category,2025-09-14,Live,0.53,19,35.8
+DEMO-00299,Health,35.35,1,,,Live,0.63,42,66.7
+DEMO-00300,Pet Supplies,35.94,0,Price error,2025-09-18,Live,0.61,4,6.6
+DEMO-00301,Home & Kitchen,49.53,1,,,Live,0.92,72,78.3
+DEMO-00302,Beauty,49.75,0,Missing attribute,2025-09-14,Live,1.65,135,81.8
+DEMO-00303,Sports,39.3,0,Broken variation,2025-09-21,Live,0.59,5,8.5
+DEMO-00304,Beauty,62.17,1,,,Live,0.55,2,3.6
+DEMO-00305,Home & Kitchen,36.35,1,,,Live,1.17,3,2.6
+DEMO-00306,Sports,58.87,0,Broken variation,2025-09-19,Live,0.44,15,34.1
+DEMO-00307,Sports,48.8,1,,,Live,1.25,65,52.0
+DEMO-00308,Sports,52.28,1,,,Live,0.52,1,1.9
+DEMO-00309,Health,9.6,1,,,Live,0.85,74,87.1
+DEMO-00310,Health,47.42,0,Image rejected,2025-09-12,Live,0.58,4,6.9
+DEMO-00311,Home & Kitchen,20.15,0,Missing attribute,,Suppressed,1.16,5,4.3
+DEMO-00312,Beauty,59.67,0,Wrong category,2025-09-15,Live,1.55,155,100.0
+DEMO-00313,Home & Kitchen,12.81,0,Wrong category,2025-09-16,Live,2.09,95,45.5
+DEMO-00314,Pet Supplies,31.75,0,Broken variation,2025-09-24,Live,0.79,89,112.7
+DEMO-00315,Pet Supplies,53.41,1,,,Live,3.38,66,19.5
+DEMO-00316,Pet Supplies,32.44,1,,,Live,1.09,5,4.6
+DEMO-00317,Pet Supplies,31.82,0,Missing attribute,2025-09-13,Live,0.84,12,14.3
+DEMO-00318,Pet Supplies,26.28,0,Missing attribute,2025-09-21,Live,0.6,57,95.0
+DEMO-00319,Home & Kitchen,9.02,1,,,Live,2.7,22,8.1
+DEMO-00320,Beauty,46.87,1,,,Live,2.94,289,98.3
+DEMO-00321,Beauty,29.26,0,Broken variation,2025-09-17,Live,0.9,15,16.7
+DEMO-00322,Sports,58.9,0,Missing attribute,2025-09-19,Live,1.82,48,26.4
+DEMO-00323,Sports,44.92,0,Missing attribute,2025-09-20,Live,1.22,29,23.8
+DEMO-00324,Sports,63.78,1,,,Live,1.72,55,32.0
+DEMO-00325,Home & Kitchen,53.45,0,Broken variation,2025-09-15,Live,0.8,35,43.8
+DEMO-00326,Sports,18.56,1,,,Live,0.45,1,2.2
+DEMO-00327,Beauty,62.88,1,,,Live,0.52,18,34.6
+DEMO-00328,Beauty,29.26,1,,,Live,0.65,18,27.7
+DEMO-00329,Sports,34.21,1,,,Live,2.15,7,3.3
+DEMO-00330,Pet Supplies,29.31,0,Wrong category,2025-09-14,Live,1.37,91,66.4
+DEMO-00331,Home & Kitchen,51.21,0,Missing attribute,2025-09-16,Live,0.76,3,3.9
+DEMO-00332,Beauty,31.4,0,Wrong category,2025-09-13,Live,1.86,157,84.4
+DEMO-00333,Home & Kitchen,60.77,0,Wrong category,2025-09-18,Live,2.27,18,7.9
+DEMO-00334,Beauty,52.97,1,,,Live,0.63,5,7.9
+DEMO-00335,Pet Supplies,43.29,0,Missing attribute,2025-09-18,Live,0.9,60,66.7
+DEMO-00336,Sports,20.93,1,,,Live,0.3,27,90.0
+DEMO-00337,Beauty,21.23,1,,,Live,0.63,1,1.6
+DEMO-00338,Health,25.47,0,Image rejected,2025-09-17,Live,0.33,7,21.2
+DEMO-00339,Home & Kitchen,41.76,0,Image rejected,2025-09-14,Live,0.71,36,50.7
+DEMO-00340,Health,28.13,0,Broken variation,2025-09-16,Live,0.93,59,63.4
+DEMO-00341,Sports,9.93,1,,,Live,0.94,6,6.4
+DEMO-00342,Home & Kitchen,55.79,0,Broken variation,2025-09-22,Live,1.27,18,14.2
+DEMO-00343,Beauty,32.58,0,Image rejected,2025-09-18,Live,0.91,43,47.3
+DEMO-00344,Health,29.38,1,,,Live,3.41,46,13.5
+DEMO-00345,Health,28.81,0,Missing attribute,2025-09-13,Live,2.69,48,17.8
+DEMO-00346,Health,9.72,0,Missing attribute,2025-09-16,Live,1.53,132,86.3
+DEMO-00347,Home & Kitchen,34.97,1,,,Live,1.3,6,4.6
+DEMO-00348,Beauty,43.98,1,,,Live,3.01,14,4.7
+DEMO-00349,Pet Supplies,51.65,0,Broken variation,2025-09-20,Live,0.63,19,30.2
+DEMO-00350,Home & Kitchen,59.91,0,Wrong category,2025-09-12,Live,1.81,57,31.5
+DEMO-00351,Home & Kitchen,22.59,0,Missing attribute,,Suppressed,0.6,45,75.0
+DEMO-00352,Health,35.2,0,Missing attribute,2025-09-13,Live,1.3,33,25.4
+DEMO-00353,Home & Kitchen,13.04,0,Broken variation,2025-09-14,Live,1.45,54,37.2
+DEMO-00354,Sports,53.34,1,,,Live,1.34,64,47.8
+DEMO-00355,Pet Supplies,20.69,0,Broken variation,2025-09-17,Live,0.72,38,52.8
+DEMO-00356,Sports,41.27,0,Broken variation,2025-09-13,Live,0.75,10,13.3
+DEMO-00357,Pet Supplies,60.73,1,,,Live,1.66,48,28.9
+DEMO-00358,Beauty,53.11,0,Broken variation,2025-09-23,Live,1.35,27,20.0
+DEMO-00359,Pet Supplies,51.69,0,Image rejected,,Suppressed,0.68,44,64.7
+DEMO-00360,Health,58.83,0,Broken variation,2025-09-17,Live,2.35,245,104.3
+DEMO-00361,Health,61.52,0,Missing attribute,2025-09-19,Live,0.46,30,65.2
+DEMO-00362,Beauty,51.18,0,Broken variation,2025-09-17,Live,0.87,66,75.9
+DEMO-00363,Sports,16.95,1,,,Live,1.48,28,18.9
+DEMO-00364,Home & Kitchen,39.0,1,,,Live,0.47,1,2.1
+DEMO-00365,Sports,47.5,1,,,Live,0.35,20,57.1
+DEMO-00366,Pet Supplies,31.9,1,,,Live,1.64,5,3.0
+DEMO-00367,Health,13.07,0,Broken variation,2025-09-15,Live,3.34,64,19.2
+DEMO-00368,Health,11.56,1,,,Live,3.01,59,19.6
+DEMO-00369,Beauty,29.36,0,Missing attribute,2025-09-15,Live,0.79,8,10.1
+DEMO-00370,Home & Kitchen,21.54,0,Wrong category,2025-09-16,Live,0.25,5,20.0
+DEMO-00371,Pet Supplies,23.72,1,,,Live,0.64,9,14.1
+DEMO-00372,Home & Kitchen,35.46,1,,,Live,0.51,7,13.7
+DEMO-00373,Home & Kitchen,23.9,0,Image rejected,2025-09-18,Live,2.6,8,3.1
+DEMO-00374,Sports,12.13,0,Missing attribute,2025-09-13,Live,2.52,12,4.8
+DEMO-00375,Beauty,14.48,0,Missing attribute,2025-09-14,Live,1.64,143,87.2
+DEMO-00376,Home & Kitchen,44.14,1,,,Live,1.76,25,14.2
+DEMO-00377,Beauty,45.76,0,Broken variation,2025-09-18,Live,0.85,17,20.0
+DEMO-00378,Home & Kitchen,31.51,0,Missing attribute,2025-09-18,Live,1.99,37,18.6
+DEMO-00379,Pet Supplies,46.67,0,Price error,,Suppressed,0.6,32,53.3
+DEMO-00380,Pet Supplies,24.17,1,,,Live,2.02,49,24.3
+DEMO-00381,Sports,54.46,0,Missing attribute,2025-09-13,Live,1.69,106,62.7
+DEMO-00382,Beauty,58.65,0,Image rejected,2025-09-16,Live,0.36,12,33.3
+DEMO-00383,Pet Supplies,23.18,1,,,Live,0.75,40,53.3
+DEMO-00384,Beauty,54.19,0,Missing attribute,2025-09-21,Live,0.7,2,2.9
+DEMO-00385,Beauty,45.03,0,Missing attribute,2025-09-15,Live,3.36,36,10.7
+DEMO-00386,Beauty,46.96,0,Missing attribute,2025-09-24,Live,0.66,2,3.0
+DEMO-00387,Pet Supplies,46.15,0,Missing attribute,2025-09-16,Live,2.07,139,67.1
+DEMO-00388,Pet Supplies,61.77,0,Missing attribute,2025-09-22,Live,0.91,3,3.3
+DEMO-00389,Beauty,55.79,0,Broken variation,2025-09-18,Live,1.42,19,13.4
+DEMO-00390,Health,59.24,0,Broken variation,2025-09-22,Live,2.48,235,94.8
+DEMO-00391,Home & Kitchen,63.32,0,Image rejected,2025-09-13,Live,1.73,5,2.9
+DEMO-00392,Pet Supplies,57.99,1,,,Live,0.73,11,15.1
+DEMO-00393,Sports,11.93,1,,,Live,2.22,30,13.5
+DEMO-00394,Home & Kitchen,21.85,0,Wrong category,2025-09-20,Live,7.2,201,27.9
+DEMO-00395,Pet Supplies,40.64,0,Missing attribute,2025-09-17,Live,1.74,8,4.6
+DEMO-00396,Pet Supplies,22.49,1,,,Live,0.46,2,4.3
+DEMO-00397,Health,49.56,1,,,Live,0.91,40,44.0
+DEMO-00398,Health,59.5,1,,,Live,0.55,32,58.2
+DEMO-00399,Home & Kitchen,21.67,1,,,Live,0.56,7,12.5
+DEMO-00400,Health,34.86,0,Broken variation,2025-09-15,Live,0.36,2,5.6
+DEMO-00401,Pet Supplies,38.64,1,,,Live,0.44,24,54.5
+DEMO-00402,Pet Supplies,52.14,0,Missing attribute,2025-09-19,Live,0.68,25,36.8
+DEMO-00403,Beauty,33.49,0,Price error,2025-09-13,Live,0.99,19,19.2
+DEMO-00404,Beauty,59.95,1,,,Live,0.96,42,43.8
+DEMO-00405,Beauty,29.3,0,Broken variation,2025-09-16,Live,0.66,56,84.8
+DEMO-00406,Health,50.94,0,Image rejected,2025-09-14,Live,1.84,18,9.8
+DEMO-00407,Beauty,18.68,0,Wrong category,2025-09-24,Live,3.81,366,96.1
+DEMO-00408,Beauty,54.86,0,Missing attribute,2025-09-24,Live,3.94,59,15.0
+DEMO-00409,Beauty,15.17,1,,,Live,0.85,14,16.5
+DEMO-00410,Sports,51.31,1,,,Live,2.55,177,69.4
+DEMO-00411,Beauty,30.32,1,,,Live,5.68,102,18.0
+DEMO-00412,Sports,63.83,0,Image rejected,2025-09-18,Live,2.74,204,74.5
+DEMO-00413,Home & Kitchen,20.11,0,Image rejected,2025-09-18,Live,0.45,14,31.1
+DEMO-00414,Home & Kitchen,42.59,0,Wrong category,2025-09-19,Live,1.66,136,81.9
+DEMO-00415,Sports,40.88,0,Missing attribute,2025-09-20,Live,3.91,126,32.2
+DEMO-00416,Beauty,14.69,1,,,Live,0.65,34,52.3
+DEMO-00417,Health,36.51,0,Missing attribute,2025-09-16,Live,0.95,17,17.9
+DEMO-00418,Health,19.27,0,Wrong category,,Suppressed,1.35,125,92.6
+DEMO-00419,Health,17.58,0,Broken variation,2025-09-11,Live,3.38,31,9.2
+DEMO-00420,Sports,44.19,0,Missing attribute,,Suppressed,1.95,16,8.2
+DEMO-00421,Health,39.16,1,,,Live,5.85,280,47.9
+DEMO-00422,Health,63.66,1,,,Live,1.83,20,10.9
+DEMO-00423,Health,64.87,0,Image rejected,2025-09-19,Live,1.25,21,16.8
+DEMO-00424,Pet Supplies,28.97,1,,,Live,1.69,12,7.1
+DEMO-00425,Sports,36.23,0,Broken variation,2025-09-17,Live,0.73,63,86.3
+DEMO-00426,Pet Supplies,45.15,0,Missing attribute,2025-09-22,Live,0.92,24,26.1
+DEMO-00427,Health,40.04,0,Image rejected,2025-09-13,Live,2.44,78,32.0
+DEMO-00428,Health,39.77,0,Price error,2025-09-12,Live,1.54,32,20.8
+DEMO-00429,Home & Kitchen,28.59,0,Missing attribute,2025-09-25,Live,1.05,19,18.1
+DEMO-00430,Home & Kitchen,29.32,0,Broken variation,2025-09-19,Live,1.76,37,21.0
+DEMO-00431,Home & Kitchen,50.07,0,Missing attribute,2025-09-20,Live,0.64,2,3.1
+DEMO-00432,Pet Supplies,32.64,0,Price error,2025-09-23,Live,1.0,59,59.0
+DEMO-00433,Home & Kitchen,34.95,0,Missing attribute,2025-09-19,Live,0.49,31,63.3
+DEMO-00434,Pet Supplies,27.22,1,,,Live,0.63,5,7.9
+DEMO-00435,Home & Kitchen,52.86,0,Image rejected,2025-09-11,Live,1.71,52,30.4
+DEMO-00436,Sports,37.93,0,Missing attribute,2025-09-16,Live,1.12,5,4.5
+DEMO-00437,Pet Supplies,62.51,0,Missing attribute,2025-09-20,Live,0.6,34,56.7
+DEMO-00438,Beauty,17.87,0,Missing attribute,2025-09-14,Live,0.45,9,20.0
+DEMO-00439,Health,14.76,0,Missing attribute,2025-09-14,Live,1.33,4,3.0
+DEMO-00440,Pet Supplies,45.33,1,,,Live,0.86,11,12.8
+DEMO-00441,Beauty,24.56,1,,,Live,1.08,7,6.5
+DEMO-00442,Home & Kitchen,11.59,0,Price error,2025-09-16,Live,2.29,135,59.0
+DEMO-00443,Sports,10.86,0,Missing attribute,2025-09-17,Live,0.33,25,75.8
+DEMO-00444,Health,55.95,0,Wrong category,2025-09-16,Live,0.71,73,102.8
+DEMO-00445,Sports,25.91,1,,,Live,0.71,2,2.8
+DEMO-00446,Home & Kitchen,50.7,0,Image rejected,,Suppressed,0.61,21,34.4
+DEMO-00447,Health,38.16,1,,,Live,0.86,9,10.5
+DEMO-00448,Pet Supplies,36.62,1,,,Live,0.15,1,6.7
+DEMO-00449,Beauty,18.08,1,,,Live,0.77,89,115.6
+DEMO-00450,Beauty,34.49,0,Price error,2025-09-20,Live,0.88,7,8.0
+DEMO-00451,Sports,12.61,0,Price error,2025-09-22,Live,0.65,33,50.8
+DEMO-00452,Health,46.47,1,,,Live,1.2,59,49.2
+DEMO-00453,Beauty,59.54,0,Compliance document,2025-09-20,Live,0.66,2,3.0
+DEMO-00454,Pet Supplies,15.19,0,Missing attribute,2025-09-17,Live,0.76,3,3.9
+DEMO-00455,Health,29.1,0,Missing attribute,2025-09-12,Live,1.38,76,55.1
+DEMO-00456,Pet Supplies,32.11,0,Missing attribute,2025-09-14,Live,0.49,16,32.7
+DEMO-00457,Beauty,22.52,0,Missing attribute,,Suppressed,0.98,62,63.3
+DEMO-00458,Home & Kitchen,21.45,1,,,Live,1.06,18,17.0
+DEMO-00459,Beauty,13.15,0,Image rejected,2025-09-17,Live,0.89,39,43.8
+DEMO-00460,Health,54.85,0,Broken variation,2025-09-15,Live,1.36,139,102.2
+DEMO-00461,Pet Supplies,14.12,0,Missing attribute,2025-09-12,Live,0.95,8,8.4
+DEMO-00462,Beauty,64.66,0,Missing attribute,,Suppressed,0.95,3,3.2
+DEMO-00463,Pet Supplies,47.55,1,,,Live,0.47,3,6.4
+DEMO-00464,Pet Supplies,25.35,0,Missing attribute,2025-09-18,Live,0.36,11,30.6
+DEMO-00465,Home & Kitchen,15.32,0,Image rejected,2025-09-18,Live,1.94,84,43.3
+DEMO-00466,Health,47.95,1,,,Live,0.31,16,51.6
+DEMO-00467,Health,11.37,0,Missing attribute,2025-09-19,Live,0.52,25,48.1
+DEMO-00468,Beauty,16.08,0,Compliance document,2025-09-14,Live,1.22,45,36.9
+DEMO-00469,Pet Supplies,52.74,0,Compliance document,2025-09-20,Live,0.51,2,3.9
+DEMO-00470,Health,49.84,0,Price error,2025-09-20,Live,4.4,117,26.6
+DEMO-00471,Beauty,47.84,0,Image rejected,2025-09-13,Live,3.07,203,66.1
+DEMO-00472,Sports,38.39,1,,,Live,0.48,1,2.1
+DEMO-00473,Pet Supplies,11.42,0,Wrong category,2025-09-20,Live,1.93,28,14.5
+DEMO-00474,Health,26.59,1,,,Live,0.79,20,25.3
+DEMO-00475,Sports,15.68,0,Missing attribute,2025-09-13,Live,0.99,104,105.1
+DEMO-00476,Beauty,27.65,0,Image rejected,2025-09-24,Live,0.95,13,13.7
+DEMO-00477,Beauty,15.79,0,Missing attribute,2025-09-12,Live,2.1,109,51.9
+DEMO-00478,Health,27.68,0,Wrong category,2025-09-16,Live,0.79,57,72.2
+DEMO-00479,Beauty,35.29,1,,,Live,1.54,82,53.2
+DEMO-00480,Home & Kitchen,63.82,0,Missing attribute,2025-09-19,Live,1.38,32,23.2
+DEMO-00481,Beauty,63.98,0,Price error,2025-09-24,Live,0.91,49,53.8
+DEMO-00482,Sports,20.73,1,,,Live,1.13,17,15.0
+DEMO-00483,Sports,44.94,0,Missing attribute,2025-09-21,Live,2.63,9,3.4
+DEMO-00484,Beauty,21.45,1,,,Live,1.4,11,7.9
+DEMO-00485,Pet Supplies,18.22,1,,,Live,1.17,17,14.5
+DEMO-00486,Health,12.78,0,Missing attribute,2025-09-19,Live,0.33,24,72.7
+DEMO-00487,Sports,57.7,1,,,Live,1.11,80,72.1
+DEMO-00488,Health,24.33,1,,,Live,1.28,82,64.1
+DEMO-00489,Sports,16.07,1,,,Live,3.75,269,71.7
+DEMO-00490,Home & Kitchen,18.92,0,Image rejected,2025-09-14,Live,1.76,13,7.4
+DEMO-00491,Home & Kitchen,10.26,0,Missing attribute,2025-09-21,Live,0.91,15,16.5
+DEMO-00492,Health,64.43,0,Broken variation,,Suppressed,1.48,110,74.3
+DEMO-00493,Pet Supplies,48.16,0,Missing attribute,2025-09-24,Live,1.3,143,110.0
+DEMO-00494,Home & Kitchen,21.55,0,Image rejected,2025-09-17,Live,1.88,99,52.7
+DEMO-00495,Pet Supplies,10.49,1,,,Live,2.62,107,40.8
+DEMO-00496,Pet Supplies,60.44,0,Wrong category,2025-09-18,Live,1.52,79,52.0
+DEMO-00497,Beauty,30.11,0,Wrong category,2025-09-16,Live,0.56,25,44.6
+DEMO-00498,Health,25.36,0,Image rejected,2025-09-11,Live,1.29,95,73.6
+DEMO-00499,Health,26.79,0,Broken variation,2025-09-20,Live,0.73,17,23.3
+DEMO-00500,Health,33.88,0,Missing attribute,2025-09-13,Live,1.55,4,2.6
+DEMO-00501,Home & Kitchen,63.93,0,Missing attribute,2025-09-17,Live,0.6,2,3.3
+DEMO-00502,Home & Kitchen,12.35,1,,,Live,0.81,83,102.5
+DEMO-00503,Beauty,50.98,0,Missing attribute,2025-09-18,Live,0.72,45,62.5
+DEMO-00504,Home & Kitchen,43.65,0,Missing attribute,2025-09-17,Live,1.63,13,8.0
+DEMO-00505,Pet Supplies,62.36,0,Broken variation,2025-09-16,Live,1.8,7,3.9
+DEMO-00506,Health,57.99,0,Image rejected,2025-09-23,Live,1.09,9,8.3
+DEMO-00507,Home & Kitchen,25.07,0,Price error,2025-09-15,Live,1.14,3,2.6
+DEMO-00508,Pet Supplies,25.81,0,Image rejected,2025-09-23,Live,1.11,3,2.7
+DEMO-00509,Home & Kitchen,41.83,0,Image rejected,2025-09-17,Live,2.13,198,93.0
+DEMO-00510,Health,15.88,0,Price error,2025-09-14,Live,1.28,14,10.9
+DEMO-00511,Beauty,60.01,1,,,Live,0.3,22,73.3
+DEMO-00512,Home & Kitchen,10.52,0,Missing attribute,2025-09-21,Live,1.99,176,88.4
+DEMO-00513,Home & Kitchen,40.54,0,Wrong category,2025-09-23,Live,3.03,115,38.0
+DEMO-00514,Beauty,46.95,0,Broken variation,2025-09-21,Live,1.23,125,101.6
+DEMO-00515,Beauty,39.83,1,,,Live,1.21,38,31.4
+DEMO-00516,Pet Supplies,60.17,0,Missing attribute,2025-09-19,Live,1.94,32,16.5
+DEMO-00517,Sports,9.85,0,Broken variation,2025-09-16,Live,0.42,4,9.5
+DEMO-00518,Health,31.36,1,,,Live,1.62,103,63.6
+DEMO-00519,Pet Supplies,44.95,1,,,Live,1.43,98,68.5
+DEMO-00520,Sports,31.16,0,Price error,2025-09-18,Live,2.46,153,62.2
+DEMO-00521,Beauty,26.5,0,Image rejected,2025-09-16,Live,0.51,44,86.3
+DEMO-00522,Sports,17.67,0,Wrong category,2025-09-24,Live,1.23,26,21.1
+DEMO-00523,Pet Supplies,9.71,0,Wrong category,2025-09-18,Live,0.97,24,24.7
+DEMO-00524,Home & Kitchen,58.65,0,Missing attribute,2025-09-13,Live,0.72,2,2.8
+DEMO-00525,Health,54.52,1,,,Live,4.18,248,59.3
+DEMO-00526,Home & Kitchen,48.66,1,,,Live,1.18,28,23.7
+DEMO-00527,Beauty,46.1,0,Broken variation,2025-09-16,Live,0.93,14,15.1
+DEMO-00528,Health,20.73,0,Image rejected,2025-09-19,Live,2.34,24,10.3
+DEMO-00529,Pet Supplies,35.99,1,,,Live,1.42,33,23.2
+DEMO-00530,Home & Kitchen,58.49,1,,,Live,0.42,1,2.4
+DEMO-00531,Sports,9.52,0,Missing attribute,2025-09-21,Live,0.66,18,27.3
+DEMO-00532,Home & Kitchen,10.5,1,,,Live,2.03,16,7.9
+DEMO-00533,Pet Supplies,43.76,0,Wrong category,2025-09-19,Live,0.89,28,31.5
+DEMO-00534,Home & Kitchen,36.89,1,,,Live,1.2,27,22.5
+DEMO-00535,Beauty,46.43,0,Missing attribute,2025-09-18,Live,0.61,20,32.8
+DEMO-00536,Pet Supplies,14.8,1,,,Live,0.82,15,18.3
+DEMO-00537,Sports,63.25,0,Missing attribute,2025-09-13,Live,1.55,75,48.4
+DEMO-00538,Sports,63.85,0,Broken variation,2025-09-20,Live,1.77,63,35.6
+DEMO-00539,Beauty,61.39,0,Missing attribute,2025-09-24,Live,0.52,48,92.3
+DEMO-00540,Home & Kitchen,31.24,1,,,Live,0.64,2,3.1
+DEMO-00541,Pet Supplies,37.41,0,Missing attribute,2025-09-20,Live,1.96,9,4.6
+DEMO-00542,Beauty,14.46,1,,,Live,1.79,5,2.8
+DEMO-00543,Health,56.53,0,Broken variation,2025-09-22,Live,2.31,129,55.8
+DEMO-00544,Health,52.59,0,Missing attribute,2025-09-15,Live,0.4,29,72.5
+DEMO-00545,Health,18.06,0,Missing attribute,2025-09-16,Live,0.7,11,15.7
+DEMO-00546,Health,22.82,1,,,Live,1.54,86,55.8
+DEMO-00547,Beauty,48.17,0,Image rejected,2025-09-19,Live,3.72,325,87.4
+DEMO-00548,Home & Kitchen,20.99,1,,,Live,0.91,14,15.4
+DEMO-00549,Beauty,30.27,1,,,Live,0.16,11,68.8
+DEMO-00550,Sports,33.22,0,Image rejected,2025-09-21,Live,0.42,40,95.2
+DEMO-00551,Beauty,31.97,0,Image rejected,2025-09-22,Live,2.08,68,32.7
+DEMO-00552,Sports,35.77,1,,,Live,0.32,7,21.9
+DEMO-00553,Pet Supplies,51.14,0,Price error,2025-09-20,Live,2.04,224,109.8
+DEMO-00554,Pet Supplies,44.46,0,Missing attribute,2025-09-24,Live,0.65,17,26.2
+DEMO-00555,Health,61.59,0,Missing attribute,2025-09-19,Live,0.94,30,31.9
+DEMO-00556,Health,22.24,0,Image rejected,2025-09-16,Live,0.59,39,66.1
+DEMO-00557,Beauty,29.24,0,Image rejected,2025-09-23,Live,1.59,85,53.5
+DEMO-00558,Pet Supplies,27.2,1,,,Live,0.76,2,2.6
+DEMO-00559,Pet Supplies,51.7,0,Broken variation,2025-09-19,Live,1.58,103,65.2
+DEMO-00560,Home & Kitchen,40.08,1,,,Live,0.76,13,17.1
+DEMO-00561,Beauty,20.67,0,Missing attribute,2025-09-12,Live,0.81,40,49.4
+DEMO-00562,Health,33.38,0,Image rejected,2025-09-15,Live,2.07,110,53.1
+DEMO-00563,Sports,36.54,0,Missing attribute,2025-09-22,Live,2.9,214,73.8
+DEMO-00564,Health,41.35,1,,,Live,0.98,16,16.3
+DEMO-00565,Home & Kitchen,25.99,1,,,Live,1.51,143,94.7
+DEMO-00566,Home & Kitchen,21.45,0,Broken variation,2025-09-15,Live,2.39,182,76.2
+DEMO-00567,Home & Kitchen,49.85,1,,,Live,5.8,129,22.2
+DEMO-00568,Beauty,38.45,0,Image rejected,2025-09-18,Live,1.0,29,29.0
+DEMO-00569,Health,58.68,0,Missing attribute,2025-09-20,Live,3.6,12,3.3
+DEMO-00570,Pet Supplies,28.63,1,,,Live,1.52,75,49.3
+DEMO-00571,Home & Kitchen,37.95,0,Missing attribute,2025-09-21,Live,0.45,5,11.1
+DEMO-00572,Pet Supplies,13.42,1,,,Live,0.89,46,51.7
+DEMO-00573,Home & Kitchen,27.87,0,Missing attribute,2025-09-21,Live,0.27,2,7.4
+DEMO-00574,Home & Kitchen,31.99,1,,,Live,0.48,25,52.1
+DEMO-00575,Beauty,25.86,0,Price error,,Suppressed,0.55,14,25.5
+DEMO-00576,Home & Kitchen,38.6,0,Image rejected,,Suppressed,1.6,121,75.6
+DEMO-00577,Beauty,24.41,0,Missing attribute,,Suppressed,1.18,58,49.2
+DEMO-00578,Pet Supplies,64.71,1,,,Live,2.22,7,3.2
+DEMO-00579,Home & Kitchen,36.91,0,Missing attribute,2025-09-19,Live,0.4,1,2.5
+DEMO-00580,Home & Kitchen,22.4,0,Wrong category,2025-09-15,Live,2.75,71,25.8
+DEMO-00581,Pet Supplies,36.12,0,Image rejected,2025-09-20,Live,0.51,1,2.0
+DEMO-00582,Home & Kitchen,28.27,0,Broken variation,2025-09-18,Live,1.3,114,87.7
+DEMO-00583,Sports,40.49,0,Compliance document,2025-09-18,Live,2.55,290,113.7
+DEMO-00584,Health,40.42,0,Broken variation,2025-09-16,Live,0.51,11,21.6
+DEMO-00585,Sports,9.86,0,Image rejected,2025-09-15,Live,0.95,12,12.6
+DEMO-00586,Pet Supplies,33.88,0,Missing attribute,2025-09-23,Live,1.88,40,21.3
+DEMO-00587,Pet Supplies,60.24,1,,,Live,1.91,36,18.8
+DEMO-00588,Health,37.19,0,Missing attribute,2025-09-19,Live,0.26,0,0.0
+DEMO-00589,Beauty,57.84,0,Broken variation,2025-09-17,Live,1.95,148,75.9
+DEMO-00590,Home & Kitchen,27.03,1,,,Live,0.51,33,64.7
+DEMO-00591,Sports,23.98,1,,,Live,2.83,31,11.0
+DEMO-00592,Health,49.61,0,Image rejected,2025-09-18,Live,1.51,35,23.2
+DEMO-00593,Pet Supplies,17.67,1,,,Live,1.92,170,88.5
+DEMO-00594,Health,30.35,0,Wrong category,,Suppressed,1.36,55,40.4
+DEMO-00595,Sports,20.58,1,,,Live,0.63,19,30.2
+DEMO-00596,Pet Supplies,19.44,1,,,Live,0.6,23,38.3
+DEMO-00597,Sports,45.62,0,Missing attribute,2025-09-15,Live,2.23,9,4.0
+DEMO-00598,Pet Supplies,19.79,1,,,Live,0.6,58,96.7
+DEMO-00599,Sports,25.64,0,Wrong category,2025-09-19,Live,1.88,154,81.9
+DEMO-00600,Health,64.15,1,,,Live,1.5,28,18.7
+DEMO-00601,Beauty,61.12,1,,,Live,1.36,13,9.6
+DEMO-00602,Beauty,19.06,1,,,Live,0.37,22,59.5
+DEMO-00603,Beauty,55.85,0,Missing attribute,2025-09-16,Live,1.06,71,67.0
+DEMO-00604,Home & Kitchen,37.36,1,,,Live,0.3,30,100.0
+DEMO-00605,Beauty,18.84,1,,,Live,4.22,208,49.3
+DEMO-00606,Pet Supplies,57.4,0,Missing attribute,2025-09-18,Live,0.53,21,39.6
+DEMO-00607,Health,48.53,0,Image rejected,2025-09-24,Live,0.77,26,33.8
+DEMO-00608,Pet Supplies,34.8,0,Price error,2025-09-14,Live,0.87,9,10.3
+DEMO-00609,Home & Kitchen,53.85,0,Missing attribute,2025-09-16,Live,1.23,17,13.8
+DEMO-00610,Sports,24.84,1,,,Live,0.59,12,20.3
+DEMO-00611,Home & Kitchen,61.12,0,Price error,2025-09-21,Live,2.93,156,53.2
+DEMO-00612,Health,17.75,1,,,Live,1.64,90,54.9
+DEMO-00613,Pet Supplies,60.76,0,Broken variation,2025-09-19,Live,3.2,59,18.4
+DEMO-00614,Sports,42.57,1,,,Live,1.01,44,43.6
+DEMO-00615,Pet Supplies,29.88,0,Broken variation,2025-09-18,Live,1.17,39,33.3
+DEMO-00616,Sports,55.94,0,Missing attribute,2025-09-14,Live,0.66,2,3.0
+DEMO-00617,Health,62.69,0,Missing attribute,2025-09-17,Live,0.89,33,37.1
+DEMO-00618,Sports,30.82,1,,,Live,0.83,35,42.2
+DEMO-00619,Sports,58.22,0,Image rejected,2025-09-20,Live,0.97,39,40.2
+DEMO-00620,Beauty,27.49,0,Image rejected,2025-09-13,Live,0.84,43,51.2
+DEMO-00621,Beauty,21.08,0,Missing attribute,2025-09-22,Live,0.83,28,33.7
+DEMO-00622,Pet Supplies,58.11,0,Missing attribute,2025-09-18,Live,1.33,75,56.4
+DEMO-00623,Home & Kitchen,41.58,1,,,Live,0.18,2,11.1
+DEMO-00624,Beauty,13.0,1,,,Live,2.27,9,4.0
+DEMO-00625,Beauty,63.96,0,Missing attribute,2025-09-12,Live,3.3,74,22.4
+DEMO-00626,Beauty,33.03,0,Wrong category,2025-09-17,Live,1.01,36,35.6
+DEMO-00627,Health,49.02,1,,,Live,0.61,57,93.4
+DEMO-00628,Sports,14.93,0,Wrong category,,Suppressed,0.88,13,14.8
+DEMO-00629,Pet Supplies,35.38,0,Broken variation,2025-09-20,Live,0.49,18,36.7
+DEMO-00630,Home & Kitchen,34.36,1,,,Live,0.85,29,34.1
+DEMO-00631,Health,43.13,0,Broken variation,2025-09-23,Live,1.99,55,27.6
+DEMO-00632,Pet Supplies,37.2,0,Image rejected,2025-09-20,Live,2.01,17,8.5
+DEMO-00633,Pet Supplies,12.99,0,Wrong category,2025-09-20,Live,0.54,31,57.4
+DEMO-00634,Health,20.33,1,,,Live,1.02,58,56.9
+DEMO-00635,Home & Kitchen,46.3,0,Price error,2025-09-16,Live,0.71,63,88.7
+DEMO-00636,Sports,48.21,1,,,Live,1.75,197,112.6
+DEMO-00637,Sports,35.22,1,,,Live,1.94,36,18.6
+DEMO-00638,Home & Kitchen,38.36,1,,,Live,1.57,55,35.0
+DEMO-00639,Beauty,43.03,0,Image rejected,2025-09-17,Live,2.74,19,6.9
+DEMO-00640,Home & Kitchen,28.36,0,Broken variation,2025-09-14,Live,0.75,12,16.0
+DEMO-00641,Sports,30.55,0,Wrong category,2025-09-16,Live,0.81,6,7.4
+DEMO-00642,Home & Kitchen,49.96,1,,,Live,0.39,8,20.5
+DEMO-00643,Beauty,44.41,0,Broken variation,2025-09-23,Live,0.93,9,9.7
+DEMO-00644,Sports,41.77,0,Missing attribute,2025-09-20,Live,0.87,43,49.4
+DEMO-00645,Health,36.09,0,Missing attribute,2025-09-17,Live,1.1,18,16.4
+DEMO-00646,Home & Kitchen,45.42,0,Wrong category,2025-09-16,Live,1.12,50,44.6
+DEMO-00647,Health,15.84,1,,,Live,1.0,107,107.0
+DEMO-00648,Health,55.9,0,Missing attribute,2025-09-15,Live,1.39,6,4.3
+DEMO-00649,Sports,15.49,0,Missing attribute,2025-09-13,Live,2.11,16,7.6
+DEMO-00650,Health,36.64,0,Image rejected,2025-09-21,Live,0.32,2,6.2
+DEMO-00651,Beauty,22.46,0,Missing attribute,2025-09-15,Live,9.69,652,67.3
+DEMO-00652,Home & Kitchen,63.35,0,Missing attribute,2025-09-14,Live,2.23,157,70.4
+DEMO-00653,Pet Supplies,53.8,0,Image rejected,2025-09-16,Live,0.82,43,52.4
+DEMO-00654,Beauty,37.03,1,,,Live,1.65,6,3.6
+DEMO-00655,Sports,27.95,0,Wrong category,2025-09-21,Live,0.09,2,22.2
+DEMO-00656,Home & Kitchen,17.35,0,Broken variation,2025-09-17,Live,0.77,40,51.9
+DEMO-00657,Health,27.73,0,Missing attribute,2025-09-16,Live,1.13,53,46.9
+DEMO-00658,Beauty,29.93,1,,,Live,3.6,168,46.7
+DEMO-00659,Sports,52.85,0,Price error,2025-09-19,Live,0.2,1,5.0
+DEMO-00660,Health,41.13,0,Missing attribute,2025-09-23,Live,1.1,11,10.0
+DEMO-00661,Home & Kitchen,62.41,0,Image rejected,2025-09-20,Live,1.91,74,38.7
+DEMO-00662,Sports,62.41,0,Wrong category,,Suppressed,0.65,6,9.2
+DEMO-00663,Home & Kitchen,60.65,1,,,Live,1.87,40,21.4
+DEMO-00664,Home & Kitchen,16.76,0,Image rejected,,Suppressed,1.02,74,72.5
+DEMO-00665,Pet Supplies,9.66,0,Price error,2025-09-18,Live,1.68,38,22.6
+DEMO-00666,Health,39.21,0,Broken variation,2025-09-20,Live,0.6,2,3.3
+DEMO-00667,Beauty,47.72,1,,,Live,1.31,17,13.0
+DEMO-00668,Beauty,15.97,1,,,Live,0.51,2,3.9
+DEMO-00669,Home & Kitchen,63.47,0,Image rejected,2025-09-18,Live,3.15,16,5.1
+DEMO-00670,Health,42.97,1,,,Live,3.28,176,53.7
+DEMO-00671,Pet Supplies,28.99,0,Image rejected,2025-09-13,Live,0.59,49,83.1
+DEMO-00672,Sports,35.51,0,Missing attribute,2025-09-20,Live,1.35,73,54.1
+DEMO-00673,Home & Kitchen,25.17,0,Image rejected,,Suppressed,0.63,69,109.5
+DEMO-00674,Pet Supplies,22.42,1,,,Live,1.13,9,8.0
+DEMO-00675,Health,26.32,1,,,Live,0.59,44,74.6
+DEMO-00676,Home & Kitchen,15.55,0,Missing attribute,2025-09-21,Live,0.77,24,31.2
+DEMO-00677,Pet Supplies,12.0,0,Missing attribute,2025-09-19,Live,1.0,15,15.0
+DEMO-00678,Sports,14.71,0,Missing attribute,2025-09-12,Live,0.57,11,19.3
+DEMO-00679,Home & Kitchen,47.0,0,Image rejected,,Suppressed,1.13,7,6.2
+DEMO-00680,Home & Kitchen,24.04,1,,,Live,1.66,187,112.7
+DEMO-00681,Beauty,19.17,0,Broken variation,2025-09-16,Live,2.0,8,4.0
+DEMO-00682,Health,59.67,1,,,Live,0.5,2,4.0
+DEMO-00683,Health,36.58,0,Wrong category,2025-09-18,Live,1.49,137,91.9
+DEMO-00684,Pet Supplies,26.2,1,,,Live,2.16,67,31.0
+DEMO-00685,Beauty,11.69,0,Missing attribute,2025-09-15,Live,1.33,5,3.8
+DEMO-00686,Sports,55.76,0,Image rejected,2025-09-22,Live,0.58,40,69.0
+DEMO-00687,Health,24.85,0,Price error,2025-09-20,Live,1.12,16,14.3
+DEMO-00688,Sports,47.39,0,Broken variation,2025-09-17,Live,0.67,12,17.9
+DEMO-00689,Home & Kitchen,28.09,0,Wrong category,2025-09-12,Live,1.1,11,10.0
+DEMO-00690,Beauty,62.44,0,Compliance document,2025-09-20,Live,0.4,13,32.5
+DEMO-00691,Sports,27.29,0,Broken variation,2025-09-17,Live,0.77,84,109.1
+DEMO-00692,Pet Supplies,13.25,1,,,Live,2.86,179,62.6
+DEMO-00693,Sports,18.99,0,Image rejected,2025-09-19,Live,1.96,215,109.7
+DEMO-00694,Pet Supplies,64.66,1,,,Live,0.25,18,72.0
+DEMO-00695,Health,29.09,1,,,Live,0.51,2,3.9
+DEMO-00696,Health,17.19,0,Image rejected,2025-09-19,Live,0.63,24,38.1
+DEMO-00697,Pet Supplies,33.37,0,Image rejected,2025-09-16,Live,0.62,14,22.6
+DEMO-00698,Beauty,46.89,0,Image rejected,2025-09-19,Live,1.21,65,53.7
+DEMO-00699,Health,34.57,0,Missing attribute,2025-09-17,Live,1.56,84,53.8
+DEMO-00700,Health,59.85,0,Broken variation,2025-09-22,Live,0.69,47,68.1
+DEMO-00701,Sports,51.33,1,,,Live,0.76,7,9.2
+DEMO-00702,Sports,33.69,1,,,Live,0.4,38,95.0
+DEMO-00703,Home & Kitchen,57.4,1,,,Live,0.73,2,2.7
+DEMO-00704,Health,55.94,0,Image rejected,2025-09-20,Live,1.43,125,87.4
+DEMO-00705,Health,32.79,1,,,Live,3.55,141,39.7
+DEMO-00706,Pet Supplies,41.18,1,,,Live,1.2,4,3.3
+DEMO-00707,Sports,51.48,0,Image rejected,2025-09-19,Live,1.22,3,2.5
+DEMO-00708,Pet Supplies,48.4,0,Image rejected,2025-09-15,Live,1.2,53,44.2
+DEMO-00709,Sports,58.07,1,,,Live,1.85,68,36.8
+DEMO-00710,Health,39.25,1,,,Live,2.45,80,32.7
+DEMO-00711,Sports,15.31,1,,,Live,1.12,80,71.4
+DEMO-00712,Pet Supplies,18.73,0,Missing attribute,2025-09-14,Live,2.59,64,24.7
+DEMO-00713,Home & Kitchen,63.25,0,Broken variation,2025-09-15,Live,2.44,43,17.6
+DEMO-00714,Sports,57.93,0,Wrong category,2025-09-17,Live,0.6,43,71.7
+DEMO-00715,Health,13.94,1,,,Live,0.37,1,2.7
+DEMO-00716,Pet Supplies,34.87,0,Missing attribute,2025-09-21,Live,3.81,131,34.4
+DEMO-00717,Sports,19.27,0,Missing attribute,2025-09-17,Live,0.91,3,3.3
+DEMO-00718,Pet Supplies,21.52,0,Image rejected,2025-09-15,Live,0.19,4,21.1
+DEMO-00719,Home & Kitchen,14.14,0,Missing attribute,2025-09-25,Live,0.63,4,6.3
+DEMO-00720,Sports,13.97,0,Missing attribute,2025-09-13,Live,1.74,105,60.3
+DEMO-00721,Sports,32.35,0,Broken variation,2025-09-18,Live,0.31,22,71.0
+DEMO-00722,Home & Kitchen,51.83,1,,,Live,0.81,45,55.6
+DEMO-00723,Health,18.43,1,,,Live,1.39,31,22.3
+DEMO-00724,Home & Kitchen,20.91,0,Missing attribute,2025-09-22,Live,1.61,124,77.0
+DEMO-00725,Pet Supplies,52.68,1,,,Live,1.11,38,34.2
+DEMO-00726,Health,21.15,0,Image rejected,,Suppressed,0.56,34,60.7
+DEMO-00727,Beauty,41.1,1,,,Live,1.65,5,3.0
+DEMO-00728,Health,25.84,0,Wrong category,2025-09-20,Live,0.74,28,37.8
+DEMO-00729,Sports,35.7,0,Broken variation,,Suppressed,1.34,16,11.9
+DEMO-00730,Health,21.97,0,Image rejected,,Suppressed,0.55,9,16.4
+DEMO-00731,Beauty,37.46,0,Price error,2025-09-20,Live,0.42,12,28.6
+DEMO-00732,Health,10.75,0,Missing attribute,2025-09-20,Live,0.98,106,108.2
+DEMO-00733,Beauty,47.56,0,Image rejected,2025-09-15,Live,3.24,35,10.8
+DEMO-00734,Sports,53.69,0,Broken variation,2025-09-11,Live,0.21,0,0.0
+DEMO-00735,Sports,59.52,0,Price error,2025-09-15,Live,1.44,97,67.4
+DEMO-00736,Health,60.28,0,Missing attribute,,Suppressed,2.12,14,6.6
+DEMO-00737,Health,28.25,1,,,Live,1.19,55,46.2
+DEMO-00738,Beauty,63.43,0,Broken variation,2025-09-18,Live,1.32,25,18.9
+DEMO-00739,Beauty,46.69,0,Missing attribute,2025-09-19,Live,2.01,42,20.9
+DEMO-00740,Beauty,34.53,1,,,Live,1.07,61,57.0
+DEMO-00741,Beauty,64.58,0,Price error,2025-09-19,Live,0.55,60,109.1
+DEMO-00742,Sports,23.2,1,,,Live,0.55,31,56.4
+DEMO-00743,Pet Supplies,11.61,0,Missing attribute,2025-09-19,Live,1.43,121,84.6
+DEMO-00744,Pet Supplies,57.79,0,Price error,2025-09-17,Live,1.45,55,37.9
+DEMO-00745,Beauty,24.55,0,Broken variation,2025-09-12,Live,1.37,127,92.7
+DEMO-00746,Sports,62.56,0,Missing attribute,2025-09-16,Live,1.13,37,32.7
+DEMO-00747,Beauty,25.03,0,Missing attribute,,Suppressed,0.42,21,50.0
+DEMO-00748,Beauty,38.97,1,,,Live,3.1,31,10.0
+DEMO-00749,Pet Supplies,33.56,0,Wrong category,2025-09-16,Live,4.35,154,35.4
+DEMO-00750,Pet Supplies,21.63,0,Image rejected,2025-09-18,Live,1.63,106,65.0
+DEMO-00751,Beauty,59.38,1,,,Live,1.83,134,73.2
+DEMO-00752,Health,43.63,1,,,Live,0.78,66,84.6
+DEMO-00753,Home & Kitchen,25.0,0,Missing attribute,2025-09-23,Live,1.55,112,72.3
+DEMO-00754,Home & Kitchen,14.54,0,Missing attribute,2025-09-21,Live,1.44,29,20.1
+DEMO-00755,Sports,35.12,0,Wrong category,2025-09-18,Live,1.48,103,69.6
+DEMO-00756,Beauty,11.4,1,,,Live,3.42,146,42.7
+DEMO-00757,Home & Kitchen,19.53,0,Missing attribute,2025-09-22,Live,1.6,186,116.2
+DEMO-00758,Pet Supplies,34.34,0,Wrong category,2025-09-12,Live,1.13,11,9.7
+DEMO-00759,Sports,41.6,0,Image rejected,2025-09-20,Live,2.01,20,10.0
+DEMO-00760,Pet Supplies,59.94,0,Missing attribute,2025-09-16,Live,6.52,517,79.3
+DEMO-00761,Home & Kitchen,57.57,1,,,Live,1.53,5,3.3
+DEMO-00762,Sports,28.18,1,,,Live,1.17,5,4.3
+DEMO-00763,Beauty,61.46,1,,,Live,0.64,15,23.4
+DEMO-00764,Health,10.71,0,Image rejected,2025-09-21,Live,0.57,22,38.6
+DEMO-00765,Beauty,53.64,1,,,Live,1.58,6,3.8
+DEMO-00766,Sports,35.22,0,Missing attribute,2025-09-24,Live,0.58,11,19.0
+DEMO-00767,Pet Supplies,12.28,0,Image rejected,2025-09-17,Live,1.25,42,33.6
+DEMO-00768,Beauty,52.49,0,Missing attribute,2025-09-20,Live,2.46,7,2.8
+DEMO-00769,Pet Supplies,19.03,1,,,Live,0.39,17,43.6
+DEMO-00770,Sports,24.66,0,Missing attribute,2025-09-20,Live,0.92,3,3.3
+DEMO-00771,Pet Supplies,36.59,1,,,Live,2.34,72,30.8
+DEMO-00772,Beauty,23.66,1,,,Live,2.01,131,65.2
+DEMO-00773,Beauty,51.68,0,Wrong category,2025-09-18,Live,2.09,219,104.8
+DEMO-00774,Sports,23.41,0,Broken variation,2025-09-19,Live,0.94,25,26.6
+DEMO-00775,Beauty,47.74,0,Missing attribute,2025-09-18,Live,1.65,44,26.7
+DEMO-00776,Home & Kitchen,32.44,1,,,Live,0.69,12,17.4
+DEMO-00777,Home & Kitchen,33.42,0,Missing attribute,2025-09-17,Live,0.71,39,54.9
+DEMO-00778,Beauty,27.83,1,,,Live,0.91,70,76.9
+DEMO-00779,Sports,58.66,0,Missing attribute,,Suppressed,0.25,0,0.0
+DEMO-00780,Health,12.7,0,Missing attribute,2025-09-22,Live,2.15,14,6.5
+DEMO-00781,Home & Kitchen,26.62,0,Image rejected,2025-09-18,Live,1.4,103,73.6
+DEMO-00782,Sports,36.64,0,Missing attribute,2025-09-16,Live,3.79,35,9.2
+DEMO-00783,Health,17.5,0,Missing attribute,2025-09-16,Live,1.13,4,3.5
+DEMO-00784,Pet Supplies,21.87,0,Image rejected,2025-09-19,Live,2.18,38,17.4
+DEMO-00785,Health,20.28,1,,,Live,0.47,47,100.0
+DEMO-00786,Beauty,45.35,1,,,Live,0.8,31,38.8
+DEMO-00787,Sports,49.18,0,Image rejected,2025-09-13,Live,0.46,1,2.2
+DEMO-00788,Sports,58.6,0,Wrong category,2025-09-12,Live,1.14,4,3.5
+DEMO-00789,Health,47.18,1,,,Live,1.62,61,37.7
+DEMO-00790,Home & Kitchen,26.98,0,Wrong category,2025-09-14,Live,1.83,68,37.2
+DEMO-00791,Home & Kitchen,29.68,0,Wrong category,,Suppressed,1.48,24,16.2
+DEMO-00792,Beauty,30.59,0,Wrong category,2025-09-17,Live,1.12,42,37.5
+DEMO-00793,Health,24.16,0,Compliance document,2025-09-24,Live,0.63,4,6.3
+DEMO-00794,Home & Kitchen,21.88,0,Image rejected,2025-09-24,Live,1.02,27,26.5
+DEMO-00795,Home & Kitchen,21.88,0,Wrong category,,Suppressed,0.98,38,38.8
+DEMO-00796,Health,29.47,0,Missing attribute,2025-09-18,Live,1.28,14,10.9
+DEMO-00797,Home & Kitchen,32.55,0,Wrong category,2025-09-24,Live,1.08,8,7.4
+DEMO-00798,Home & Kitchen,50.26,0,Broken variation,2025-09-24,Live,1.55,61,39.4
+DEMO-00799,Health,20.14,0,Missing attribute,2025-09-19,Live,0.37,10,27.0
+DEMO-00800,Sports,62.69,0,Image rejected,2025-09-13,Live,0.84,90,107.1
+DEMO-00801,Home & Kitchen,26.22,1,,,Live,0.84,52,61.9
+DEMO-00802,Home & Kitchen,17.71,0,Missing attribute,,Suppressed,3.13,169,54.0
+DEMO-00803,Health,30.03,0,Broken variation,2025-09-16,Live,8.48,229,27.0
+DEMO-00804,Sports,20.99,0,Price error,2025-09-18,Live,0.32,10,31.2
+DEMO-00805,Pet Supplies,33.02,0,Missing attribute,2025-09-21,Live,1.4,29,20.7
+DEMO-00806,Pet Supplies,41.79,0,Broken variation,2025-09-12,Live,0.66,5,7.6
+DEMO-00807,Health,29.32,0,Missing attribute,2025-09-12,Live,1.08,36,33.3
+DEMO-00808,Health,57.95,0,Missing attribute,2025-09-22,Live,2.44,151,61.9
+DEMO-00809,Sports,24.73,0,Missing attribute,2025-09-15,Live,1.36,6,4.4
+DEMO-00810,Sports,48.04,1,,,Live,1.37,74,54.0
+DEMO-00811,Home & Kitchen,55.19,0,Broken variation,2025-09-18,Live,0.88,27,30.7
+DEMO-00812,Beauty,14.97,1,,,Live,2.45,19,7.8
+DEMO-00813,Health,25.31,0,Missing attribute,2025-09-22,Live,0.52,51,98.1
+DEMO-00814,Home & Kitchen,59.94,0,Missing attribute,2025-09-20,Live,0.73,3,4.1
+DEMO-00815,Sports,62.98,0,Broken variation,2025-09-18,Live,1.97,61,31.0
+DEMO-00816,Health,45.36,1,,,Live,0.97,6,6.2
+DEMO-00817,Pet Supplies,45.02,1,,,Live,0.35,2,5.7
+DEMO-00818,Beauty,61.04,1,,,Live,3.09,77,24.9
+DEMO-00819,Health,51.83,0,Price error,2025-09-14,Live,1.48,124,83.8
+DEMO-00820,Sports,50.23,0,Image rejected,2025-09-16,Live,1.09,27,24.8
+DEMO-00821,Beauty,20.52,0,Missing attribute,2025-09-24,Live,1.93,9,4.7
+DEMO-00822,Health,14.06,0,Wrong category,2025-09-24,Live,1.91,16,8.4
+DEMO-00823,Sports,12.13,1,,,Live,1.27,12,9.4
+DEMO-00824,Home & Kitchen,16.63,1,,,Live,0.36,3,8.3
+DEMO-00825,Sports,51.29,1,,,Live,1.21,36,29.8
+DEMO-00826,Pet Supplies,10.86,0,Missing attribute,2025-09-24,Live,1.19,25,21.0
+DEMO-00827,Home & Kitchen,33.3,0,Missing attribute,2025-09-14,Live,0.67,51,76.1
+DEMO-00828,Sports,24.13,1,,,Live,0.88,7,8.0
+DEMO-00829,Pet Supplies,15.61,1,,,Live,2.6,42,16.2
+DEMO-00830,Home & Kitchen,49.77,1,,,Live,0.82,25,30.5
+DEMO-00831,Beauty,39.47,0,Broken variation,,Suppressed,1.63,6,3.7
+DEMO-00832,Pet Supplies,10.16,1,,,Live,2.26,231,102.2
+DEMO-00833,Health,44.03,0,Image rejected,2025-09-22,Live,0.86,60,69.8
+DEMO-00834,Home & Kitchen,26.02,0,Price error,2025-09-22,Live,0.66,28,42.4
+DEMO-00835,Health,30.7,0,Image rejected,2025-09-24,Live,1.36,104,76.5
+DEMO-00836,Pet Supplies,47.45,0,Broken variation,2025-09-17,Live,0.29,3,10.3
+DEMO-00837,Pet Supplies,47.98,1,,,Live,2.2,202,91.8
+DEMO-00838,Pet Supplies,62.35,1,,,Live,0.66,8,12.1
+DEMO-00839,Health,43.71,0,Missing attribute,2025-09-12,Live,2.13,68,31.9
+DEMO-00840,Sports,56.16,0,Broken variation,2025-09-17,Live,1.51,7,4.6
+DEMO-00841,Sports,37.33,0,Image rejected,2025-09-23,Live,0.52,30,57.7
+DEMO-00842,Home & Kitchen,27.79,0,Image rejected,2025-09-12,Live,0.86,34,39.5
+DEMO-00843,Home & Kitchen,29.59,0,Wrong category,2025-09-20,Live,0.61,34,55.7
+DEMO-00844,Health,54.18,0,Price error,2025-09-17,Live,0.39,1,2.6
+DEMO-00845,Beauty,23.52,1,,,Live,2.24,211,94.2
+DEMO-00846,Health,64.76,1,,,Live,0.64,19,29.7
+DEMO-00847,Sports,47.31,1,,,Live,2.43,171,70.4
+DEMO-00848,Home & Kitchen,63.03,0,Price error,2025-09-22,Live,0.58,21,36.2
+DEMO-00849,Pet Supplies,43.54,0,Compliance document,2025-09-22,Live,4.6,146,31.7
+DEMO-00850,Home & Kitchen,17.43,0,Missing attribute,2025-09-23,Live,1.81,17,9.4
+DEMO-00851,Health,51.58,0,Price error,2025-09-23,Live,0.37,11,29.7
+DEMO-00852,Sports,11.66,1,,,Live,1.5,12,8.0
+DEMO-00853,Health,58.47,0,Missing attribute,2025-09-17,Live,0.21,7,33.3
+DEMO-00854,Beauty,30.81,1,,,Live,0.57,28,49.1
+DEMO-00855,Beauty,46.62,1,,,Live,1.87,26,13.9
+DEMO-00856,Pet Supplies,48.89,0,Image rejected,2025-09-15,Live,0.4,10,25.0
+DEMO-00857,Sports,37.29,0,Missing attribute,2025-09-20,Live,0.3,7,23.3
+DEMO-00858,Beauty,33.66,0,Image rejected,2025-09-21,Live,2.9,170,58.6
+DEMO-00859,Sports,54.74,0,Wrong category,2025-09-20,Live,2.3,9,3.9
+DEMO-00860,Beauty,21.28,0,Missing attribute,,Suppressed,1.51,20,13.2
+DEMO-00861,Health,47.39,1,,,Live,3.43,9,2.6
+DEMO-00862,Beauty,28.36,1,,,Live,0.55,7,12.7
+DEMO-00863,Health,40.74,0,Missing attribute,2025-09-16,Live,1.18,97,82.2
+DEMO-00864,Health,40.72,1,,,Live,2.68,134,50.0
+DEMO-00865,Home & Kitchen,56.03,0,Wrong category,2025-09-21,Live,1.16,60,51.7
+DEMO-00866,Health,10.19,0,Price error,2025-09-23,Live,2.94,84,28.6
+DEMO-00867,Beauty,44.8,0,Broken variation,2025-09-17,Live,0.74,33,44.6
+DEMO-00868,Sports,32.83,0,Missing attribute,2025-09-13,Live,2.22,168,75.7
+DEMO-00869,Pet Supplies,51.91,0,Missing attribute,2025-09-21,Live,3.52,11,3.1
+DEMO-00870,Health,9.95,1,,,Live,1.13,48,42.5
+DEMO-00871,Home & Kitchen,48.1,0,Broken variation,2025-09-22,Live,0.29,6,20.7
+DEMO-00872,Sports,33.56,0,Image rejected,2025-09-21,Live,0.18,1,5.6
+DEMO-00873,Home & Kitchen,15.84,1,,,Live,2.95,9,3.1
+DEMO-00874,Sports,15.14,0,Missing attribute,2025-09-18,Live,2.18,72,33.0
+DEMO-00875,Health,45.26,1,,,Live,1.61,69,42.9
+DEMO-00876,Pet Supplies,55.47,1,,,Live,0.7,5,7.1
+DEMO-00877,Health,27.05,1,,,Live,1.6,43,26.9
+DEMO-00878,Beauty,39.2,0,Missing attribute,2025-09-17,Live,2.43,24,9.9
+DEMO-00879,Health,64.66,1,,,Live,2.64,42,15.9
+DEMO-00880,Pet Supplies,63.94,0,Compliance document,2025-09-22,Live,1.21,9,7.4
+DEMO-00881,Beauty,32.6,1,,,Live,1.14,61,53.5
+DEMO-00882,Pet Supplies,38.39,0,Broken variation,2025-09-20,Live,0.87,3,3.4
+DEMO-00883,Pet Supplies,28.25,0,Missing attribute,2025-09-21,Live,1.48,108,73.0
+DEMO-00884,Pet Supplies,61.38,0,Image rejected,2025-09-18,Live,1.96,73,37.2
+DEMO-00885,Health,38.32,0,Image rejected,2025-09-13,Live,1.84,5,2.7
+DEMO-00886,Pet Supplies,12.93,1,,,Live,0.66,39,59.1
+DEMO-00887,Beauty,47.56,1,,,Live,1.45,114,78.6
+DEMO-00888,Health,16.77,1,,,Live,0.99,15,15.2
+DEMO-00889,Health,49.04,0,Price error,2025-09-17,Live,0.69,64,92.8
+DEMO-00890,Home & Kitchen,33.14,0,Missing attribute,2025-09-16,Live,0.56,8,14.3
+DEMO-00891,Health,16.99,1,,,Live,2.94,87,29.6
+DEMO-00892,Sports,21.4,1,,,Live,0.45,12,26.7
+DEMO-00893,Health,19.79,1,,,Live,3.61,77,21.3
+DEMO-00894,Home & Kitchen,21.32,1,,,Live,0.69,28,40.6
+DEMO-00895,Home & Kitchen,40.51,0,Missing attribute,2025-09-21,Live,0.73,42,57.5
+DEMO-00896,Pet Supplies,52.55,0,Missing attribute,2025-09-23,Live,0.64,6,9.4
+DEMO-00897,Health,23.7,1,,,Live,2.2,59,26.8
+DEMO-00898,Sports,38.87,0,Price error,2025-09-24,Live,1.98,17,8.6
+DEMO-00899,Home & Kitchen,13.67,0,Missing attribute,2025-09-16,Live,0.99,49,49.5
+DEMO-00900,Home & Kitchen,30.27,0,Image rejected,2025-09-23,Live,1.4,60,42.9
+DEMO-00901,Sports,26.06,0,Image rejected,2025-09-17,Live,1.41,50,35.5
+DEMO-00902,Health,37.24,0,Missing attribute,2025-09-20,Live,1.36,47,34.6
+DEMO-00903,Pet Supplies,42.72,0,Broken variation,2025-09-16,Live,0.92,8,8.7
+DEMO-00904,Beauty,24.92,0,Missing attribute,2025-09-19,Live,2.1,132,62.9
+DEMO-00905,Home & Kitchen,45.71,0,Missing attribute,2025-09-14,Live,0.36,7,19.4
+DEMO-00906,Pet Supplies,14.09,1,,,Live,0.62,41,66.1
+DEMO-00907,Beauty,16.46,0,Broken variation,,Suppressed,2.38,133,55.9
+DEMO-00908,Beauty,23.64,0,Compliance document,2025-09-19,Live,0.85,13,15.3
+DEMO-00909,Beauty,25.02,0,Image rejected,2025-09-16,Live,0.99,21,21.2
+DEMO-00910,Pet Supplies,26.62,1,,,Live,0.66,7,10.6
+DEMO-00911,Sports,39.89,1,,,Live,2.26,10,4.4
+DEMO-00912,Home & Kitchen,39.24,1,,,Live,1.19,31,26.1
+DEMO-00913,Home & Kitchen,18.41,1,,,Live,2.71,101,37.3
+DEMO-00914,Home & Kitchen,63.33,1,,,Live,0.97,78,80.4
+DEMO-00915,Beauty,49.9,0,Wrong category,2025-09-17,Live,0.93,39,41.9
+DEMO-00916,Home & Kitchen,29.83,0,Image rejected,2025-09-22,Live,1.19,18,15.1
+DEMO-00917,Health,16.43,0,Image rejected,2025-09-18,Live,1.17,15,12.8
+DEMO-00918,Home & Kitchen,22.52,1,,,Live,0.32,1,3.1
+DEMO-00919,Beauty,46.28,0,Missing attribute,2025-09-20,Live,0.68,15,22.1
+DEMO-00920,Beauty,43.87,0,Missing attribute,2025-09-19,Live,1.63,20,12.3
+DEMO-00921,Sports,32.15,1,,,Live,0.64,14,21.9
+DEMO-00922,Sports,28.18,0,Broken variation,2025-09-18,Live,1.33,5,3.8
+DEMO-00923,Pet Supplies,56.74,0,Missing attribute,2025-09-13,Live,0.41,7,17.1
+DEMO-00924,Sports,13.92,0,Price error,2025-09-16,Live,0.7,62,88.6
+DEMO-00925,Beauty,27.95,0,Wrong category,2025-09-23,Live,1.25,54,43.2
+DEMO-00926,Sports,48.51,0,Broken variation,2025-09-19,Live,0.78,2,2.6
+DEMO-00927,Home & Kitchen,60.62,1,,,Live,0.72,19,26.4
+DEMO-00928,Health,41.58,0,Missing attribute,2025-09-17,Live,4.22,13,3.1
+DEMO-00929,Home & Kitchen,62.09,0,Missing attribute,2025-09-23,Live,1.86,86,46.2
+DEMO-00930,Sports,29.14,0,Missing attribute,2025-09-15,Live,0.4,43,107.5
+DEMO-00931,Pet Supplies,36.7,0,Missing attribute,2025-09-12,Live,2.4,155,64.6
+DEMO-00932,Sports,19.92,0,Compliance document,2025-09-16,Live,0.9,4,4.4
+DEMO-00933,Beauty,21.39,0,Wrong category,2025-09-18,Live,1.59,58,36.5
+DEMO-00934,Pet Supplies,47.73,1,,,Live,0.96,50,52.1
+DEMO-00935,Beauty,25.72,0,Missing attribute,2025-09-24,Live,0.81,16,19.8
+DEMO-00936,Beauty,16.67,0,Wrong category,2025-09-18,Live,1.71,99,57.9
+DEMO-00937,Pet Supplies,44.3,0,Missing attribute,2025-09-17,Live,1.69,7,4.1
+DEMO-00938,Health,16.37,0,Missing attribute,2025-09-12,Live,0.2,6,30.0
+DEMO-00939,Pet Supplies,45.57,0,Wrong category,2025-09-22,Live,0.51,1,2.0
+DEMO-00940,Beauty,21.96,0,Wrong category,2025-09-17,Live,1.33,26,19.5
+DEMO-00941,Health,34.88,0,Missing attribute,2025-09-16,Live,0.23,1,4.3
+DEMO-00942,Sports,37.19,1,,,Live,4.09,13,3.2
+DEMO-00943,Home & Kitchen,34.11,1,,,Live,0.3,5,16.7
+DEMO-00944,Pet Supplies,36.13,0,Broken variation,2025-09-19,Live,1.7,93,54.7
+DEMO-00945,Sports,32.61,0,Missing attribute,2025-09-21,Live,1.84,54,29.3
+DEMO-00946,Home & Kitchen,24.63,0,Missing attribute,2025-09-20,Live,0.86,70,81.4
+DEMO-00947,Beauty,12.01,0,Missing attribute,2025-09-23,Live,0.25,2,8.0
+DEMO-00948,Sports,21.64,1,,,Live,2.75,94,34.2
+DEMO-00949,Sports,17.77,0,Image rejected,2025-09-18,Live,0.79,89,112.7
+DEMO-00950,Home & Kitchen,63.9,0,Wrong category,2025-09-18,Live,3.06,202,66.0
+DEMO-00951,Home & Kitchen,64.41,1,,,Live,1.64,63,38.4
+DEMO-00952,Pet Supplies,30.56,0,Missing attribute,2025-09-19,Live,0.6,33,55.0
+DEMO-00953,Sports,56.78,0,Missing attribute,,Suppressed,0.73,8,11.0
+DEMO-00954,Beauty,25.01,1,,,Live,0.54,20,37.0
+DEMO-00955,Home & Kitchen,23.81,0,Image rejected,2025-09-25,Live,0.5,4,8.0
+DEMO-00956,Home & Kitchen,36.79,0,Wrong category,2025-09-20,Live,1.71,74,43.3
+DEMO-00957,Health,13.61,1,,,Live,1.04,3,2.9
+DEMO-00958,Health,18.75,0,Missing attribute,2025-09-23,Live,4.59,289,63.0
+DEMO-00959,Sports,59.17,1,,,Live,0.53,40,75.5
+DEMO-00960,Beauty,18.1,0,Missing attribute,2025-09-22,Live,1.36,68,50.0
+DEMO-00961,Beauty,10.37,0,Broken variation,2025-09-13,Live,0.7,3,4.3
+DEMO-00962,Health,47.52,1,,,Live,0.31,11,35.5
+DEMO-00963,Health,14.32,0,Wrong category,2025-09-21,Live,0.9,46,51.1
+DEMO-00964,Home & Kitchen,16.74,1,,,Live,0.29,18,62.1
+DEMO-00965,Beauty,29.73,1,,,Live,0.46,5,10.9
+DEMO-00966,Sports,59.32,0,Price error,2025-09-12,Live,2.41,125,51.9
+DEMO-00967,Health,36.41,0,Image rejected,2025-09-13,Live,2.79,151,54.1
+DEMO-00968,Health,16.69,1,,,Live,1.9,16,8.4
+DEMO-00969,Pet Supplies,12.77,0,Compliance document,2025-09-20,Live,0.66,13,19.7
+DEMO-00970,Home & Kitchen,37.08,0,Missing attribute,2025-09-15,Live,0.53,19,35.8
+DEMO-00971,Health,54.15,0,Missing attribute,2025-09-19,Live,0.82,5,6.1
+DEMO-00972,Sports,45.69,0,Missing attribute,2025-09-24,Live,0.48,4,8.3
+DEMO-00973,Pet Supplies,54.2,0,Missing attribute,2025-09-17,Live,2.67,30,11.2
+DEMO-00974,Beauty,61.0,1,,,Live,0.42,18,42.9
+DEMO-00975,Pet Supplies,52.03,1,,,Live,1.19,46,38.7
+DEMO-00976,Pet Supplies,21.97,0,Missing attribute,2025-09-24,Live,0.37,8,21.6
+DEMO-00977,Health,32.15,0,Missing attribute,2025-09-20,Live,0.54,23,42.6
+DEMO-00978,Sports,50.73,0,Missing attribute,2025-09-17,Live,1.77,90,50.8
+DEMO-00979,Pet Supplies,19.85,0,Price error,,Suppressed,1.72,17,9.9
+DEMO-00980,Beauty,58.51,0,Image rejected,2025-09-20,Live,1.18,11,9.3
+DEMO-00981,Pet Supplies,51.88,0,Broken variation,2025-09-18,Live,0.81,90,111.1
+DEMO-00982,Pet Supplies,12.76,1,,,Live,0.38,5,13.2
+DEMO-00983,Sports,50.64,0,Price error,2025-09-23,Live,7.18,471,65.6
+DEMO-00984,Health,50.87,0,Price error,2025-09-23,Live,0.55,2,3.6
+DEMO-00985,Beauty,16.83,1,,,Live,4.31,257,59.6
+DEMO-00986,Beauty,26.22,0,Image rejected,2025-09-17,Live,0.81,47,58.0
+DEMO-00987,Home & Kitchen,11.79,1,,,Live,1.65,7,4.2
+DEMO-00988,Sports,63.42,0,Missing attribute,2025-09-13,Live,1.42,6,4.2
+DEMO-00989,Home & Kitchen,27.83,1,,,Live,0.5,11,22.0
+DEMO-00990,Sports,46.74,0,Broken variation,2025-09-14,Live,0.66,6,9.1
+DEMO-00991,Beauty,47.3,0,Missing attribute,2025-09-19,Live,0.27,2,7.4
+DEMO-00992,Health,45.53,1,,,Live,1.53,7,4.6
+DEMO-00993,Sports,15.22,0,Wrong category,2025-09-16,Live,1.16,11,9.5
+DEMO-00994,Sports,54.2,0,Image rejected,2025-09-24,Live,0.72,2,2.8
+DEMO-00995,Beauty,15.43,0,Missing attribute,2025-09-13,Live,1.85,24,13.0
+DEMO-00996,Health,54.42,0,Missing attribute,2025-09-17,Live,1.11,4,3.6
+DEMO-00997,Home & Kitchen,60.98,1,,,Live,1.41,72,51.1
+DEMO-00998,Health,33.7,0,Missing attribute,2025-09-15,Live,1.25,51,40.8
+DEMO-00999,Pet Supplies,17.29,0,Broken variation,2025-09-18,Live,0.34,1,2.9
+DEMO-01000,Sports,28.55,0,Missing attribute,2025-09-21,Live,0.86,12,14.0
+DEMO-01001,Sports,48.75,0,Missing attribute,2025-09-19,Live,0.5,40,80.0
+DEMO-01002,Home & Kitchen,9.78,0,Missing attribute,2025-09-13,Live,0.64,17,26.6
+DEMO-01003,Beauty,42.91,0,Missing attribute,2025-09-20,Live,1.58,29,18.4
+DEMO-01004,Pet Supplies,60.82,1,,,Live,2.52,22,8.7
+DEMO-01005,Sports,31.75,0,Image rejected,2025-09-21,Live,2.67,22,8.2
+DEMO-01006,Home & Kitchen,56.9,0,Broken variation,2025-09-18,Live,1.48,163,110.1
+DEMO-01007,Home & Kitchen,28.57,0,Image rejected,2025-09-15,Live,1.21,12,9.9
+DEMO-01008,Health,17.0,1,,,Live,2.53,87,34.4
+DEMO-01009,Pet Supplies,62.02,1,,,Live,0.67,28,41.8
+DEMO-01010,Home & Kitchen,47.16,0,Missing attribute,2025-09-18,Live,2.99,95,31.8
+DEMO-01011,Sports,13.25,0,Missing attribute,2025-09-20,Live,1.29,87,67.4
+DEMO-01012,Sports,30.31,0,Image rejected,2025-09-17,Live,1.07,4,3.7
+DEMO-01013,Beauty,47.72,0,Missing attribute,,Suppressed,3.18,195,61.3
+DEMO-01014,Pet Supplies,44.84,0,Missing attribute,,Suppressed,3.12,46,14.7
+DEMO-01015,Health,22.42,0,Compliance document,2025-09-21,Live,2.11,19,9.0
+DEMO-01016,Health,28.49,0,Image rejected,,Suppressed,0.5,14,28.0
+DEMO-01017,Pet Supplies,20.17,1,,,Live,1.06,13,12.3
+DEMO-01018,Home & Kitchen,64.66,0,Wrong category,2025-09-18,Live,0.5,13,26.0
+DEMO-01019,Sports,52.69,1,,,Live,0.43,38,88.4
+DEMO-01020,Health,21.66,0,Missing attribute,2025-09-21,Live,0.89,77,86.5
+DEMO-01021,Health,60.69,0,Broken variation,2025-09-14,Live,1.52,5,3.3
+DEMO-01022,Health,54.03,0,Price error,2025-09-18,Live,2.5,72,28.8
+DEMO-01023,Beauty,54.23,0,Missing attribute,2025-09-17,Live,0.53,4,7.5
+DEMO-01024,Health,30.72,0,Broken variation,2025-09-15,Live,2.78,199,71.6
+DEMO-01025,Pet Supplies,33.86,0,Missing attribute,2025-09-16,Live,0.64,20,31.2
+DEMO-01026,Beauty,25.39,0,Broken variation,2025-09-19,Live,0.38,13,34.2
+DEMO-01027,Pet Supplies,56.04,1,,,Live,3.03,107,35.3
+DEMO-01028,Beauty,14.73,0,Wrong category,,Suppressed,4.28,178,41.6
+DEMO-01029,Home & Kitchen,50.07,1,,,Live,0.73,36,49.3
+DEMO-01030,Beauty,59.23,1,,,Live,3.96,393,99.2
+DEMO-01031,Home & Kitchen,20.73,0,Broken variation,2025-09-18,Live,0.39,29,74.4
+DEMO-01032,Sports,28.74,1,,,Live,0.77,8,10.4
+DEMO-01033,Pet Supplies,59.19,0,Missing attribute,,Suppressed,0.5,5,10.0
+DEMO-01034,Health,18.78,0,Missing attribute,2025-09-23,Live,1.45,35,24.1
+DEMO-01035,Pet Supplies,18.57,0,Image rejected,2025-09-19,Live,0.49,17,34.7
+DEMO-01036,Sports,40.05,0,Missing attribute,2025-09-19,Live,1.19,20,16.8
+DEMO-01037,Home & Kitchen,41.31,0,Compliance document,2025-09-16,Live,2.02,10,5.0
+DEMO-01038,Pet Supplies,28.05,1,,,Live,0.86,98,114.0
+DEMO-01039,Sports,49.88,1,,,Live,2.02,113,55.9
+DEMO-01040,Pet Supplies,54.49,0,Missing attribute,2025-09-16,Live,1.7,28,16.5
+DEMO-01041,Home & Kitchen,33.7,1,,,Live,0.66,14,21.2
+DEMO-01042,Pet Supplies,29.87,0,Missing attribute,2025-09-17,Live,0.93,24,25.8
+DEMO-01043,Beauty,11.24,0,Image rejected,2025-09-17,Live,0.73,64,87.7
+DEMO-01044,Health,46.11,0,Wrong category,2025-09-17,Live,0.26,8,30.8
+DEMO-01045,Home & Kitchen,54.26,1,,,Live,5.16,183,35.5
+DEMO-01046,Pet Supplies,11.65,1,,,Live,5.55,199,35.9
+DEMO-01047,Health,56.19,0,Broken variation,2025-09-14,Live,1.78,52,29.2
+DEMO-01048,Health,27.05,0,Wrong category,2025-09-17,Live,0.59,2,3.4
+DEMO-01049,Health,53.1,0,Missing attribute,2025-09-17,Live,1.99,39,19.6
+DEMO-01050,Beauty,41.14,0,Wrong category,2025-09-20,Live,1.0,69,69.0
+DEMO-01051,Sports,46.69,0,Missing attribute,2025-09-19,Live,0.64,4,6.2
+DEMO-01052,Beauty,58.88,0,Missing attribute,2025-09-17,Live,0.68,78,114.7
+DEMO-01053,Pet Supplies,21.69,1,,,Live,1.45,53,36.6
+DEMO-01054,Sports,53.56,1,,,Live,3.19,230,72.1
+DEMO-01055,Sports,40.25,0,Missing attribute,2025-09-18,Live,3.01,43,14.3
+DEMO-01056,Sports,20.22,0,Missing attribute,2025-09-19,Live,0.81,5,6.2
+DEMO-01057,Home & Kitchen,15.48,1,,,Live,2.63,132,50.2
+DEMO-01058,Pet Supplies,31.44,0,Missing attribute,2025-09-20,Live,1.21,17,14.0
+DEMO-01059,Beauty,15.27,0,Image rejected,2025-09-21,Live,0.48,8,16.7
+DEMO-01060,Beauty,52.08,1,,,Live,1.0,47,47.0
+DEMO-01061,Pet Supplies,60.94,1,,,Live,0.42,4,9.5
+DEMO-01062,Beauty,49.9,0,Image rejected,2025-09-19,Live,1.73,16,9.2
+DEMO-01063,Beauty,15.92,0,Image rejected,2025-09-21,Live,0.41,3,7.3
+DEMO-01064,Home & Kitchen,10.59,0,Price error,,Suppressed,1.62,6,3.7
+DEMO-01065,Sports,13.27,0,Wrong category,2025-09-21,Live,2.09,36,17.2
+DEMO-01066,Home & Kitchen,20.84,0,Missing attribute,2025-09-20,Live,0.46,3,6.5
+DEMO-01067,Beauty,63.85,0,Compliance document,2025-09-21,Live,1.4,11,7.9
+DEMO-01068,Beauty,35.67,0,Missing attribute,2025-09-13,Live,3.05,130,42.6
+DEMO-01069,Home & Kitchen,48.07,0,Broken variation,2025-09-24,Live,0.73,2,2.7
+DEMO-01070,Pet Supplies,45.66,0,Wrong category,2025-09-19,Live,1.15,14,12.2
+DEMO-01071,Health,36.04,0,Broken variation,2025-09-18,Live,1.05,3,2.9
+DEMO-01072,Beauty,60.27,1,,,Live,1.02,19,18.6
+DEMO-01073,Sports,17.62,1,,,Live,1.36,4,2.9
+DEMO-01074,Pet Supplies,15.77,0,Wrong category,2025-09-18,Live,1.0,91,91.0
+DEMO-01075,Sports,31.4,0,Broken variation,2025-09-19,Live,0.54,10,18.5
+DEMO-01076,Health,45.58,1,,,Live,0.78,38,48.7
+DEMO-01077,Pet Supplies,38.63,0,Missing attribute,2025-09-17,Live,1.28,14,10.9
+DEMO-01078,Pet Supplies,63.68,1,,,Live,0.9,18,20.0
+DEMO-01079,Health,39.4,0,Missing attribute,2025-09-13,Live,0.97,4,4.1
+DEMO-01080,Home & Kitchen,10.37,0,Compliance document,2025-09-13,Live,0.6,30,50.0
+DEMO-01081,Sports,53.65,1,,,Live,4.41,39,8.8
+DEMO-01082,Health,26.48,1,,,Live,1.62,5,3.1
+DEMO-01083,Sports,63.36,1,,,Live,0.65,6,9.2
+DEMO-01084,Sports,26.63,0,Broken variation,2025-09-16,Live,0.73,23,31.5
+DEMO-01085,Beauty,50.14,1,,,Live,0.26,0,0.0
+DEMO-01086,Health,63.61,1,,,Live,1.39,11,7.9
+DEMO-01087,Home & Kitchen,22.53,1,,,Live,1.78,5,2.8
+DEMO-01088,Beauty,17.61,0,Broken variation,2025-09-18,Live,0.29,2,6.9
+DEMO-01089,Beauty,32.27,0,Missing attribute,2025-09-18,Live,0.25,17,68.0
+DEMO-01090,Pet Supplies,59.72,0,Broken variation,2025-09-12,Live,1.13,4,3.5
+DEMO-01091,Health,9.16,0,Broken variation,2025-09-18,Live,1.21,12,9.9
+DEMO-01092,Beauty,18.04,1,,,Live,0.38,6,15.8
+DEMO-01093,Home & Kitchen,51.76,0,Price error,,Suppressed,2.08,124,59.6
+DEMO-01094,Health,41.31,0,Image rejected,2025-09-11,Live,0.64,2,3.1
+DEMO-01095,Pet Supplies,64.33,1,,,Live,1.21,22,18.2
+DEMO-01096,Beauty,9.83,1,,,Live,7.46,51,6.8
+DEMO-01097,Pet Supplies,17.53,0,Wrong category,,Suppressed,0.5,37,74.0
+DEMO-01098,Home & Kitchen,50.35,0,Missing attribute,2025-09-24,Live,1.7,48,28.2
+DEMO-01099,Health,36.87,0,Image rejected,2025-09-15,Live,0.47,44,93.6
+DEMO-01100,Health,50.93,0,Image rejected,2025-09-12,Live,0.76,17,22.4
+DEMO-01101,Health,36.12,0,Wrong category,2025-09-15,Live,3.17,48,15.1
+DEMO-01102,Sports,27.11,1,,,Live,2.58,27,10.5
+DEMO-01103,Pet Supplies,54.22,0,Image rejected,2025-09-15,Live,1.6,17,10.6
+DEMO-01104,Beauty,10.21,0,Image rejected,2025-09-17,Live,1.82,100,54.9
+DEMO-01105,Pet Supplies,9.96,0,Broken variation,2025-09-22,Live,1.71,88,51.5
+DEMO-01106,Beauty,61.83,0,Missing attribute,2025-09-22,Live,2.16,76,35.2
+DEMO-01107,Sports,23.37,0,Missing attribute,2025-09-15,Live,1.29,50,38.8
+DEMO-01108,Pet Supplies,43.72,0,Missing attribute,2025-09-16,Live,0.78,2,2.6
+DEMO-01109,Pet Supplies,50.77,0,Missing attribute,,Suppressed,1.39,19,13.7
+DEMO-01110,Beauty,32.99,0,Broken variation,2025-09-15,Live,2.84,19,6.7
+DEMO-01111,Home & Kitchen,29.3,0,Broken variation,,Suppressed,0.57,30,52.6
+DEMO-01112,Sports,25.37,0,Missing attribute,2025-09-23,Live,2.21,144,65.2
+DEMO-01113,Beauty,18.05,0,Image rejected,2025-09-23,Live,0.57,34,59.6
+DEMO-01114,Health,45.86,1,,,Live,0.42,4,9.5
+DEMO-01115,Home & Kitchen,16.99,1,,,Live,0.29,1,3.4
+DEMO-01116,Health,54.67,1,,,Live,0.44,10,22.7
+DEMO-01117,Health,49.01,1,,,Live,1.33,58,43.6
+DEMO-01118,Home & Kitchen,25.65,0,Missing attribute,2025-09-11,Live,1.84,51,27.7
+DEMO-01119,Home & Kitchen,16.83,0,Broken variation,2025-09-22,Live,1.0,10,10.0
+DEMO-01120,Health,58.82,0,Wrong category,2025-09-17,Live,0.7,21,30.0
+DEMO-01121,Health,10.41,0,Broken variation,2025-09-23,Live,1.32,74,56.1
+DEMO-01122,Beauty,62.07,0,Image rejected,2025-09-18,Live,0.43,3,7.0
+DEMO-01123,Home & Kitchen,25.89,0,Missing attribute,2025-09-16,Live,1.77,62,35.0
+DEMO-01124,Pet Supplies,12.49,1,,,Live,1.77,34,19.2
+DEMO-01125,Beauty,35.18,1,,,Live,1.68,52,31.0
+DEMO-01126,Sports,60.21,0,Image rejected,2025-09-23,Live,0.26,29,111.5
+DEMO-01127,Home & Kitchen,16.7,0,Missing attribute,2025-09-14,Live,1.07,26,24.3
+DEMO-01128,Beauty,45.09,0,Image rejected,2025-09-19,Live,4.44,130,29.3
+DEMO-01129,Health,37.19,1,,,Live,0.39,8,20.5
+DEMO-01130,Health,29.91,1,,,Live,0.62,36,58.1
+DEMO-01131,Home & Kitchen,47.21,0,Compliance document,2025-09-18,Live,0.92,69,75.0
+DEMO-01132,Sports,55.86,0,Missing attribute,2025-09-19,Live,0.61,10,16.4
+DEMO-01133,Pet Supplies,14.75,0,Missing attribute,,Suppressed,0.57,37,64.9
+DEMO-01134,Sports,9.08,0,Image rejected,2025-09-14,Live,1.27,30,23.6
+DEMO-01135,Home & Kitchen,26.99,1,,,Live,1.12,82,73.2
+DEMO-01136,Health,42.66,1,,,Live,2.09,22,10.5
+DEMO-01137,Home & Kitchen,60.44,1,,,Live,0.86,58,67.4
+DEMO-01138,Beauty,36.05,0,Wrong category,2025-09-20,Live,1.44,6,4.2
+DEMO-01139,Health,31.67,0,Price error,2025-09-15,Live,0.74,39,52.7
+DEMO-01140,Pet Supplies,47.15,0,Missing attribute,2025-09-21,Live,3.08,133,43.2
+DEMO-01141,Sports,18.07,1,,,Live,0.38,16,42.1
+DEMO-01142,Health,46.45,0,Image rejected,2025-09-15,Live,0.3,28,93.3
+DEMO-01143,Pet Supplies,26.03,0,Missing attribute,2025-09-19,Live,1.82,20,11.0
+DEMO-01144,Health,26.87,0,Price error,2025-09-22,Live,0.76,2,2.6
+DEMO-01145,Home & Kitchen,56.65,1,,,Live,0.2,1,5.0
+DEMO-01146,Health,53.54,1,,,Live,2.01,7,3.5
+DEMO-01147,Health,53.77,1,,,Live,1.36,4,2.9
+DEMO-01148,Pet Supplies,50.63,0,Missing attribute,2025-09-14,Live,2.79,14,5.0
+DEMO-01149,Sports,15.42,1,,,Live,0.88,30,34.1
+DEMO-01150,Sports,49.97,0,Missing attribute,,Suppressed,1.23,24,19.5
+DEMO-01151,Pet Supplies,47.27,0,Broken variation,2025-09-16,Live,2.97,265,89.2
+DEMO-01152,Sports,28.31,0,Missing attribute,2025-09-16,Live,3.01,191,63.5
+DEMO-01153,Pet Supplies,11.61,0,Broken variation,2025-09-20,Live,0.74,7,9.5
+DEMO-01154,Beauty,49.3,1,,,Live,0.98,50,51.0
+DEMO-01155,Beauty,61.62,1,,,Live,1.04,50,48.1
+DEMO-01156,Home & Kitchen,34.79,0,Missing attribute,2025-09-19,Live,1.49,24,16.1
+DEMO-01157,Health,23.51,0,Missing attribute,2025-09-21,Live,0.37,32,86.5
+DEMO-01158,Sports,22.48,0,Broken variation,2025-09-15,Live,0.83,2,2.4
+DEMO-01159,Health,63.94,1,,,Live,0.37,5,13.5
+DEMO-01160,Health,64.57,0,Price error,2025-09-17,Live,0.59,42,71.2
+DEMO-01161,Sports,38.01,1,,,Live,2.12,8,3.8
+DEMO-01162,Health,62.38,1,,,Live,0.64,7,10.9
+DEMO-01163,Pet Supplies,51.56,0,Broken variation,2025-09-18,Live,2.51,126,50.2
+DEMO-01164,Home & Kitchen,49.21,0,Missing attribute,2025-09-23,Live,0.63,13,20.6
+DEMO-01165,Pet Supplies,59.17,0,Missing attribute,2025-09-24,Live,0.6,8,13.3
+DEMO-01166,Beauty,44.47,1,,,Live,0.37,1,2.7
+DEMO-01167,Health,35.07,1,,,Live,0.49,33,67.3
+DEMO-01168,Beauty,23.56,1,,,Live,1.52,77,50.7
+DEMO-01169,Health,60.7,0,Price error,2025-09-20,Live,1.23,39,31.7
+DEMO-01170,Sports,11.87,0,Image rejected,2025-09-18,Live,0.9,19,21.1
+DEMO-01171,Pet Supplies,35.03,0,Image rejected,,Suppressed,2.0,94,47.0
+DEMO-01172,Home & Kitchen,12.66,0,Image rejected,2025-09-17,Live,0.17,1,5.9
+DEMO-01173,Pet Supplies,61.03,0,Broken variation,2025-09-16,Live,1.7,97,57.1
+DEMO-01174,Health,12.09,1,,,Live,0.7,2,2.9
+DEMO-01175,Home & Kitchen,13.25,1,,,Live,1.15,23,20.0
+DEMO-01176,Beauty,21.4,1,,,Live,0.4,1,2.5
+DEMO-01177,Home & Kitchen,14.15,0,Image rejected,2025-09-19,Live,1.43,43,30.1
+DEMO-01178,Home & Kitchen,23.24,0,Missing attribute,2025-09-21,Live,0.7,2,2.9
+DEMO-01179,Health,52.54,0,Missing attribute,2025-09-15,Live,0.49,5,10.2
+DEMO-01180,Pet Supplies,55.19,0,Wrong category,,Suppressed,1.99,154,77.4
+DEMO-01181,Pet Supplies,34.2,0,Missing attribute,2025-09-17,Live,1.58,20,12.7
+DEMO-01182,Home & Kitchen,58.16,0,Compliance document,2025-09-23,Live,2.81,309,110.0
+DEMO-01183,Beauty,31.8,0,Image rejected,2025-09-14,Live,0.37,15,40.5
+DEMO-01184,Home & Kitchen,50.06,1,,,Live,0.61,31,50.8
+DEMO-01185,Pet Supplies,29.74,1,,,Live,1.0,51,51.0
+DEMO-01186,Beauty,10.82,0,Compliance document,2025-09-25,Live,1.36,30,22.1
+DEMO-01187,Pet Supplies,20.62,0,Image rejected,2025-09-18,Live,0.93,29,31.2
+DEMO-01188,Home & Kitchen,25.49,1,,,Live,0.67,54,80.6
+DEMO-01189,Beauty,25.95,0,Missing attribute,2025-09-21,Live,2.98,257,86.2
+DEMO-01190,Health,42.05,1,,,Live,1.25,135,108.0
+DEMO-01191,Home & Kitchen,11.88,0,Missing attribute,2025-09-13,Live,1.16,36,31.0
+DEMO-01192,Health,48.27,0,Missing attribute,,Suppressed,0.41,4,9.8
+DEMO-01193,Beauty,49.49,0,Price error,2025-09-19,Live,1.46,90,61.6
+DEMO-01194,Sports,15.8,1,,,Live,1.18,7,5.9
+DEMO-01195,Home & Kitchen,59.07,1,,,Live,0.73,18,24.7
+DEMO-01196,Home & Kitchen,41.05,0,Missing attribute,2025-09-17,Live,2.11,99,46.9
+DEMO-01197,Home & Kitchen,46.21,0,Missing attribute,2025-09-20,Live,1.27,93,73.2
+DEMO-01198,Sports,43.99,0,Price error,2025-09-17,Live,1.11,3,2.7
+DEMO-01199,Pet Supplies,14.59,0,Broken variation,2025-09-20,Live,0.71,36,50.7
+DEMO-01200,Health,31.47,0,Broken variation,2025-09-15,Live,2.35,112,47.7
+DEMO-01201,Pet Supplies,50.14,1,,,Live,0.72,3,4.2
+DEMO-01202,Home & Kitchen,12.98,0,Compliance document,2025-09-12,Live,3.38,14,4.1
+DEMO-01203,Pet Supplies,50.94,0,Price error,2025-09-15,Live,4.76,265,55.7
+DEMO-01204,Home & Kitchen,52.46,0,Image rejected,,Suppressed,1.26,35,27.8
+DEMO-01205,Pet Supplies,44.85,0,Missing attribute,2025-09-17,Live,2.3,51,22.2
+DEMO-01206,Sports,52.67,0,Price error,2025-09-17,Live,0.66,74,112.1
+DEMO-01207,Beauty,47.79,1,,,Live,0.79,52,65.8
+DEMO-01208,Health,16.07,0,Image rejected,2025-09-17,Live,1.49,45,30.2
+DEMO-01209,Home & Kitchen,59.59,1,,,Live,0.52,11,21.2
+DEMO-01210,Pet Supplies,20.95,0,Image rejected,2025-09-16,Live,1.43,68,47.6
+DEMO-01211,Health,54.93,0,Broken variation,2025-09-14,Live,1.69,7,4.1
+DEMO-01212,Beauty,14.63,0,Image rejected,2025-09-18,Live,3.11,59,19.0
+DEMO-01213,Beauty,44.55,0,Image rejected,2025-09-15,Live,1.71,37,21.6
+DEMO-01214,Home & Kitchen,17.79,0,Price error,2025-09-18,Live,0.76,43,56.6
+DEMO-01215,Sports,27.14,0,Wrong category,2025-09-15,Live,0.8,2,2.5
+DEMO-01216,Pet Supplies,26.97,0,Missing attribute,2025-09-14,Live,1.44,124,86.1
+DEMO-01217,Beauty,19.23,0,Image rejected,2025-09-22,Live,1.5,47,31.3
+DEMO-01218,Health,52.74,0,Broken variation,2025-09-24,Live,1.23,25,20.3
+DEMO-01219,Beauty,42.73,0,Image rejected,2025-09-17,Live,1.35,5,3.7
+DEMO-01220,Pet Supplies,9.97,1,,,Live,0.46,10,21.7
+DEMO-01221,Beauty,14.1,1,,,Live,0.66,13,19.7
+DEMO-01222,Pet Supplies,61.4,1,,,Live,1.04,3,2.9
+DEMO-01223,Pet Supplies,31.5,0,Wrong category,2025-09-17,Live,0.93,9,9.7
+DEMO-01224,Home & Kitchen,55.47,0,Missing attribute,2025-09-20,Live,2.37,33,13.9
+DEMO-01225,Sports,42.43,1,,,Live,0.61,2,3.3
+DEMO-01226,Pet Supplies,30.7,0,Wrong category,2025-09-19,Live,2.96,190,64.2
+DEMO-01227,Health,27.41,0,Missing attribute,2025-09-12,Live,1.02,110,107.8
+DEMO-01228,Home & Kitchen,23.98,1,,,Live,1.45,115,79.3
+DEMO-01229,Health,47.21,0,Missing attribute,2025-09-16,Live,0.92,30,32.6
+DEMO-01230,Health,59.48,0,Wrong category,2025-09-23,Live,2.39,197,82.4
+DEMO-01231,Sports,10.34,1,,,Live,0.7,15,21.4
+DEMO-01232,Beauty,16.55,0,Image rejected,2025-09-21,Live,1.51,66,43.7
+DEMO-01233,Beauty,34.61,1,,,Live,1.03,3,2.9
+DEMO-01234,Beauty,61.96,1,,,Live,2.02,31,15.3
+DEMO-01235,Pet Supplies,51.85,1,,,Live,1.17,36,30.8
+DEMO-01236,Sports,60.73,1,,,Live,0.9,56,62.2
+DEMO-01237,Pet Supplies,56.99,1,,,Live,0.28,2,7.1
+DEMO-01238,Pet Supplies,52.83,0,Price error,2025-09-17,Live,0.2,11,55.0
+DEMO-01239,Sports,9.9,0,Missing attribute,2025-09-18,Live,0.65,46,70.8
+DEMO-01240,Health,47.31,0,Missing attribute,2025-09-19,Live,2.23,35,15.7
+DEMO-01241,Home & Kitchen,10.21,0,Missing attribute,2025-09-16,Live,1.0,21,21.0
+DEMO-01242,Sports,18.67,0,Image rejected,2025-09-19,Live,1.22,64,52.5
+DEMO-01243,Beauty,31.21,0,Missing attribute,2025-09-16,Live,0.75,3,4.0
+DEMO-01244,Sports,51.86,0,Broken variation,2025-09-14,Live,0.69,72,104.3
+DEMO-01245,Pet Supplies,19.99,0,Broken variation,2025-09-17,Live,1.45,90,62.1
+DEMO-01246,Home & Kitchen,59.82,0,Broken variation,2025-09-24,Live,1.21,54,44.6
+DEMO-01247,Pet Supplies,12.78,0,Broken variation,2025-09-14,Live,0.69,2,2.9
+DEMO-01248,Home & Kitchen,61.71,0,Missing attribute,2025-09-18,Live,1.37,146,106.6
+DEMO-01249,Home & Kitchen,11.12,0,Compliance document,2025-09-16,Live,0.45,4,8.9
+DEMO-01250,Pet Supplies,27.01,1,,,Live,0.68,14,20.6
+DEMO-01251,Beauty,52.49,0,Missing attribute,2025-09-21,Live,1.91,26,13.6
+DEMO-01252,Sports,29.83,0,Broken variation,2025-09-16,Live,1.28,14,10.9
+DEMO-01253,Sports,11.45,0,Broken variation,2025-09-18,Live,1.18,89,75.4
+DEMO-01254,Beauty,24.66,0,Missing attribute,2025-09-18,Live,0.7,32,45.7
+DEMO-01255,Sports,43.16,1,,,Live,1.25,10,8.0
+DEMO-01256,Sports,62.03,0,Missing attribute,2025-09-14,Live,1.67,6,3.6
+DEMO-01257,Sports,52.54,0,Broken variation,2025-09-18,Live,0.34,1,2.9
+DEMO-01258,Beauty,61.21,1,,,Live,2.24,172,76.8
+DEMO-01259,Health,44.75,1,,,Live,2.32,31,13.4
+DEMO-01260,Sports,18.2,0,Wrong category,,Suppressed,0.91,54,59.3
+DEMO-01261,Health,55.16,0,Missing attribute,2025-09-17,Live,1.2,12,10.0
+DEMO-01262,Pet Supplies,10.12,0,Missing attribute,,Suppressed,1.18,67,56.8
+DEMO-01263,Health,64.35,0,Compliance document,2025-09-23,Live,0.74,2,2.7
+DEMO-01264,Health,17.92,1,,,Live,5.23,42,8.0
+DEMO-01265,Health,51.87,0,Broken variation,2025-09-16,Live,1.48,63,42.6
+DEMO-01266,Beauty,27.49,0,Missing attribute,2025-09-20,Live,3.33,120,36.0
+DEMO-01267,Health,16.92,0,Image rejected,2025-09-20,Live,0.82,62,75.6
+DEMO-01268,Sports,26.77,0,Missing attribute,2025-09-20,Live,0.63,22,34.9
+DEMO-01269,Health,54.4,0,Missing attribute,2025-09-19,Live,2.21,64,29.0
+DEMO-01270,Home & Kitchen,53.17,1,,,Live,1.18,13,11.0
+DEMO-01271,Beauty,19.07,0,Missing attribute,2025-09-16,Live,1.17,78,66.7
+DEMO-01272,Sports,16.49,0,Broken variation,,Suppressed,2.08,92,44.2
+DEMO-01273,Sports,39.43,0,Missing attribute,2025-09-21,Live,2.49,9,3.6
+DEMO-01274,Home & Kitchen,17.62,0,Broken variation,2025-09-23,Live,1.75,16,9.1
+DEMO-01275,Pet Supplies,21.96,0,Missing attribute,2025-09-17,Live,0.74,25,33.8
+DEMO-01276,Home & Kitchen,30.93,0,Image rejected,2025-09-23,Live,0.91,47,51.6
+DEMO-01277,Beauty,17.31,0,Image rejected,2025-09-15,Live,0.42,14,33.3
+DEMO-01278,Home & Kitchen,64.54,0,Wrong category,2025-09-19,Live,1.55,38,24.5
+DEMO-01279,Home & Kitchen,61.24,0,Missing attribute,2025-09-18,Live,0.47,1,2.1
+DEMO-01280,Beauty,56.01,1,,,Live,0.49,8,16.3
+DEMO-01281,Pet Supplies,36.91,0,Image rejected,2025-09-18,Live,2.43,18,7.4
+DEMO-01282,Sports,31.93,1,,,Live,1.31,11,8.4
+DEMO-01283,Beauty,59.17,0,Broken variation,2025-09-15,Live,1.01,8,7.9
+DEMO-01284,Sports,47.71,0,Broken variation,2025-09-19,Live,0.85,97,114.1
+DEMO-01285,Pet Supplies,33.91,1,,,Live,3.75,25,6.7
+DEMO-01286,Pet Supplies,46.18,1,,,Live,2.13,115,54.0
+DEMO-01287,Sports,23.8,0,Wrong category,,Suppressed,0.64,24,37.5
+DEMO-01288,Pet Supplies,33.72,1,,,Live,1.39,14,10.1
+DEMO-01289,Beauty,49.57,0,Price error,2025-09-19,Live,2.38,50,21.0
+DEMO-01290,Sports,29.62,0,Broken variation,2025-09-13,Live,2.02,47,23.3
+DEMO-01291,Beauty,42.12,0,Missing attribute,2025-09-22,Live,2.02,19,9.4
+DEMO-01292,Home & Kitchen,47.31,0,Broken variation,2025-09-20,Live,1.78,133,74.7
+DEMO-01293,Home & Kitchen,58.46,1,,,Live,1.59,42,26.4
+DEMO-01294,Pet Supplies,60.92,0,Compliance document,2025-09-19,Live,0.75,44,58.7
+DEMO-01295,Pet Supplies,50.4,1,,,Live,0.67,2,3.0
+DEMO-01296,Beauty,20.63,0,Image rejected,2025-09-15,Live,2.62,89,34.0
+DEMO-01297,Home & Kitchen,51.04,1,,,Live,0.44,23,52.3
+DEMO-01298,Sports,46.46,0,Broken variation,2025-09-20,Live,0.73,24,32.9
+DEMO-01299,Pet Supplies,36.05,0,Compliance document,2025-09-16,Live,1.04,34,32.7
+DEMO-01300,Sports,41.74,0,Image rejected,,Suppressed,1.04,20,19.2
+DEMO-01301,Home & Kitchen,27.19,1,,,Live,1.68,65,38.7
+DEMO-01302,Pet Supplies,62.51,1,,,Live,0.6,33,55.0
+DEMO-01303,Beauty,22.66,0,Broken variation,,Suppressed,0.71,6,8.5
+DEMO-01304,Sports,38.89,0,Missing attribute,2025-09-16,Live,0.49,8,16.3
+DEMO-01305,Home & Kitchen,63.09,1,,,Live,3.19,71,22.3
+DEMO-01306,Health,54.65,1,,,Live,1.54,11,7.1
+DEMO-01307,Pet Supplies,33.92,1,,,Live,1.86,43,23.1
+DEMO-01308,Pet Supplies,42.62,0,Compliance document,2025-09-19,Live,0.32,2,6.2
+DEMO-01309,Home & Kitchen,50.8,1,,,Live,2.36,70,29.7
+DEMO-01310,Home & Kitchen,16.11,1,,,Live,0.26,1,3.8
+DEMO-01311,Beauty,58.45,1,,,Live,0.79,8,10.1
+DEMO-01312,Pet Supplies,32.2,1,,,Live,0.44,14,31.8
+DEMO-01313,Sports,47.92,0,Missing attribute,2025-09-19,Live,0.38,7,18.4
+DEMO-01314,Home & Kitchen,22.95,1,,,Live,2.67,86,32.2
+DEMO-01315,Sports,59.04,0,Wrong category,2025-09-19,Live,1.15,3,2.6
+DEMO-01316,Home & Kitchen,36.94,0,Missing attribute,2025-09-14,Live,0.41,15,36.6
+DEMO-01317,Home & Kitchen,64.3,1,,,Live,1.4,99,70.7
+DEMO-01318,Beauty,51.55,0,Missing attribute,2025-09-25,Live,2.76,36,13.0
+DEMO-01319,Home & Kitchen,22.42,0,Broken variation,2025-09-16,Live,1.06,8,7.5
+DEMO-01320,Health,26.02,0,Image rejected,2025-09-16,Live,0.73,15,20.5
+DEMO-01321,Pet Supplies,63.73,0,Missing attribute,2025-09-15,Live,1.56,23,14.7
+DEMO-01322,Beauty,43.36,1,,,Live,3.2,31,9.7
+DEMO-01323,Pet Supplies,36.13,0,Missing attribute,2025-09-22,Live,1.18,59,50.0
+DEMO-01324,Beauty,33.63,1,,,Live,1.48,53,35.8
+DEMO-01325,Health,12.34,1,,,Live,0.95,18,18.9
+DEMO-01326,Beauty,28.99,0,Missing attribute,2025-09-16,Live,0.39,19,48.7
+DEMO-01327,Pet Supplies,33.64,1,,,Live,1.59,103,64.8
+DEMO-01328,Beauty,57.59,0,Missing attribute,2025-09-15,Live,0.87,39,44.8
+DEMO-01329,Health,44.46,1,,,Live,1.43,11,7.7
+DEMO-01330,Home & Kitchen,50.48,0,Wrong category,2025-09-14,Live,1.12,14,12.5
+DEMO-01331,Sports,41.48,1,,,Live,0.43,35,81.4
+DEMO-01332,Sports,9.06,1,,,Live,1.7,11,6.5
+DEMO-01333,Home & Kitchen,62.97,0,Broken variation,2025-09-20,Live,1.11,12,10.8
+DEMO-01334,Beauty,28.23,0,Missing attribute,2025-09-18,Live,0.53,24,45.3
+DEMO-01335,Health,60.6,0,Broken variation,2025-09-19,Live,0.53,2,3.8
+DEMO-01336,Pet Supplies,15.22,0,Wrong category,2025-09-13,Live,0.48,1,2.1
+DEMO-01337,Sports,18.2,0,Image rejected,2025-09-17,Live,2.97,19,6.4
+DEMO-01338,Sports,29.66,0,Price error,2025-09-15,Live,3.65,267,73.2
+DEMO-01339,Pet Supplies,19.68,0,Missing attribute,2025-09-22,Live,1.68,14,8.3
+DEMO-01340,Beauty,40.03,1,,,Live,1.15,25,21.7
+DEMO-01341,Sports,58.16,0,Missing attribute,2025-09-25,Live,1.9,220,115.8
+DEMO-01342,Health,48.5,1,,,Live,1.01,36,35.6
+DEMO-01343,Home & Kitchen,36.21,0,Missing attribute,2025-09-17,Live,0.84,23,27.4
+DEMO-01344,Home & Kitchen,41.14,0,Broken variation,2025-09-23,Live,4.47,46,10.3
+DEMO-01345,Beauty,24.22,1,,,Live,0.74,51,68.9
+DEMO-01346,Beauty,11.92,0,Image rejected,2025-09-14,Live,0.27,0,0.0
+DEMO-01347,Health,62.09,0,Broken variation,2025-09-19,Live,1.11,96,86.5
+DEMO-01348,Pet Supplies,52.29,1,,,Live,3.13,10,3.2
+DEMO-01349,Pet Supplies,50.62,1,,,Live,1.21,25,20.7
+DEMO-01350,Home & Kitchen,36.85,1,,,Live,1.1,24,21.8
+DEMO-01351,Health,18.76,0,Broken variation,2025-09-23,Live,0.69,7,10.1
+DEMO-01352,Home & Kitchen,61.6,0,Image rejected,2025-09-18,Live,1.1,86,78.2
+DEMO-01353,Sports,36.1,0,Missing attribute,2025-09-23,Live,2.29,84,36.7
+DEMO-01354,Pet Supplies,32.08,0,Missing attribute,2025-09-18,Live,1.7,73,42.9
+DEMO-01355,Beauty,28.22,1,,,Live,0.37,21,56.8
+DEMO-01356,Sports,28.15,1,,,Live,0.64,9,14.1
+DEMO-01357,Home & Kitchen,26.19,1,,,Live,0.31,15,48.4
+DEMO-01358,Pet Supplies,14.57,1,,,Live,3.52,390,110.8
+DEMO-01359,Home & Kitchen,30.83,0,Image rejected,2025-09-20,Live,2.57,51,19.8
+DEMO-01360,Sports,36.34,1,,,Live,0.23,7,30.4
+DEMO-01361,Home & Kitchen,56.66,0,Missing attribute,2025-09-12,Live,0.75,6,8.0
+DEMO-01362,Beauty,34.66,0,Broken variation,2025-09-18,Live,2.07,138,66.7
+DEMO-01363,Sports,46.85,1,,,Live,1.0,26,26.0
+DEMO-01364,Sports,24.55,0,Missing attribute,2025-09-19,Live,3.15,215,68.3
+DEMO-01365,Beauty,45.27,0,Compliance document,2025-09-13,Live,1.12,46,41.1
+DEMO-01366,Health,51.77,0,Price error,2025-09-20,Live,2.47,94,38.1
+DEMO-01367,Health,32.38,1,,,Live,2.21,74,33.5
+DEMO-01368,Health,56.62,0,Broken variation,2025-09-14,Live,0.4,4,10.0
+DEMO-01369,Sports,41.04,1,,,Live,2.75,12,4.4
+DEMO-01370,Sports,55.32,0,Broken variation,2025-09-17,Live,1.1,54,49.1
+DEMO-01371,Health,34.15,1,,,Live,1.56,123,78.8
+DEMO-01372,Sports,59.36,0,Missing attribute,2025-09-16,Live,1.07,4,3.7
+DEMO-01373,Pet Supplies,16.48,0,Missing attribute,2025-09-23,Live,1.41,10,7.1
+DEMO-01374,Health,50.01,1,,,Live,1.3,92,70.8
+DEMO-01375,Health,44.4,1,,,Live,5.89,144,24.4
+DEMO-01376,Beauty,63.94,0,Image rejected,,Suppressed,0.85,18,21.2
+DEMO-01377,Pet Supplies,57.27,1,,,Live,3.14,16,5.1
+DEMO-01378,Pet Supplies,46.37,0,Missing attribute,2025-09-13,Live,1.61,15,9.3
+DEMO-01379,Home & Kitchen,39.82,0,Price error,2025-09-18,Live,1.13,9,8.0
+DEMO-01380,Home & Kitchen,50.12,0,Wrong category,2025-09-20,Live,0.69,14,20.3
+DEMO-01381,Beauty,17.87,0,Image rejected,2025-09-18,Live,0.62,4,6.5
+DEMO-01382,Sports,32.52,0,Missing attribute,2025-09-20,Live,0.84,12,14.3
+DEMO-01383,Home & Kitchen,34.0,0,Missing attribute,2025-09-18,Live,1.59,85,53.5
+DEMO-01384,Home & Kitchen,52.36,0,Missing attribute,2025-09-18,Live,1.08,18,16.7
+DEMO-01385,Home & Kitchen,9.7,0,Wrong category,2025-09-17,Live,1.1,58,52.7
+DEMO-01386,Beauty,63.99,0,Missing attribute,2025-09-14,Live,2.96,145,49.0
+DEMO-01387,Home & Kitchen,41.91,1,,,Live,0.88,82,93.2
+DEMO-01388,Health,63.84,1,,,Live,0.65,11,16.9
+DEMO-01389,Health,52.01,1,,,Live,0.84,67,79.8
+DEMO-01390,Health,47.91,0,Wrong category,2025-09-19,Live,0.78,5,6.4
+DEMO-01391,Sports,28.58,1,,,Live,0.82,81,98.8
+DEMO-01392,Beauty,52.28,0,Missing attribute,2025-09-16,Live,0.54,30,55.6
+DEMO-01393,Sports,12.02,1,,,Live,1.77,118,66.7
+DEMO-01394,Health,16.6,0,Image rejected,,Suppressed,2.84,20,7.0
+DEMO-01395,Home & Kitchen,43.77,0,Missing attribute,2025-09-18,Live,0.54,27,50.0
+DEMO-01396,Health,24.86,0,Wrong category,2025-09-17,Live,1.1,32,29.1
+DEMO-01397,Health,20.37,1,,,Live,2.14,115,53.7
+DEMO-01398,Sports,16.82,0,Missing attribute,,Suppressed,1.05,110,104.8
+DEMO-01399,Sports,51.7,0,Missing attribute,2025-09-15,Live,1.27,29,22.8
+DEMO-01400,Pet Supplies,20.42,0,Missing attribute,,Suppressed,1.0,21,21.0
+DEMO-01401,Pet Supplies,52.27,0,Wrong category,2025-09-21,Live,2.82,12,4.3
+DEMO-01402,Beauty,59.12,0,Missing attribute,2025-09-17,Live,0.38,1,2.6
+DEMO-01403,Home & Kitchen,48.06,1,,,Live,1.41,47,33.3
+DEMO-01404,Health,13.8,0,Price error,2025-09-14,Live,2.63,7,2.7
+DEMO-01405,Pet Supplies,51.91,0,Broken variation,2025-09-24,Live,1.27,142,111.8
+DEMO-01406,Sports,28.95,0,Broken variation,2025-09-14,Live,1.3,57,43.8
+DEMO-01407,Home & Kitchen,51.64,0,Wrong category,2025-09-21,Live,1.48,63,42.6
+DEMO-01408,Beauty,31.2,0,Missing attribute,2025-09-20,Live,1.16,7,6.0
+DEMO-01409,Pet Supplies,63.52,1,,,Live,0.97,75,77.3
+DEMO-01410,Home & Kitchen,56.17,0,Compliance document,2025-09-17,Live,2.91,97,33.3
+DEMO-01411,Pet Supplies,21.78,0,Wrong category,2025-09-17,Live,0.6,8,13.3
+DEMO-01412,Health,64.26,1,,,Live,1.97,41,20.8
+DEMO-01413,Beauty,39.7,0,Missing attribute,2025-09-16,Live,4.41,83,18.8
+DEMO-01414,Beauty,59.96,1,,,Live,1.3,51,39.2
+DEMO-01415,Pet Supplies,14.15,0,Broken variation,2025-09-22,Live,0.9,10,11.1
+DEMO-01416,Health,63.97,0,Broken variation,2025-09-16,Live,0.72,13,18.1
+DEMO-01417,Beauty,26.63,0,Wrong category,2025-09-16,Live,5.99,94,15.7
+DEMO-01418,Health,17.67,0,Missing attribute,,Suppressed,0.72,74,102.8
+DEMO-01419,Home & Kitchen,42.42,0,Missing attribute,2025-09-17,Live,5.99,148,24.7
+DEMO-01420,Home & Kitchen,52.76,1,,,Live,1.55,29,18.7
+DEMO-01421,Home & Kitchen,38.38,1,,,Live,1.53,27,17.6
+DEMO-01422,Home & Kitchen,56.14,0,Compliance document,2025-09-16,Live,2.74,134,48.9
+DEMO-01423,Beauty,41.81,1,,,Live,1.51,42,27.8
+DEMO-01424,Health,22.12,0,Image rejected,2025-09-15,Live,3.06,41,13.4
+DEMO-01425,Sports,45.45,0,Compliance document,2025-09-15,Live,1.06,33,31.1
+DEMO-01426,Home & Kitchen,44.91,0,Broken variation,2025-09-21,Live,0.56,10,17.9
+DEMO-01427,Sports,30.14,1,,,Live,2.14,83,38.8
+DEMO-01428,Health,37.86,0,Broken variation,2025-09-17,Live,1.22,7,5.7
+DEMO-01429,Beauty,64.1,0,Wrong category,2025-09-17,Live,0.99,21,21.2
+DEMO-01430,Health,18.31,1,,,Live,1.97,14,7.1
+DEMO-01431,Sports,49.14,0,Broken variation,2025-09-21,Live,1.13,3,2.7
+DEMO-01432,Beauty,51.79,0,Missing attribute,2025-09-20,Live,0.93,2,2.2
+DEMO-01433,Home & Kitchen,63.94,0,Image rejected,2025-09-19,Live,1.09,36,33.0
+DEMO-01434,Sports,45.02,1,,,Live,0.82,52,63.4
+DEMO-01435,Home & Kitchen,28.19,0,Missing attribute,2025-09-18,Live,0.63,2,3.2
+DEMO-01436,Beauty,30.49,0,Image rejected,2025-09-22,Live,0.85,54,63.5
+DEMO-01437,Pet Supplies,41.71,0,Image rejected,2025-09-12,Live,0.46,11,23.9
+DEMO-01438,Home & Kitchen,19.21,0,Wrong category,2025-09-19,Live,2.19,119,54.3
+DEMO-01439,Sports,47.94,1,,,Live,2.36,52,22.0
+DEMO-01440,Sports,46.57,1,,,Live,0.63,31,49.2
+DEMO-01441,Health,58.32,0,Image rejected,2025-09-11,Live,1.39,4,2.9
+DEMO-01442,Home & Kitchen,16.43,0,Missing attribute,2025-09-23,Live,7.1,35,4.9
+DEMO-01443,Sports,26.73,1,,,Live,1.79,15,8.4
+DEMO-01444,Health,62.28,1,,,Live,0.64,29,45.3
+DEMO-01445,Health,58.71,0,Image rejected,2025-09-12,Live,0.64,10,15.6
+DEMO-01446,Health,22.45,0,Compliance document,2025-09-14,Live,1.68,159,94.6
+DEMO-01447,Beauty,29.96,0,Image rejected,2025-09-16,Live,5.04,189,37.5
+DEMO-01448,Health,64.44,0,Missing attribute,2025-09-21,Live,0.77,43,55.8
+DEMO-01449,Home & Kitchen,49.62,1,,,Live,0.89,40,44.9
+DEMO-01450,Home & Kitchen,21.96,0,Missing attribute,2025-09-12,Live,0.44,37,84.1
+DEMO-01451,Health,31.43,1,,,Live,0.84,42,50.0
+DEMO-01452,Pet Supplies,46.7,1,,,Live,0.6,31,51.7
+DEMO-01453,Beauty,22.48,0,Wrong category,2025-09-22,Live,2.38,51,21.4
+DEMO-01454,Home & Kitchen,40.12,0,Broken variation,2025-09-22,Live,0.66,74,112.1
+DEMO-01455,Sports,53.93,0,Missing attribute,2025-09-13,Live,0.68,9,13.2
+DEMO-01456,Health,30.75,1,,,Live,0.72,35,48.6
+DEMO-01457,Health,31.61,0,Missing attribute,2025-09-14,Live,2.81,90,32.0
+DEMO-01458,Pet Supplies,56.92,0,Image rejected,2025-09-12,Live,0.72,70,97.2
+DEMO-01459,Home & Kitchen,23.9,1,,,Live,2.22,19,8.6
+DEMO-01460,Health,63.99,0,Image rejected,2025-09-23,Live,1.62,126,77.8
+DEMO-01461,Sports,25.81,1,,,Live,1.1,67,60.9
+DEMO-01462,Pet Supplies,46.57,1,,,Live,4.68,468,100.0
+DEMO-01463,Beauty,37.5,0,Compliance document,2025-09-23,Live,1.45,31,21.4
+DEMO-01464,Home & Kitchen,62.9,0,Image rejected,2025-09-23,Live,1.62,6,3.7
+DEMO-01465,Beauty,31.33,0,Broken variation,2025-09-18,Live,2.53,122,48.2
+DEMO-01466,Beauty,41.7,0,Wrong category,2025-09-20,Live,1.98,70,35.4
+DEMO-01467,Pet Supplies,51.66,0,Image rejected,2025-09-21,Live,1.07,24,22.4
+DEMO-01468,Sports,17.4,1,,,Live,0.99,8,8.1
+DEMO-01469,Beauty,37.13,0,Missing attribute,2025-09-19,Live,0.76,15,19.7
+DEMO-01470,Beauty,9.95,0,Wrong category,2025-09-18,Live,1.58,5,3.2
+DEMO-01471,Sports,37.64,0,Missing attribute,2025-09-22,Live,1.22,5,4.1
+DEMO-01472,Health,45.07,1,,,Live,1.36,22,16.2
+DEMO-01473,Health,30.82,1,,,Live,1.84,91,49.5
+DEMO-01474,Pet Supplies,43.75,1,,,Live,1.62,14,8.6
+DEMO-01475,Beauty,16.2,0,Image rejected,2025-09-12,Live,0.95,51,53.7
+DEMO-01476,Health,16.31,0,Missing attribute,2025-09-22,Live,1.06,112,105.7
+DEMO-01477,Pet Supplies,60.53,0,Missing attribute,2025-09-17,Live,0.64,13,20.3
+DEMO-01478,Health,11.51,0,Wrong category,2025-09-14,Live,1.66,17,10.2
+DEMO-01479,Home & Kitchen,37.91,0,Missing attribute,,Suppressed,1.1,68,61.8
+DEMO-01480,Home & Kitchen,42.14,0,Price error,2025-09-22,Live,0.85,95,111.8
+DEMO-01481,Home & Kitchen,20.73,0,Wrong category,2025-09-25,Live,2.85,134,47.0
+DEMO-01482,Beauty,44.33,1,,,Live,1.36,91,66.9
+DEMO-01483,Home & Kitchen,24.64,1,,,Live,0.92,40,43.5
+DEMO-01484,Pet Supplies,32.04,0,Broken variation,,Suppressed,0.94,12,12.8
+DEMO-01485,Health,39.47,0,Missing attribute,2025-09-16,Live,0.78,5,6.4
+DEMO-01486,Home & Kitchen,58.73,1,,,Live,1.21,86,71.1
+DEMO-01487,Beauty,55.11,1,,,Live,3.02,285,94.4
+DEMO-01488,Pet Supplies,11.38,0,Missing attribute,2025-09-17,Live,1.14,3,2.6
+DEMO-01489,Pet Supplies,44.4,0,Wrong category,2025-09-21,Live,1.39,35,25.2
+DEMO-01490,Health,61.2,0,Wrong category,2025-09-19,Live,1.06,18,17.0
+DEMO-01491,Beauty,14.44,1,,,Live,4.19,21,5.0
+DEMO-01492,Health,43.74,0,Missing attribute,2025-09-17,Live,3.21,146,45.5
+DEMO-01493,Pet Supplies,61.11,0,Wrong category,2025-09-18,Live,1.18,24,20.3
+DEMO-01494,Beauty,17.09,1,,,Live,0.37,5,13.5
+DEMO-01495,Health,38.65,1,,,Live,1.58,51,32.3
+DEMO-01496,Beauty,25.96,0,Image rejected,2025-09-15,Live,2.1,110,52.4
+DEMO-01497,Sports,14.14,0,Missing attribute,2025-09-17,Live,0.2,5,25.0
+DEMO-01498,Pet Supplies,48.51,1,,,Live,2.78,105,37.8
+DEMO-01499,Health,19.02,0,Missing attribute,2025-09-18,Live,1.92,7,3.6
+DEMO-01500,Health,20.08,0,Missing attribute,2025-09-20,Live,1.93,32,16.6
+DEMO-01501,Sports,59.27,1,,,Live,2.22,90,40.5
+DEMO-01502,Sports,11.22,0,Missing attribute,2025-09-18,Live,1.49,12,8.1
+DEMO-01503,Beauty,46.55,0,Wrong category,2025-09-23,Live,0.47,17,36.2
+DEMO-01504,Pet Supplies,61.2,0,Image rejected,2025-09-21,Live,0.45,13,28.9
+DEMO-01505,Home & Kitchen,64.48,0,Image rejected,2025-09-13,Live,1.6,33,20.6
+DEMO-01506,Sports,39.77,0,Broken variation,2025-09-20,Live,4.09,85,20.8
+DEMO-01507,Sports,45.46,1,,,Live,1.68,96,57.1
+DEMO-01508,Sports,45.46,0,Broken variation,2025-09-17,Live,1.25,86,68.8
+DEMO-01509,Pet Supplies,30.83,0,Broken variation,2025-09-14,Live,1.15,14,12.2
+DEMO-01510,Home & Kitchen,13.49,1,,,Live,1.94,19,9.8
+DEMO-01511,Beauty,25.91,0,Broken variation,2025-09-22,Live,1.27,18,14.2
+DEMO-01512,Sports,9.81,1,,,Live,0.83,58,69.9
+DEMO-01513,Home & Kitchen,13.65,0,Broken variation,2025-09-19,Live,1.83,5,2.7
+DEMO-01514,Beauty,39.93,0,Image rejected,2025-09-19,Live,1.68,39,23.2
+DEMO-01515,Health,58.68,0,Price error,2025-09-17,Live,2.39,26,10.9
+DEMO-01516,Beauty,44.01,0,Missing attribute,2025-09-16,Live,0.97,23,23.7
+DEMO-01517,Home & Kitchen,46.62,1,,,Live,1.2,79,65.8
+DEMO-01518,Sports,13.65,1,,,Live,1.22,69,56.6
+DEMO-01519,Home & Kitchen,58.65,0,Missing attribute,2025-09-17,Live,2.45,78,31.8
+DEMO-01520,Health,51.58,1,,,Live,1.79,19,10.6
+DEMO-01521,Beauty,32.84,0,Missing attribute,,Suppressed,0.99,53,53.5
+DEMO-01522,Health,44.97,0,Wrong category,2025-09-21,Live,1.43,76,53.1
+DEMO-01523,Pet Supplies,31.87,0,Broken variation,2025-09-14,Live,1.04,6,5.8
+DEMO-01524,Pet Supplies,12.96,1,,,Live,0.61,6,9.8
+DEMO-01525,Sports,49.23,0,Missing attribute,2025-09-12,Live,0.96,29,30.2
+DEMO-01526,Sports,17.79,0,Broken variation,2025-09-13,Live,2.18,106,48.6
+DEMO-01527,Sports,20.79,0,Broken variation,2025-09-17,Live,2.82,207,73.4
+DEMO-01528,Sports,37.24,1,,,Live,5.53,433,78.3
+DEMO-01529,Sports,20.99,0,Broken variation,2025-09-19,Live,0.51,29,56.9
+DEMO-01530,Pet Supplies,31.57,0,Missing attribute,2025-09-23,Live,1.99,75,37.7
+DEMO-01531,Pet Supplies,30.56,0,Broken variation,2025-09-23,Live,1.21,20,16.5
+DEMO-01532,Home & Kitchen,34.78,1,,,Live,0.99,3,3.0
+DEMO-01533,Pet Supplies,24.93,0,Broken variation,2025-09-21,Live,1.21,110,90.9
+DEMO-01534,Sports,17.16,1,,,Live,1.83,5,2.7
+DEMO-01535,Health,57.5,0,Image rejected,2025-09-14,Live,4.45,15,3.4
+DEMO-01536,Pet Supplies,38.86,0,Missing attribute,2025-09-13,Live,0.66,5,7.6
+DEMO-01537,Pet Supplies,55.5,0,Missing attribute,,Suppressed,0.64,14,21.9
+DEMO-01538,Sports,63.76,0,Image rejected,2025-09-22,Live,0.36,28,77.8
+DEMO-01539,Pet Supplies,26.14,1,,,Live,2.99,149,49.8
+DEMO-01540,Sports,36.6,0,Wrong category,,Suppressed,0.17,1,5.9
+DEMO-01541,Beauty,10.7,0,Broken variation,2025-09-19,Live,2.92,201,68.8
+DEMO-01542,Sports,41.11,0,Price error,,Suppressed,1.03,113,109.7
+DEMO-01543,Home & Kitchen,26.24,0,Compliance document,2025-09-14,Live,0.36,13,36.1
+DEMO-01544,Pet Supplies,35.06,0,Missing attribute,2025-09-20,Live,1.04,21,20.2
+DEMO-01545,Sports,30.3,1,,,Live,1.24,92,74.2
+DEMO-01546,Pet Supplies,23.55,1,,,Live,0.23,16,69.6
+DEMO-01547,Beauty,63.03,1,,,Live,1.63,92,56.4
+DEMO-01548,Health,60.69,1,,,Live,1.09,12,11.0
+DEMO-01549,Beauty,51.03,0,Missing attribute,2025-09-17,Live,2.62,11,4.2
+DEMO-01550,Pet Supplies,13.9,0,Missing attribute,2025-09-18,Live,0.56,2,3.6
+DEMO-01551,Pet Supplies,18.95,0,Missing attribute,2025-09-22,Live,2.49,66,26.5
+DEMO-01552,Health,53.15,0,Image rejected,2025-09-16,Live,2.23,120,53.8
+DEMO-01553,Beauty,20.7,0,Missing attribute,2025-09-24,Live,0.96,110,114.6
+DEMO-01554,Beauty,63.86,0,Missing attribute,2025-09-21,Live,0.79,12,15.2
+DEMO-01555,Pet Supplies,52.79,0,Missing attribute,2025-09-21,Live,4.62,35,7.6
+DEMO-01556,Health,15.46,0,Broken variation,2025-09-16,Live,0.51,1,2.0
+DEMO-01557,Beauty,48.23,1,,,Live,0.72,59,81.9
+DEMO-01558,Beauty,25.56,0,Missing attribute,2025-09-20,Live,1.18,50,42.4
+DEMO-01559,Beauty,55.87,0,Image rejected,2025-09-15,Live,3.08,8,2.6
+DEMO-01560,Beauty,24.69,1,,,Live,1.75,138,78.9
+DEMO-01561,Pet Supplies,49.81,1,,,Live,1.42,111,78.2
+DEMO-01562,Sports,64.6,0,Broken variation,2025-09-20,Live,1.15,132,114.8
+DEMO-01563,Health,52.33,1,,,Live,1.43,116,81.1
+DEMO-01564,Pet Supplies,28.69,0,Missing attribute,,Suppressed,2.28,42,18.4
+DEMO-01565,Health,46.54,0,Image rejected,2025-09-19,Live,0.34,16,47.1
+DEMO-01566,Health,48.13,1,,,Live,1.17,116,99.1
+DEMO-01567,Pet Supplies,61.1,1,,,Live,2.94,145,49.3
+DEMO-01568,Sports,37.86,1,,,Live,0.51,53,103.9
+DEMO-01569,Pet Supplies,39.81,1,,,Live,1.12,7,6.2
+DEMO-01570,Pet Supplies,52.64,1,,,Live,1.1,49,44.5
+DEMO-01571,Pet Supplies,22.8,1,,,Live,0.51,31,60.8
+DEMO-01572,Sports,12.4,1,,,Live,0.07,1,14.3
+DEMO-01573,Health,51.69,0,Broken variation,2025-09-18,Live,0.73,11,15.1
+DEMO-01574,Sports,18.23,0,Compliance document,2025-09-21,Live,1.75,19,10.9
+DEMO-01575,Health,60.96,0,Image rejected,2025-09-18,Live,1.91,6,3.1
+DEMO-01576,Health,41.68,1,,,Live,0.46,12,26.1
+DEMO-01577,Pet Supplies,12.93,0,Compliance document,2025-09-12,Live,2.42,160,66.1
+DEMO-01578,Home & Kitchen,30.2,1,,,Live,2.3,29,12.6
+DEMO-01579,Beauty,64.76,0,Broken variation,2025-09-18,Live,2.5,128,51.2
+DEMO-01580,Health,36.85,0,Broken variation,2025-09-22,Live,1.64,7,4.3
+DEMO-01581,Home & Kitchen,14.07,1,,,Live,1.36,44,32.4
+DEMO-01582,Home & Kitchen,56.75,0,Missing attribute,2025-09-16,Live,0.8,5,6.2
+DEMO-01583,Sports,59.09,1,,,Live,2.11,243,115.2
+DEMO-01584,Home & Kitchen,19.38,0,Broken variation,2025-09-15,Live,0.2,2,10.0
+DEMO-01585,Home & Kitchen,35.48,0,Broken variation,2025-09-18,Live,1.99,67,33.7
+DEMO-01586,Health,11.25,0,Price error,2025-09-20,Live,2.53,195,77.1
+DEMO-01587,Home & Kitchen,27.49,0,Broken variation,2025-09-17,Live,0.93,53,57.0
+DEMO-01588,Home & Kitchen,13.96,0,Wrong category,2025-09-16,Live,0.57,20,35.1
+DEMO-01589,Sports,57.46,1,,,Live,0.88,3,3.4
+DEMO-01590,Pet Supplies,43.52,0,Missing attribute,2025-09-19,Live,0.85,2,2.4
+DEMO-01591,Beauty,24.57,0,Missing attribute,2025-09-20,Live,1.83,59,32.2
+DEMO-01592,Pet Supplies,62.02,0,Broken variation,,Suppressed,0.56,6,10.7
+DEMO-01593,Sports,56.95,0,Broken variation,2025-09-18,Live,3.02,8,2.6
+DEMO-01594,Sports,17.76,1,,,Live,1.49,25,16.8
+DEMO-01595,Pet Supplies,20.25,0,Image rejected,2025-09-15,Live,1.37,88,64.2
+DEMO-01596,Sports,23.6,0,Broken variation,2025-09-23,Live,0.78,16,20.5
+DEMO-01597,Home & Kitchen,18.61,0,Missing attribute,2025-09-15,Live,0.87,49,56.3
+DEMO-01598,Health,36.83,0,Price error,2025-09-15,Live,0.38,33,86.8
+DEMO-01599,Beauty,35.52,1,,,Live,1.41,44,31.2
+DEMO-01600,Pet Supplies,34.3,0,Broken variation,2025-09-18,Live,0.8,27,33.8
+DEMO-01601,Home & Kitchen,21.58,1,,,Live,1.0,5,5.0
+DEMO-01602,Health,13.55,1,,,Live,1.07,72,67.3
+DEMO-01603,Beauty,63.93,1,,,Live,1.33,115,86.5
+DEMO-01604,Sports,53.43,1,,,Live,0.9,7,7.8
+DEMO-01605,Pet Supplies,16.19,0,Wrong category,2025-09-15,Live,1.8,5,2.8
+DEMO-01606,Health,50.65,0,Missing attribute,2025-09-20,Live,0.77,30,39.0
+DEMO-01607,Beauty,36.53,1,,,Live,1.96,7,3.6
+DEMO-01608,Sports,10.89,1,,,Live,2.89,209,72.3
+DEMO-01609,Pet Supplies,64.75,1,,,Live,1.09,51,46.8
+DEMO-01610,Home & Kitchen,56.01,0,Image rejected,2025-09-14,Live,1.61,7,4.3
+DEMO-01611,Pet Supplies,50.95,0,Price error,2025-09-21,Live,0.67,28,41.8
+DEMO-01612,Pet Supplies,54.76,1,,,Live,1.11,16,14.4
+DEMO-01613,Sports,49.81,0,Image rejected,2025-09-14,Live,3.21,28,8.7
+DEMO-01614,Pet Supplies,37.81,1,,,Live,2.1,22,10.5
+DEMO-01615,Beauty,55.94,0,Broken variation,2025-09-13,Live,0.21,6,28.6
+DEMO-01616,Home & Kitchen,30.91,1,,,Live,0.68,15,22.1
+DEMO-01617,Pet Supplies,34.59,1,,,Live,0.47,16,34.0
+DEMO-01618,Sports,28.89,0,Missing attribute,,Suppressed,1.88,68,36.2
+DEMO-01619,Sports,52.64,0,Missing attribute,2025-09-17,Live,1.85,8,4.3
+DEMO-01620,Home & Kitchen,34.52,1,,,Live,0.65,43,66.2
+DEMO-01621,Sports,11.9,0,Broken variation,2025-09-19,Live,1.36,15,11.0
+DEMO-01622,Pet Supplies,49.4,0,Image rejected,2025-09-20,Live,0.86,36,41.9
+DEMO-01623,Pet Supplies,44.78,0,Missing attribute,2025-09-24,Live,0.43,32,74.4
+DEMO-01624,Health,53.85,0,Missing attribute,2025-09-17,Live,1.16,8,6.9
+DEMO-01625,Beauty,57.6,0,Missing attribute,,Suppressed,1.43,54,37.8
+DEMO-01626,Sports,15.92,1,,,Live,0.49,23,46.9
+DEMO-01627,Health,49.47,0,Wrong category,2025-09-23,Live,0.8,61,76.2
+DEMO-01628,Sports,46.05,0,Missing attribute,2025-09-19,Live,0.37,2,5.4
+DEMO-01629,Pet Supplies,40.02,1,,,Live,1.25,34,27.2
+DEMO-01630,Beauty,47.78,1,,,Live,3.42,225,65.8
+DEMO-01631,Health,27.62,0,Broken variation,2025-09-20,Live,2.29,60,26.2
+DEMO-01632,Health,56.92,0,Broken variation,2025-09-23,Live,1.66,23,13.9
+DEMO-01633,Home & Kitchen,29.58,1,,,Live,1.51,98,64.9
+DEMO-01634,Health,16.36,0,Missing attribute,,Suppressed,0.91,105,115.4
+DEMO-01635,Pet Supplies,58.53,1,,,Live,0.63,6,9.5
+DEMO-01636,Beauty,44.36,0,Missing attribute,2025-09-17,Live,1.21,19,15.7
+DEMO-01637,Pet Supplies,23.52,0,Missing attribute,2025-09-24,Live,1.5,13,8.7
+DEMO-01638,Pet Supplies,25.05,0,Wrong category,2025-09-15,Live,1.43,6,4.2
+DEMO-01639,Beauty,25.53,1,,,Live,0.84,53,63.1
+DEMO-01640,Pet Supplies,46.97,1,,,Live,0.75,9,12.0
+DEMO-01641,Health,36.49,0,Compliance document,2025-09-24,Live,1.68,75,44.6
+DEMO-01642,Beauty,48.41,0,Wrong category,,Suppressed,0.69,72,104.3
+DEMO-01643,Health,13.03,0,Wrong category,2025-09-20,Live,0.47,9,19.1
+DEMO-01644,Home & Kitchen,21.3,1,,,Live,3.0,83,27.7
+DEMO-01645,Beauty,18.52,0,Compliance document,,Suspended,1.12,10,8.9
+DEMO-01646,Sports,56.25,0,Broken variation,2025-09-18,Live,1.87,17,9.1
+DEMO-01647,Home & Kitchen,40.94,0,Image rejected,2025-09-25,Live,2.1,89,42.4
+DEMO-01648,Beauty,33.48,0,Missing attribute,,Suppressed,1.63,90,55.2
+DEMO-01649,Health,41.74,0,Missing attribute,2025-09-18,Live,0.89,94,105.6
+DEMO-01650,Pet Supplies,59.88,0,Image rejected,2025-09-17,Live,0.84,27,32.1
+DEMO-01651,Beauty,24.66,0,Missing attribute,2025-09-19,Live,1.05,44,41.9
+DEMO-01652,Health,62.72,0,Missing attribute,,Suppressed,1.19,13,10.9
+DEMO-01653,Sports,31.39,0,Image rejected,2025-09-12,Live,1.27,66,52.0
+DEMO-01654,Beauty,60.79,0,Broken variation,2025-09-13,Live,1.27,72,56.7
+DEMO-01655,Health,11.17,0,Missing attribute,2025-09-22,Live,1.39,5,3.6
+DEMO-01656,Beauty,9.35,0,Missing attribute,2025-09-20,Live,3.71,42,11.3
+DEMO-01657,Sports,51.18,0,Broken variation,2025-09-12,Live,0.97,16,16.5
+DEMO-01658,Beauty,58.18,1,,,Live,1.66,63,38.0
+DEMO-01659,Home & Kitchen,30.88,0,Missing attribute,2025-09-15,Live,1.68,83,49.4
+DEMO-01660,Health,40.04,0,Missing attribute,,Suppressed,1.14,24,21.1
+DEMO-01661,Health,21.93,0,Image rejected,2025-09-17,Live,0.99,8,8.1
+DEMO-01662,Health,11.1,0,Image rejected,2025-09-19,Live,1.97,18,9.1
+DEMO-01663,Health,48.49,0,Wrong category,2025-09-20,Live,0.95,24,25.3
+DEMO-01664,Health,60.82,0,Image rejected,,Suppressed,0.55,55,100.0
+DEMO-01665,Beauty,25.56,0,Broken variation,,Suppressed,1.0,37,37.0
+DEMO-01666,Pet Supplies,48.9,1,,,Live,2.86,160,55.9
+DEMO-01667,Sports,19.4,0,Wrong category,,Suppressed,0.95,51,53.7
+DEMO-01668,Home & Kitchen,17.52,0,Missing attribute,2025-09-13,Live,1.77,75,42.4
+DEMO-01669,Sports,34.44,0,Broken variation,2025-09-21,Live,0.46,47,102.2
+DEMO-01670,Health,26.36,1,,,Live,0.31,9,29.0
+DEMO-01671,Home & Kitchen,25.06,1,,,Live,6.72,163,24.3
+DEMO-01672,Health,29.77,0,Broken variation,,Suppressed,0.7,3,4.3
+DEMO-01673,Pet Supplies,36.98,1,,,Live,1.15,111,96.5
+DEMO-01674,Health,30.12,0,Image rejected,2025-09-21,Live,0.76,6,7.9
+DEMO-01675,Pet Supplies,46.92,0,Broken variation,2025-09-14,Live,1.83,12,6.6
+DEMO-01676,Pet Supplies,39.52,0,Wrong category,2025-09-21,Live,0.42,4,9.5
+DEMO-01677,Health,55.31,1,,,Live,0.9,4,4.4
+DEMO-01678,Sports,9.54,1,,,Live,1.15,27,23.5
+DEMO-01679,Pet Supplies,58.32,1,,,Live,1.24,14,11.3
+DEMO-01680,Sports,47.34,0,Wrong category,2025-09-14,Live,1.91,14,7.3
+DEMO-01681,Sports,27.81,0,Missing attribute,2025-09-23,Live,0.82,76,92.7
+DEMO-01682,Beauty,10.72,0,Image rejected,,Suppressed,3.4,137,40.3
+DEMO-01683,Home & Kitchen,16.36,0,Missing attribute,,Suppressed,1.32,44,33.3
+DEMO-01684,Pet Supplies,9.01,0,Compliance document,2025-09-13,Live,1.27,98,77.2
+DEMO-01685,Home & Kitchen,40.46,0,Image rejected,2025-09-18,Live,1.06,3,2.8
+DEMO-01686,Beauty,50.9,0,Broken variation,2025-09-15,Live,2.31,161,69.7
+DEMO-01687,Beauty,40.59,0,Image rejected,2025-09-13,Live,0.26,5,19.2
+DEMO-01688,Pet Supplies,15.53,1,,,Live,1.24,66,53.2
+DEMO-01689,Beauty,47.64,1,,,Live,0.34,17,50.0
+DEMO-01690,Sports,37.62,0,Image rejected,2025-09-21,Live,2.52,9,3.6
+DEMO-01691,Home & Kitchen,62.29,0,Broken variation,,Suppressed,1.03,22,21.4
+DEMO-01692,Health,38.74,1,,,Live,0.36,16,44.4
+DEMO-01693,Sports,59.66,1,,,Live,0.79,17,21.5
+DEMO-01694,Home & Kitchen,33.82,1,,,Live,0.73,18,24.7
+DEMO-01695,Home & Kitchen,42.81,1,,,Live,1.07,10,9.3
+DEMO-01696,Beauty,55.33,0,Broken variation,2025-09-16,Live,0.57,12,21.1
+DEMO-01697,Health,40.37,1,,,Live,1.52,45,29.6
+DEMO-01698,Sports,17.04,0,Image rejected,2025-09-22,Live,0.7,28,40.0
+DEMO-01699,Sports,30.03,0,Missing attribute,2025-09-18,Live,3.24,33,10.2
+DEMO-01700,Health,18.68,0,Wrong category,2025-09-23,Live,0.39,1,2.6
+DEMO-01701,Home & Kitchen,10.74,0,Missing attribute,2025-09-11,Live,0.35,12,34.3
+DEMO-01702,Sports,50.52,0,Image rejected,2025-09-20,Live,2.27,49,21.6
+DEMO-01703,Beauty,51.12,0,Image rejected,2025-09-16,Live,1.63,15,9.2
+DEMO-01704,Home & Kitchen,63.16,1,,,Live,0.67,3,4.5
+DEMO-01705,Home & Kitchen,9.24,0,Image rejected,,Suppressed,0.79,7,8.9
+DEMO-01706,Home & Kitchen,42.34,0,Missing attribute,2025-09-17,Live,0.57,39,68.4
+DEMO-01707,Beauty,62.11,1,,,Live,0.4,7,17.5
+DEMO-01708,Pet Supplies,47.26,0,Missing attribute,2025-09-20,Live,4.64,176,37.9
+DEMO-01709,Beauty,49.89,0,Missing attribute,2025-09-15,Live,1.8,81,45.0
+DEMO-01710,Pet Supplies,10.23,0,Missing attribute,2025-09-14,Live,1.89,21,11.1
+DEMO-01711,Sports,26.59,0,Wrong category,2025-09-23,Live,0.55,40,72.7
+DEMO-01712,Beauty,53.26,1,,,Live,1.03,55,53.4
+DEMO-01713,Pet Supplies,17.72,0,Price error,2025-09-19,Live,2.62,84,32.1
+DEMO-01714,Pet Supplies,26.93,1,,,Live,2.61,216,82.8
+DEMO-01715,Beauty,35.5,0,Broken variation,2025-09-22,Live,0.99,9,9.1
+DEMO-01716,Health,12.17,1,,,Live,0.76,65,85.5
+DEMO-01717,Beauty,34.97,0,Missing attribute,2025-09-21,Live,1.53,32,20.9
+DEMO-01718,Home & Kitchen,59.29,0,Broken variation,2025-09-19,Live,1.08,37,34.3
+DEMO-01719,Sports,32.62,0,Image rejected,2025-09-22,Live,2.2,74,33.6
+DEMO-01720,Pet Supplies,26.83,0,Missing attribute,2025-09-16,Live,0.6,39,65.0
+DEMO-01721,Home & Kitchen,54.44,0,Missing attribute,2025-09-15,Live,2.18,122,56.0
+DEMO-01722,Home & Kitchen,44.48,0,Missing attribute,2025-09-19,Live,1.81,14,7.7
+DEMO-01723,Pet Supplies,25.47,1,,,Live,0.86,3,3.5
+DEMO-01724,Home & Kitchen,45.39,0,Broken variation,2025-09-19,Live,0.64,8,12.5
+DEMO-01725,Health,50.74,1,,,Live,0.49,15,30.6
+DEMO-01726,Home & Kitchen,42.72,1,,,Live,1.7,55,32.4
+DEMO-01727,Pet Supplies,11.29,0,Missing attribute,2025-09-17,Live,0.87,41,47.1
+DEMO-01728,Beauty,43.55,0,Price error,2025-09-14,Live,1.62,62,38.3
+DEMO-01729,Beauty,63.97,1,,,Live,6.06,352,58.1
+DEMO-01730,Sports,45.79,0,Missing attribute,2025-09-12,Live,0.82,28,34.1
+DEMO-01731,Beauty,21.22,0,Image rejected,,Suppressed,1.82,42,23.1
+DEMO-01732,Health,55.52,1,,,Live,0.31,13,41.9
+DEMO-01733,Pet Supplies,50.69,0,Missing attribute,2025-09-19,Live,0.86,2,2.3
+DEMO-01734,Health,17.47,0,Image rejected,2025-09-21,Live,1.18,84,71.2
+DEMO-01735,Health,39.23,1,,,Live,3.2,100,31.2
+DEMO-01736,Sports,60.3,1,,,Live,1.2,8,6.7
+DEMO-01737,Pet Supplies,12.23,0,Broken variation,2025-09-15,Live,0.59,16,27.1
+DEMO-01738,Sports,28.71,1,,,Live,0.45,8,17.8
+DEMO-01739,Beauty,51.06,0,Broken variation,2025-09-12,Live,2.29,9,3.9
+DEMO-01740,Home & Kitchen,42.78,1,,,Live,1.27,40,31.5
+DEMO-01741,Health,32.42,0,Missing attribute,2025-09-21,Live,0.84,3,3.6
+DEMO-01742,Sports,43.81,0,Missing attribute,2025-09-15,Live,0.39,15,38.5
+DEMO-01743,Health,28.59,1,,,Live,0.13,0,0.0
+DEMO-01744,Sports,45.8,1,,,Live,0.36,11,30.6
+DEMO-01745,Health,62.19,0,Missing attribute,2025-09-13,Live,1.22,70,57.4
+DEMO-01746,Pet Supplies,51.95,1,,,Live,0.55,5,9.1
+DEMO-01747,Pet Supplies,52.71,0,Price error,2025-09-17,Live,2.89,170,58.8
+DEMO-01748,Sports,61.12,1,,,Live,1.03,13,12.6
+DEMO-01749,Sports,36.79,0,Missing attribute,,Suppressed,1.97,121,61.4
+DEMO-01750,Health,52.12,0,Missing attribute,2025-09-14,Live,0.49,35,71.4
+DEMO-01751,Pet Supplies,11.7,1,,,Live,1.46,11,7.5
+DEMO-01752,Home & Kitchen,61.93,1,,,Live,0.55,36,65.5
+DEMO-01753,Sports,25.24,0,Missing attribute,2025-09-16,Live,2.66,22,8.3
+DEMO-01754,Sports,50.0,0,Image rejected,2025-09-18,Live,0.4,8,20.0
+DEMO-01755,Sports,27.16,1,,,Live,1.15,5,4.3
+DEMO-01756,Sports,63.79,0,Missing attribute,,Suppressed,0.75,2,2.7
+DEMO-01757,Sports,41.45,1,,,Live,0.82,37,45.1
+DEMO-01758,Sports,48.29,1,,,Live,0.68,30,44.1
+DEMO-01759,Pet Supplies,40.57,0,Missing attribute,2025-09-15,Live,1.28,35,27.3
+DEMO-01760,Home & Kitchen,48.39,1,,,Live,0.93,44,47.3
+DEMO-01761,Pet Supplies,34.42,0,Price error,2025-09-18,Live,1.03,54,52.4
+DEMO-01762,Home & Kitchen,49.35,0,Missing attribute,2025-09-24,Live,1.52,7,4.6
+DEMO-01763,Beauty,57.89,0,Image rejected,2025-09-18,Live,0.67,27,40.3
+DEMO-01764,Health,9.84,1,,,Live,0.8,2,2.5
+DEMO-01765,Health,64.7,0,Broken variation,2025-09-14,Live,0.46,18,39.1
+DEMO-01766,Sports,43.15,0,Broken variation,2025-09-20,Live,0.3,10,33.3
+DEMO-01767,Sports,29.79,1,,,Live,0.73,14,19.2
+DEMO-01768,Home & Kitchen,53.77,0,Image rejected,2025-09-19,Live,1.53,22,14.4
+DEMO-01769,Sports,36.78,1,,,Live,2.64,44,16.7
+DEMO-01770,Pet Supplies,18.17,0,Image rejected,,Suppressed,1.62,112,69.1
+DEMO-01771,Sports,32.76,1,,,Live,1.12,29,25.9
+DEMO-01772,Health,11.12,0,Wrong category,2025-09-17,Live,1.06,37,34.9
+DEMO-01773,Pet Supplies,54.92,0,Missing attribute,2025-09-18,Live,1.21,69,57.0
+DEMO-01774,Home & Kitchen,30.26,1,,,Live,0.67,37,55.2
+DEMO-01775,Health,35.08,0,Image rejected,2025-09-12,Live,2.4,44,18.3
+DEMO-01776,Beauty,16.79,1,,,Live,0.32,2,6.2
+DEMO-01777,Health,44.3,0,Broken variation,2025-09-17,Live,0.59,1,1.7
+DEMO-01778,Sports,61.47,1,,,Live,3.12,76,24.4
+DEMO-01779,Pet Supplies,51.09,0,Price error,2025-09-16,Live,2.62,11,4.2
+DEMO-01780,Beauty,48.55,0,Broken variation,,Suppressed,1.9,114,60.0
+DEMO-01781,Sports,10.06,1,,,Live,2.53,8,3.2
+DEMO-01782,Pet Supplies,30.43,0,Price error,,Suppressed,1.76,55,31.2
+DEMO-01783,Beauty,24.62,0,Price error,2025-09-17,Live,0.97,26,26.8
+DEMO-01784,Pet Supplies,12.2,0,Broken variation,2025-09-16,Live,1.02,36,35.3
+DEMO-01785,Health,29.22,1,,,Live,1.67,105,62.9
+DEMO-01786,Home & Kitchen,28.24,0,Wrong category,2025-09-17,Live,1.15,29,25.2
+DEMO-01787,Home & Kitchen,64.34,0,Wrong category,2025-09-15,Live,1.62,14,8.6
+DEMO-01788,Beauty,14.79,0,Image rejected,2025-09-21,Live,0.6,2,3.3
+DEMO-01789,Health,51.67,1,,,Live,1.32,18,13.6
+DEMO-01790,Sports,55.54,0,Missing attribute,2025-09-24,Live,1.31,107,81.7
+DEMO-01791,Home & Kitchen,28.74,0,Image rejected,,Suppressed,0.79,3,3.8
+DEMO-01792,Sports,10.41,0,Missing attribute,2025-09-17,Live,1.35,145,107.4
+DEMO-01793,Pet Supplies,34.66,1,,,Live,0.92,19,20.7
+DEMO-01794,Home & Kitchen,38.29,1,,,Live,1.09,36,33.0
+DEMO-01795,Home & Kitchen,46.95,0,Missing attribute,2025-09-13,Live,1.09,82,75.2
+DEMO-01796,Sports,16.47,1,,,Live,0.38,19,50.0
+DEMO-01797,Pet Supplies,39.33,0,Broken variation,2025-09-16,Live,1.64,4,2.4
+DEMO-01798,Beauty,16.6,0,Missing attribute,2025-09-17,Live,5.44,287,52.8
+DEMO-01799,Pet Supplies,21.56,1,,,Live,0.52,14,26.9
+DEMO-01800,Pet Supplies,50.5,1,,,Live,0.71,15,21.1
+DEMO-01801,Home & Kitchen,9.42,0,Missing attribute,2025-09-19,Live,0.23,17,73.9
+DEMO-01802,Sports,53.52,0,Price error,2025-09-19,Live,2.5,92,36.8
+DEMO-01803,Sports,37.53,1,,,Live,2.85,10,3.5
+DEMO-01804,Sports,17.82,1,,,Live,0.55,2,3.6
+DEMO-01805,Home & Kitchen,45.67,1,,,Live,0.49,10,20.4
+DEMO-01806,Beauty,48.81,0,Missing attribute,2025-09-20,Live,1.52,21,13.8
+DEMO-01807,Pet Supplies,43.48,1,,,Live,1.53,23,15.0
+DEMO-01808,Pet Supplies,41.28,0,Image rejected,2025-09-19,Live,0.36,3,8.3
+DEMO-01809,Sports,43.17,0,Wrong category,2025-09-19,Live,1.02,14,13.7
+DEMO-01810,Pet Supplies,61.73,1,,,Live,0.68,37,54.4
+DEMO-01811,Sports,20.79,0,Price error,2025-09-20,Live,0.52,7,13.5
+DEMO-01812,Pet Supplies,42.74,0,Missing attribute,2025-09-17,Live,0.34,3,8.8
+DEMO-01813,Beauty,10.49,0,Image rejected,2025-09-18,Live,1.26,15,11.9
+DEMO-01814,Health,19.06,0,Image rejected,2025-09-18,Live,0.88,31,35.2
+DEMO-01815,Sports,26.66,1,,,Live,2.43,153,63.0
+DEMO-01816,Home & Kitchen,56.2,0,Image rejected,2025-09-24,Live,0.47,9,19.1
+DEMO-01817,Beauty,26.2,1,,,Live,1.31,53,40.5
+DEMO-01818,Pet Supplies,50.92,0,Image rejected,2025-09-16,Live,1.31,65,49.6
+DEMO-01819,Sports,16.66,0,Missing attribute,2025-09-15,Live,2.13,58,27.2
+DEMO-01820,Pet Supplies,14.53,1,,,Live,1.49,82,55.0
+DEMO-01821,Health,28.05,1,,,Live,1.48,19,12.8
+DEMO-01822,Sports,54.2,1,,,Live,2.4,269,112.1
+DEMO-01823,Sports,30.49,1,,,Live,0.72,25,34.7
+DEMO-01824,Pet Supplies,37.21,1,,,Live,0.9,40,44.4
+DEMO-01825,Beauty,52.28,0,Broken variation,2025-09-18,Live,1.13,74,65.5
+DEMO-01826,Sports,14.62,1,,,Live,0.7,7,10.0
+DEMO-01827,Sports,15.0,0,Image rejected,2025-09-18,Live,4.99,48,9.6
+DEMO-01828,Sports,10.44,1,,,Live,2.22,78,35.1
+DEMO-01829,Home & Kitchen,26.27,0,Wrong category,2025-09-13,Live,0.59,25,42.4
+DEMO-01830,Beauty,10.89,0,Broken variation,2025-09-25,Live,2.01,5,2.5
+DEMO-01831,Beauty,9.94,1,,,Live,2.23,10,4.5
+DEMO-01832,Home & Kitchen,53.47,0,Compliance document,2025-09-17,Live,0.73,14,19.2
+DEMO-01833,Pet Supplies,63.76,0,Image rejected,2025-09-16,Live,0.53,10,18.9
+DEMO-01834,Home & Kitchen,25.18,1,,,Live,2.49,142,57.0
+DEMO-01835,Beauty,38.84,0,Image rejected,2025-09-14,Live,0.12,6,50.0
+DEMO-01836,Home & Kitchen,51.76,0,Missing attribute,2025-09-18,Live,1.31,92,70.2
+DEMO-01837,Health,44.71,1,,,Live,2.09,7,3.3
+DEMO-01838,Pet Supplies,39.03,0,Broken variation,2025-09-16,Live,1.33,47,35.3
+DEMO-01839,Home & Kitchen,29.66,0,Broken variation,2025-09-13,Live,1.01,33,32.7
+DEMO-01840,Home & Kitchen,32.47,0,Missing attribute,2025-09-21,Live,0.69,22,31.9
+DEMO-01841,Pet Supplies,43.75,0,Missing attribute,2025-09-25,Live,0.53,22,41.5
+DEMO-01842,Pet Supplies,31.0,1,,,Live,1.53,46,30.1
+DEMO-01843,Health,36.86,0,Broken variation,2025-09-19,Live,0.87,57,65.5
+DEMO-01844,Sports,50.67,1,,,Live,2.94,10,3.4
+DEMO-01845,Home & Kitchen,57.03,0,Missing attribute,2025-09-18,Live,0.45,34,75.6
+DEMO-01846,Sports,52.54,0,Missing attribute,2025-09-18,Live,1.72,62,36.0
+DEMO-01847,Pet Supplies,63.3,1,,,Live,0.69,42,60.9
+DEMO-01848,Home & Kitchen,23.63,0,Missing attribute,2025-09-18,Live,1.13,15,13.3
+DEMO-01849,Pet Supplies,64.87,0,Wrong category,2025-09-20,Live,2.13,67,31.5
+DEMO-01850,Pet Supplies,49.47,0,Price error,2025-09-18,Live,0.84,17,20.2
+DEMO-01851,Sports,18.02,0,Wrong category,2025-09-22,Live,1.12,60,53.6
+DEMO-01852,Health,46.87,1,,,Live,0.51,17,33.3
+DEMO-01853,Sports,25.83,0,Missing attribute,2025-09-14,Live,0.8,8,10.0
+DEMO-01854,Beauty,50.32,0,Missing attribute,2025-09-18,Live,1.46,73,50.0
+DEMO-01855,Health,62.42,0,Broken variation,2025-09-20,Live,0.68,64,94.1
+DEMO-01856,Health,14.95,0,Image rejected,2025-09-17,Live,1.27,69,54.3
+DEMO-01857,Sports,21.06,1,,,Live,0.22,11,50.0
+DEMO-01858,Home & Kitchen,52.88,1,,,Live,0.88,15,17.0
+DEMO-01859,Sports,61.84,1,,,Live,1.74,11,6.3
+DEMO-01860,Beauty,60.49,0,Missing attribute,2025-09-15,Live,1.19,42,35.3
+DEMO-01861,Beauty,35.26,0,Image rejected,2025-09-18,Live,2.36,102,43.2
+DEMO-01862,Pet Supplies,12.85,1,,,Live,0.73,22,30.1
+DEMO-01863,Sports,37.86,0,Missing attribute,2025-09-17,Live,1.11,49,44.1
+DEMO-01864,Sports,54.71,0,Missing attribute,2025-09-16,Live,0.79,30,38.0
+DEMO-01865,Health,64.69,1,,,Live,1.61,24,14.9
+DEMO-01866,Beauty,56.25,0,Broken variation,,Suppressed,1.19,5,4.2
+DEMO-01867,Pet Supplies,63.59,0,Price error,2025-09-13,Live,1.11,4,3.6
+DEMO-01868,Pet Supplies,19.62,0,Missing attribute,2025-09-12,Live,1.79,103,57.5
+DEMO-01869,Beauty,38.71,0,Price error,2025-09-15,Live,1.7,33,19.4
+DEMO-01870,Sports,52.35,0,Image rejected,,Suppressed,1.08,24,22.2
+DEMO-01871,Sports,62.95,0,Missing attribute,2025-09-25,Live,1.8,83,46.1
+DEMO-01872,Beauty,64.44,0,Missing attribute,2025-09-11,Live,0.93,58,62.4
+DEMO-01873,Beauty,40.93,0,Missing attribute,2025-09-19,Live,0.43,1,2.3
+DEMO-01874,Health,61.44,0,Wrong category,2025-09-19,Live,0.52,2,3.8
+DEMO-01875,Pet Supplies,54.98,0,Image rejected,2025-09-16,Live,1.41,4,2.8
+DEMO-01876,Pet Supplies,40.4,0,Wrong category,2025-09-22,Live,0.36,9,25.0
+DEMO-01877,Health,24.98,0,Wrong category,2025-09-21,Live,3.51,37,10.5
+DEMO-01878,Pet Supplies,37.82,0,Wrong category,2025-09-19,Live,2.07,160,77.3
+DEMO-01879,Health,27.95,0,Image rejected,2025-09-24,Live,0.67,2,3.0
+DEMO-01880,Sports,56.32,1,,,Live,1.12,51,45.5
+DEMO-01881,Beauty,28.55,0,Wrong category,2025-09-15,Live,1.6,119,74.4
+DEMO-01882,Pet Supplies,46.58,1,,,Live,1.31,67,51.1
+DEMO-01883,Beauty,55.92,0,Wrong category,2025-09-16,Live,1.52,60,39.5
+DEMO-01884,Pet Supplies,10.66,1,,,Live,1.3,66,50.8
+DEMO-01885,Sports,44.48,1,,,Live,0.57,27,47.4
+DEMO-01886,Sports,34.27,0,Broken variation,,Suppressed,1.07,15,14.0
+DEMO-01887,Health,17.29,1,,,Live,1.31,40,30.5
+DEMO-01888,Pet Supplies,48.27,1,,,Live,3.7,208,56.2
+DEMO-01889,Health,26.87,1,,,Live,1.25,36,28.8
+DEMO-01890,Beauty,48.01,0,Image rejected,2025-09-17,Live,2.82,155,55.0
+DEMO-01891,Sports,50.23,0,Compliance document,2025-09-15,Live,0.62,4,6.5
+DEMO-01892,Pet Supplies,51.89,0,Missing attribute,2025-09-21,Live,1.47,79,53.7
+DEMO-01893,Health,64.26,1,,,Live,1.46,40,27.4
+DEMO-01894,Beauty,27.75,0,Missing attribute,2025-09-22,Live,0.89,12,13.5
+DEMO-01895,Sports,54.81,1,,,Live,0.23,13,56.5
+DEMO-01896,Home & Kitchen,43.24,0,Wrong category,2025-09-21,Live,0.67,36,53.7
+DEMO-01897,Sports,58.99,1,,,Live,1.4,96,68.6
+DEMO-01898,Sports,52.73,1,,,Live,1.16,50,43.1
+DEMO-01899,Health,61.9,0,Price error,2025-09-17,Live,1.36,34,25.0
+DEMO-01900,Health,31.97,1,,,Live,1.86,127,68.3
+DEMO-01901,Pet Supplies,45.36,1,,,Live,2.55,150,58.8
+DEMO-01902,Health,16.85,0,Price error,2025-09-20,Live,1.24,78,62.9
+DEMO-01903,Sports,18.53,0,Missing attribute,2025-09-22,Live,1.49,6,4.0
+DEMO-01904,Health,15.94,0,Wrong category,2025-09-20,Live,1.37,52,38.0
+DEMO-01905,Home & Kitchen,44.35,0,Image rejected,2025-09-20,Live,1.5,116,77.3
+DEMO-01906,Beauty,37.59,0,Image rejected,2025-09-13,Live,3.48,90,25.9
+DEMO-01907,Home & Kitchen,18.35,1,,,Live,1.06,117,110.4
+DEMO-01908,Pet Supplies,35.19,1,,,Live,0.89,18,20.2
+DEMO-01909,Beauty,22.67,1,,,Live,3.0,51,17.0
+DEMO-01910,Pet Supplies,37.95,0,Compliance document,2025-09-23,Live,0.96,4,4.2
+DEMO-01911,Home & Kitchen,52.98,1,,,Live,1.63,7,4.3
+DEMO-01912,Beauty,30.34,0,Missing attribute,2025-09-20,Live,3.16,310,98.1
+DEMO-01913,Health,42.44,0,Broken variation,2025-09-18,Live,1.37,105,76.6
+DEMO-01914,Home & Kitchen,60.55,0,Image rejected,2025-09-14,Live,0.88,19,21.6
+DEMO-01915,Sports,17.83,1,,,Live,2.88,101,35.1
+DEMO-01916,Home & Kitchen,23.16,0,Missing attribute,2025-09-16,Live,2.09,42,20.1
+DEMO-01917,Sports,34.47,0,Missing attribute,2025-09-17,Live,0.57,1,1.8
+DEMO-01918,Health,38.14,0,Wrong category,2025-09-14,Live,0.44,1,2.3
+DEMO-01919,Sports,46.41,1,,,Live,1.01,102,101.0
+DEMO-01920,Health,22.54,1,,,Live,0.77,4,5.2
+DEMO-01921,Sports,31.93,1,,,Live,0.67,34,50.7
+DEMO-01922,Beauty,64.97,0,Missing attribute,2025-09-17,Live,2.07,140,67.6
+DEMO-01923,Sports,25.58,0,Broken variation,2025-09-15,Live,0.4,24,60.0
+DEMO-01924,Health,11.16,0,Missing attribute,2025-09-20,Live,1.35,4,3.0
+DEMO-01925,Pet Supplies,16.77,0,Missing attribute,2025-09-20,Live,0.66,7,10.6
+DEMO-01926,Sports,25.38,0,Image rejected,2025-09-17,Live,0.7,50,71.4
+DEMO-01927,Health,15.86,0,Missing attribute,2025-09-23,Live,0.78,66,84.6
+DEMO-01928,Sports,44.38,0,Image rejected,2025-09-17,Live,1.65,77,46.7
+DEMO-01929,Home & Kitchen,12.96,0,Missing attribute,2025-09-16,Live,0.73,31,42.5
+DEMO-01930,Home & Kitchen,47.47,0,Missing attribute,,Suppressed,0.46,3,6.5
+DEMO-01931,Pet Supplies,12.08,0,Missing attribute,2025-09-15,Live,1.51,82,54.3
+DEMO-01932,Home & Kitchen,45.66,1,,,Live,2.87,154,53.7
+DEMO-01933,Home & Kitchen,37.85,0,Wrong category,2025-09-21,Live,0.94,54,57.4
+DEMO-01934,Home & Kitchen,45.15,0,Missing attribute,2025-09-21,Live,1.65,21,12.7
+DEMO-01935,Sports,42.36,0,Missing attribute,,Suppressed,0.89,3,3.4
+DEMO-01936,Health,22.35,0,Missing attribute,2025-09-15,Live,0.71,6,8.5
+DEMO-01937,Home & Kitchen,33.16,0,Broken variation,2025-09-19,Live,1.02,53,52.0
+DEMO-01938,Sports,51.82,0,Missing attribute,2025-09-20,Live,2.31,51,22.1
+DEMO-01939,Home & Kitchen,39.54,0,Wrong category,2025-09-14,Live,2.42,11,4.5
+DEMO-01940,Home & Kitchen,36.79,0,Image rejected,2025-09-12,Live,2.4,217,90.4
+DEMO-01941,Pet Supplies,12.46,0,Missing attribute,2025-09-21,Live,0.44,17,38.6
+DEMO-01942,Pet Supplies,29.51,0,Wrong category,2025-09-17,Live,0.46,18,39.1
+DEMO-01943,Home & Kitchen,49.32,0,Missing attribute,2025-09-17,Live,1.88,37,19.7
+DEMO-01944,Health,32.5,1,,,Live,0.59,9,15.3
+DEMO-01945,Beauty,39.89,1,,,Live,0.7,37,52.9
+DEMO-01946,Sports,14.98,1,,,Live,0.22,1,4.5
+DEMO-01947,Pet Supplies,42.55,0,Missing attribute,2025-09-18,Live,0.68,7,10.3
+DEMO-01948,Sports,27.97,0,Price error,2025-09-23,Live,2.76,123,44.6
+DEMO-01949,Sports,12.27,0,Image rejected,,Suppressed,1.7,5,2.9
+DEMO-01950,Home & Kitchen,56.24,0,Wrong category,2025-09-12,Live,2.77,94,33.9
+DEMO-01951,Home & Kitchen,60.36,1,,,Live,1.17,13,11.1
+DEMO-01952,Pet Supplies,50.95,1,,,Live,1.71,60,35.1
+DEMO-01953,Pet Supplies,43.07,0,Missing attribute,,Suppressed,2.14,149,69.6
+DEMO-01954,Health,21.13,1,,,Live,0.99,11,11.1
+DEMO-01955,Beauty,32.0,0,Missing attribute,2025-09-19,Live,1.28,6,4.7
+DEMO-01956,Pet Supplies,43.35,1,,,Live,1.02,10,9.8
+DEMO-01957,Sports,32.27,0,Missing attribute,2025-09-21,Live,2.52,8,3.2
+DEMO-01958,Health,62.68,1,,,Live,3.16,272,86.1
+DEMO-01959,Pet Supplies,28.23,1,,,Live,2.46,56,22.8
+DEMO-01960,Sports,54.29,0,Missing attribute,2025-09-15,Live,1.22,87,71.3
+DEMO-01961,Pet Supplies,49.8,1,,,Live,1.59,53,33.3
+DEMO-01962,Health,42.86,0,Missing attribute,2025-09-24,Live,4.1,12,2.9
+DEMO-01963,Pet Supplies,49.65,0,Price error,2025-09-21,Live,1.28,69,53.9
+DEMO-01964,Pet Supplies,60.76,0,Missing attribute,2025-09-15,Live,0.81,3,3.7
+DEMO-01965,Beauty,58.44,0,Image rejected,2025-09-17,Live,0.75,3,4.0
+DEMO-01966,Sports,10.22,1,,,Live,2.5,38,15.2
+DEMO-01967,Sports,45.7,1,,,Live,2.71,46,17.0
+DEMO-01968,Pet Supplies,52.29,1,,,Live,1.15,15,13.0
+DEMO-01969,Sports,40.47,1,,,Live,2.66,22,8.3
+DEMO-01970,Home & Kitchen,63.61,0,Missing attribute,2025-09-22,Live,0.67,1,1.5
+DEMO-01971,Sports,48.94,0,Missing attribute,2025-09-15,Live,0.87,32,36.8
+DEMO-01972,Sports,22.56,1,,,Live,0.57,4,7.0
+DEMO-01973,Health,56.77,0,Broken variation,2025-09-15,Live,1.32,4,3.0
+DEMO-01974,Home & Kitchen,61.85,1,,,Live,0.5,9,18.0
+DEMO-01975,Beauty,64.45,0,Image rejected,2025-09-14,Live,0.89,15,16.9
+DEMO-01976,Sports,24.29,1,,,Live,0.32,1,3.1
+DEMO-01977,Beauty,19.1,0,Missing attribute,2025-09-21,Live,0.61,6,9.8
+DEMO-01978,Pet Supplies,10.02,1,,,Live,0.48,37,77.1
+DEMO-01979,Pet Supplies,50.34,1,,,Live,3.0,328,109.3
+DEMO-01980,Pet Supplies,38.74,1,,,Live,0.74,34,45.9
+DEMO-01981,Home & Kitchen,45.38,1,,,Live,1.08,34,31.5
+DEMO-01982,Health,15.5,0,Missing attribute,2025-09-14,Live,5.28,246,46.6
+DEMO-01983,Sports,59.1,0,Price error,2025-09-15,Live,1.11,3,2.7
+DEMO-01984,Sports,31.27,0,Missing attribute,2025-09-16,Live,0.57,26,45.6
+DEMO-01985,Sports,29.68,1,,,Live,1.42,12,8.5
+DEMO-01986,Sports,28.29,1,,,Live,1.22,89,73.0
+DEMO-01987,Beauty,9.88,0,Missing attribute,2025-09-19,Live,0.72,10,13.9
+DEMO-01988,Sports,15.4,0,Wrong category,2025-09-15,Live,0.18,0,0.0
+DEMO-01989,Beauty,17.13,1,,,Live,0.35,31,88.6
+DEMO-01990,Home & Kitchen,56.82,0,Compliance document,2025-09-16,Live,0.46,38,82.6
+DEMO-01991,Pet Supplies,21.39,1,,,Live,0.19,4,21.1
+DEMO-01992,Sports,22.06,0,Broken variation,2025-09-12,Live,1.29,26,20.2
+DEMO-01993,Health,15.24,0,Missing attribute,2025-09-21,Live,0.79,7,8.9
+DEMO-01994,Sports,33.0,0,Missing attribute,2025-09-23,Live,0.86,48,55.8
+DEMO-01995,Health,55.33,0,Image rejected,2025-09-15,Live,0.45,1,2.2
+DEMO-01996,Sports,20.93,0,Price error,2025-09-18,Live,1.4,4,2.9
+DEMO-01997,Beauty,17.91,1,,,Live,1.27,118,92.9
+DEMO-01998,Sports,45.8,1,,,Live,0.9,13,14.4
+DEMO-01999,Pet Supplies,45.58,1,,,Live,1.91,97,50.8
+DEMO-02000,Home & Kitchen,56.84,1,,,Live,1.19,3,2.5

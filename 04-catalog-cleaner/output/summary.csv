@@ -1,0 +1,6 @@
+issue,rows
+duplicate,50
+missing_attribute,45
+price_below_cost,16
+price_missing,14
+price_outlier,12

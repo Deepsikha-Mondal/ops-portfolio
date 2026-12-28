@@ -1,0 +1,138 @@
+sku,issue,detail,action
+SKU-0121,missing_attribute,brand is empty,"Add brand, then relist"
+SKU-0180,missing_attribute,brand is empty,"Add brand, then relist"
+SKU-0246,missing_attribute,brand is empty,"Add brand, then relist"
+SKU-0309,missing_attribute,brand is empty,"Add brand, then relist"
+SKU-0353,missing_attribute,brand is empty,"Add brand, then relist"
+SKU-0373,missing_attribute,brand is empty,"Add brand, then relist"
+SKU-0565,missing_attribute,brand is empty,"Add brand, then relist"
+SKU-0599,missing_attribute,brand is empty,"Add brand, then relist"
+SKU-0636,missing_attribute,brand is empty,"Add brand, then relist"
+SKU-0640,missing_attribute,brand is empty,"Add brand, then relist"
+SKU-0742,missing_attribute,brand is empty,"Add brand, then relist"
+SKU-0877,missing_attribute,brand is empty,"Add brand, then relist"
+SKU-0962,missing_attribute,brand is empty,"Add brand, then relist"
+SKU-0998,missing_attribute,brand is empty,"Add brand, then relist"
+SKU-1002,missing_attribute,brand is empty,"Add brand, then relist"
+SKU-1048,missing_attribute,brand is empty,"Add brand, then relist"
+SKU-1057,missing_attribute,brand is empty,"Add brand, then relist"
+SKU-1090,missing_attribute,brand is empty,"Add brand, then relist"
+SKU-1138,missing_attribute,brand is empty,"Add brand, then relist"
+SKU-0035,missing_attribute,category is empty,"Add category, then relist"
+SKU-0090,missing_attribute,category is empty,"Add category, then relist"
+SKU-0286,missing_attribute,category is empty,"Add category, then relist"
+SKU-0295,missing_attribute,category is empty,"Add category, then relist"
+SKU-0444,missing_attribute,category is empty,"Add category, then relist"
+SKU-0450,missing_attribute,category is empty,"Add category, then relist"
+SKU-0459,missing_attribute,category is empty,"Add category, then relist"
+SKU-0530,missing_attribute,category is empty,"Add category, then relist"
+SKU-0533,missing_attribute,category is empty,"Add category, then relist"
+SKU-0677,missing_attribute,category is empty,"Add category, then relist"
+SKU-0683,missing_attribute,category is empty,"Add category, then relist"
+SKU-0718,missing_attribute,category is empty,"Add category, then relist"
+SKU-0829,missing_attribute,category is empty,"Add category, then relist"
+SKU-0901,missing_attribute,category is empty,"Add category, then relist"
+SKU-1059,missing_attribute,category is empty,"Add category, then relist"
+SKU-0053,missing_attribute,colour is empty,"Add colour, then relist"
+SKU-0099,missing_attribute,colour is empty,"Add colour, then relist"
+SKU-0467,missing_attribute,colour is empty,"Add colour, then relist"
+SKU-0483,missing_attribute,colour is empty,"Add colour, then relist"
+SKU-0506,missing_attribute,colour is empty,"Add colour, then relist"
+SKU-0661,missing_attribute,colour is empty,"Add colour, then relist"
+SKU-0782,missing_attribute,colour is empty,"Add colour, then relist"
+SKU-0905,missing_attribute,colour is empty,"Add colour, then relist"
+SKU-0917,missing_attribute,colour is empty,"Add colour, then relist"
+SKU-1036,missing_attribute,colour is empty,"Add colour, then relist"
+SKU-1072,missing_attribute,colour is empty,"Add colour, then relist"
+SKU-0119,price_missing,no usable price,Get price from the account owner
+SKU-0128,price_missing,no usable price,Get price from the account owner
+SKU-0129,price_missing,no usable price,Get price from the account owner
+SKU-0182,price_missing,no usable price,Get price from the account owner
+SKU-0279,price_missing,no usable price,Get price from the account owner
+SKU-0372,price_missing,no usable price,Get price from the account owner
+SKU-0379,price_missing,no usable price,Get price from the account owner
+SKU-0399,price_missing,no usable price,Get price from the account owner
+SKU-0490,price_missing,no usable price,Get price from the account owner
+SKU-0514,price_missing,no usable price,Get price from the account owner
+SKU-0633,price_missing,no usable price,Get price from the account owner
+SKU-0666,price_missing,no usable price,Get price from the account owner
+SKU-0851,price_missing,no usable price,Get price from the account owner
+SKU-0936,price_missing,no usable price,Get price from the account owner
+SKU-0002,price_below_cost,4.10 is under cost 6.83,Hold; check repricer floor
+SKU-0029,price_below_cost,9.47 is under cost 15.78,Hold; check repricer floor
+SKU-0039,price_below_cost,16.79 is under cost 27.99,Hold; check repricer floor
+SKU-0044,price_below_cost,5.95 is under cost 9.91,Hold; check repricer floor
+SKU-0107,price_below_cost,6.95 is under cost 11.58,Hold; check repricer floor
+SKU-0179,price_below_cost,6.52 is under cost 10.87,Hold; check repricer floor
+SKU-0274,price_below_cost,3.46 is under cost 5.76,Hold; check repricer floor
+SKU-0284,price_below_cost,6.56 is under cost 10.94,Hold; check repricer floor
+SKU-0434,price_below_cost,5.45 is under cost 9.09,Hold; check repricer floor
+SKU-0480,price_below_cost,6.75 is under cost 11.25,Hold; check repricer floor
+SKU-0590,price_below_cost,10.65 is under cost 17.75,Hold; check repricer floor
+SKU-0643,price_below_cost,5.73 is under cost 9.55,Hold; check repricer floor
+SKU-0707,price_below_cost,2.72 is under cost 4.53,Hold; check repricer floor
+SKU-0745,price_below_cost,13.78 is under cost 22.97,Hold; check repricer floor
+SKU-0822,price_below_cost,16.73 is under cost 27.88,Hold; check repricer floor
+SKU-0846,price_below_cost,4.22 is under cost 7.03,Hold; check repricer floor
+SKU-0034,price_outlier,5153.00 against cost 27.20,Hold; likely decimal error
+SKU-0241,price_outlier,1031.00 against cost 6.21,Hold; likely decimal error
+SKU-0410,price_outlier,789.00 against cost 4.69,Hold; likely decimal error
+SKU-0482,price_outlier,2999.00 against cost 16.17,Hold; likely decimal error
+SKU-0516,price_outlier,3465.00 against cost 16.02,Hold; likely decimal error
+SKU-0521,price_outlier,2157.00 against cost 9.11,Hold; likely decimal error
+SKU-0582,price_outlier,3181.00 against cost 17.00,Hold; likely decimal error
+SKU-0647,price_outlier,2759.00 against cost 16.92,Hold; likely decimal error
+SKU-0703,price_outlier,3258.00 against cost 14.36,Hold; likely decimal error
+SKU-0873,price_outlier,4980.00 against cost 23.68,Hold; likely decimal error
+SKU-0908,price_outlier,3626.00 against cost 18.97,Hold; likely decimal error
+SKU-1051,price_outlier,2151.00 against cost 10.14,Hold; likely decimal error
+SKU-1151,duplicate,same product as SKU-1125,Merge into the first SKU
+SKU-1152,duplicate,same product as SKU-1077,Merge into the first SKU
+SKU-1153,duplicate,same product as SKU-0369,Merge into the first SKU
+SKU-1154,duplicate,same product as SKU-0831,Merge into the first SKU
+SKU-1155,duplicate,same product as SKU-0155,Merge into the first SKU
+SKU-1156,duplicate,same product as SKU-0069,Merge into the first SKU
+SKU-1157,duplicate,same product as SKU-0215,Merge into the first SKU
+SKU-1158,duplicate,same product as SKU-0966,Merge into the first SKU
+SKU-1159,duplicate,same product as SKU-0629,Merge into the first SKU
+SKU-1160,duplicate,same product as SKU-0793,Merge into the first SKU
+SKU-1161,duplicate,same product as SKU-0366,Merge into the first SKU
+SKU-1162,duplicate,same product as SKU-0219,Merge into the first SKU
+SKU-1163,duplicate,same product as SKU-0867,Merge into the first SKU
+SKU-1164,duplicate,same product as SKU-0024,Merge into the first SKU
+SKU-1165,duplicate,same product as SKU-0416,Merge into the first SKU
+SKU-1166,duplicate,same product as SKU-0935,Merge into the first SKU
+SKU-1167,duplicate,same product as SKU-0468,Merge into the first SKU
+SKU-1168,duplicate,same product as SKU-0803,Merge into the first SKU
+SKU-1169,duplicate,same product as SKU-0085,Merge into the first SKU
+SKU-1170,duplicate,same product as SKU-1118,Merge into the first SKU
+SKU-1171,duplicate,same product as SKU-0891,Merge into the first SKU
+SKU-1172,duplicate,same product as SKU-0208,Merge into the first SKU
+SKU-1173,duplicate,same product as SKU-1079,Merge into the first SKU
+SKU-1174,duplicate,same product as SKU-0198,Merge into the first SKU
+SKU-1175,duplicate,same product as SKU-0106,Merge into the first SKU
+SKU-1176,duplicate,same product as SKU-0700,Merge into the first SKU
+SKU-1177,duplicate,same product as SKU-0601,Merge into the first SKU
+SKU-1178,duplicate,same product as SKU-1056,Merge into the first SKU
+SKU-1179,duplicate,same product as SKU-0429,Merge into the first SKU
+SKU-1180,duplicate,same product as SKU-1093,Merge into the first SKU
+SKU-1181,duplicate,same product as SKU-0094,Merge into the first SKU
+SKU-1182,duplicate,same product as SKU-0687,Merge into the first SKU
+SKU-1183,duplicate,same product as SKU-0814,Merge into the first SKU
+SKU-1184,duplicate,same product as SKU-0287,Merge into the first SKU
+SKU-1185,duplicate,same product as SKU-0727,Merge into the first SKU
+SKU-1186,duplicate,same product as SKU-1086,Merge into the first SKU
+SKU-1187,duplicate,same product as SKU-0894,Merge into the first SKU
+SKU-1188,duplicate,same product as SKU-0184,Merge into the first SKU
+SKU-1189,duplicate,same product as SKU-0469,Merge into the first SKU
+SKU-1190,duplicate,same product as SKU-0558,Merge into the first SKU
+SKU-1191,duplicate,same product as SKU-1052,Merge into the first SKU
+SKU-1192,duplicate,same product as SKU-1011,Merge into the first SKU
+SKU-1193,duplicate,same product as SKU-0681,Merge into the first SKU
+SKU-1194,duplicate,same product as SKU-0244,Merge into the first SKU
+SKU-1195,duplicate,same product as SKU-0813,Merge into the first SKU
+SKU-1196,duplicate,same product as SKU-0868,Merge into the first SKU
+SKU-1197,duplicate,same product as SKU-0658,Merge into the first SKU
+SKU-1198,duplicate,same product as SKU-0705,Merge into the first SKU
+SKU-1199,duplicate,same product as SKU-0943,Merge into the first SKU
+SKU-1200,duplicate,same product as SKU-1089,Merge into the first SKU
